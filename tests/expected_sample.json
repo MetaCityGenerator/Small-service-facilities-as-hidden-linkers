@@ -1,0 +1,73 @@
+{
+ "chains": {
+  "kigali": {
+   "poi_total": 2894,
+   "poi_after_stack_filter": 2605,
+   "poi_assigned": 2177,
+   "chains_nonempty": 1104,
+   "chains_n_ge3": 206
+  },
+  "kochi_japan": {
+   "poi_total": 6454,
+   "poi_after_stack_filter": 6291,
+   "poi_assigned": 5945,
+   "chains_nonempty": 2652,
+   "chains_n_ge3": 575
+  },
+  "cambridge_uk": {
+   "poi_total": 8411,
+   "poi_after_stack_filter": 7828,
+   "poi_assigned": 6301,
+   "chains_nonempty": 1650,
+   "chains_n_ge3": 593
+  }
+ },
+ "sequence": {
+  "kigali": {
+   "pois": 2177.0,
+   "sites": 1775.0,
+   "streets": 1104.0,
+   "l2_pairs": 671.0,
+   "l2_same_obs": 0.0774962742175856,
+   "l2_same_N2": 0.0760876358805608,
+   "l2_same_N1": 0.0335709862330692,
+   "l1_same_N2": 0.2285221872365962
+  },
+  "kochi_japan": {
+   "pois": 5945.0,
+   "sites": 4749.0,
+   "streets": 2652.0,
+   "l2_pairs": 2097.0,
+   "l2_same_obs": 0.1306628516928946,
+   "l2_same_N2": 0.1219556490679102,
+   "l2_same_N1": 0.0570194088659289,
+   "l1_same_N2": 0.2918248454834333
+  },
+  "cambridge_uk": {
+   "pois": 6301.0,
+   "sites": 4524.0,
+   "streets": 1650.0,
+   "l2_pairs": 2874.0,
+   "l2_same_obs": 0.0977731384829505,
+   "l2_same_N2": 0.0780195826150801,
+   "l2_same_N1": 0.0301883701595519,
+   "l1_same_N2": 0.2363614105503659
+  }
+ },
+ "files": [
+  "analysis/main/summary_all_cities.csv",
+  "sequence/main/R3/_summary_all.csv",
+  "junctions/main/R3/_summary_all.csv",
+  "generative/main/R3/_reproduced.csv",
+  "street_types/R3/_types.csv",
+  "local_diversity/R3/_local_diversity.csv",
+  "linkers/R3/_linkers_labels.csv",
+  "phrases/R3/_runs.csv",
+  "grammar/R3/_grammar_letters6.csv",
+  "grammar/R3/_grammar_l2_pairs.csv",
+  "dialects/_features.csv",
+  "networks/R3/_cities.csv",
+  "checks/A_interleave_noise.csv",
+  "checks/D_join_prob.csv"
+ ]
+}

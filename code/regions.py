@@ -1,0 +1,20 @@
+REGION = {
+ # continent, subregion
+ 'amsterdam':('Europe','W Europe'),'bordeaux':('Europe','W Europe'),'cambridge_uk':('Europe','W Europe'),'freiburg':('Europe','W Europe'),
+ 'ljubljana':('Europe','C/S Europe'),'london':('Europe','W Europe'),'lucerne':('Europe','W Europe'),'lyon':('Europe','W Europe'),
+ 'milan':('Europe','C/S Europe'),'munich':('Europe','W Europe'),'paris':('Europe','W Europe'),'porto':('Europe','C/S Europe'),
+ 'utrecht':('Europe','W Europe'),'vienna':('Europe','C/S Europe'),
+ 'fukuoka':('Asia','East Asia'),'kochi_japan':('Asia','East Asia'),'kyoto':('Asia','East Asia'),'seoul':('Asia','East Asia'),
+ 'taipei':('Asia','East Asia'),'tokyo':('Asia','East Asia'),
+ 'bangkok':('Asia','SE Asia'),'jakarta':('Asia','SE Asia'),'manila':('Asia','SE Asia'),'singapore':('Asia','SE Asia'),
+ 'bangalore':('Asia','South Asia'),'mumbai':('Asia','South Asia'),
+ 'montreal':('North America','North America'),'new_york':('North America','North America'),'portland':('North America','North America'),
+ 'san_francisco':('North America','North America'),'toronto':('North America','North America'),
+ 'guadalajara':('Latin America','Latin America'),'mexico_city':('Latin America','Latin America'),'lima':('Latin America','Latin America'),
+ 'medellin':('Latin America','Latin America'),'sao_paulo':('Latin America','Latin America'),
+ 'cairo':('Africa','North Africa'),'casablanca':('Africa','North Africa'),'tunis':('Africa','North Africa'),
+ 'lagos':('Africa','West Africa'),'accra':('Africa','West Africa'),'abidjan':('Africa','West Africa'),'dakar':('Africa','West Africa'),
+ 'nairobi':('Africa','East Africa'),'addis_ababa':('Africa','East Africa'),'dar_es_salaam':('Africa','East Africa'),
+ 'kampala':('Africa','East Africa'),'kigali':('Africa','East Africa'),'kinshasa':('Africa','Central Africa'),
+ 'johannesburg':('Africa','Southern Africa'),'cape_town':('Africa','Southern Africa'),
+}
