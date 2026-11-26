@@ -14,6 +14,6 @@ E["files"] = ["analysis/main/summary_all_cities.csv", "sequence/main/R3/_summary
               "generative/main/R3/_reproduced.csv", "street_types/R3/_types.csv", "local_diversity/R3/_local_diversity.csv",
               "linkers/R3/_linkers_labels.csv", "phrases/R3/_runs.csv", "grammar/R3/_grammar_letters6.csv",
               "grammar/R3/_grammar_l2_pairs.csv", "dialects/_features.csv", "networks/R3/_cities.csv",
-              "checks/A_interleave_noise.csv", "checks/D_join_prob.csv"]
+              "checks/A_interleave_noise.csv", "checks/D_join_prob.csv", "clear_seams/_groups.csv"]
 json.dump(E, open(os.path.join(ROOT, "tests", "expected_sample.json"), "w", encoding="utf-8"), indent=1)
 print(json.dumps(E)[:300])

@@ -68,6 +68,7 @@
   "dialects/_features.csv",
   "networks/R3/_cities.csv",
   "checks/A_interleave_noise.csv",
-  "checks/D_join_prob.csv"
+  "checks/D_join_prob.csv",
+  "clear_seams/_groups.csv"
  ]
 }

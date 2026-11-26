@@ -8,7 +8,8 @@ Writes one Markdown file per table to <base>/si_tables/ (S1_1_cities.md, S4_1_li
 of categories of Supplementary Data 1 (Supplementary_Data_1_pairs.csv) and facts.json, the numbers quoted in
 the text of the Supplementary Information.
 
-Reads the aggregated outputs of steps s02-s20 and the tables of the checks (s21), and two tables of cities:
+Reads the aggregated outputs of steps s02-s20, the tables of the checks (s21) and the exact test at clear
+seams (s26), and two tables of cities:
   <base>/cities_table1.csv     city, name, country, region, places, sites, streets, population and urban centre
                                (GHSL, step s22) and the flag of the cities left out of the regional comparison
   <base>/chains/_build_logs.csv  numbers of places and segments kept at each step of s01, one row per city
@@ -16,6 +17,7 @@ Reads the aggregated outputs of steps s02-s20 and the tables of the checks (s21)
 import argparse
 import json
 import os
+from math import comb
 
 import numpy as np
 import pandas as pd
@@ -57,6 +59,21 @@ def md(df, name, floatfmt=None):
     return '\n'.join(lines)
 
 facts = {}
+
+
+def sign_p(k, n):
+    """Exact two-sided sign test: k of n cities on one side."""
+    if n <= 0:
+        return 1.0
+    k = max(k, n - k)
+    return min(1.0, 2 * sum(comb(n, i) for i in range(k, n + 1)) / 2 ** n)
+
+
+def clear_seams(name):
+    """A table of the exact test at clear seams (s26); tables written by an earlier version also hold other tests."""
+    d = pd.read_csv(R + 'clear_seams/' + name)
+    return d[d.test == 'T1_wedge'] if 'test' in d else d
+
 MLAB = {'like_l2_next_door': 'Like category next door (obs/N2)', 'order_share_info': 'Order share of neighbour information',
         'pair_BF': 'Food next to business (obs/N2)', 'pair_CF': 'Food next to civic (obs/N2)', 'interleave_vs_N3': 'Alternation (obs/N3)',
         'handover_vs_N3': 'Hand-over (obs/N3)', 'inserts_vs_N3': 'Single inserts (obs/N3)', 'runs_ge4_vs_N3': 'Runs ≥4 (obs/N3)',
@@ -210,7 +227,7 @@ gp['feature'] = gp.feature.map(FEAT)
 facts['gen_cities'] = gen.city.nunique()
 md(gp.rename(columns={'feature': 'Street feature (share of the excess over N2 reproduced)'}), 'S5_8_generative', {c: '{:.2f}' for c in gp.columns if c != 'feature'})
 
-# ------------------------------------------------------------------ S6 small facilities
+# ------------------------------------------------------------------ S6 who stands between functions
 LL = pd.read_csv(R + 'linkers/R3/_linkers_labels.csv')
 j2 = LL[(LL.measure == 'joins') & (LL['null'] == 'N2') & (LL.cities >= 20)].set_index('label')
 j3 = LL[(LL.measure == 'joins') & (LL['null'] == 'N3')].set_index('label')
@@ -218,13 +235,18 @@ br = LL[(LL.measure == 'bridge') & (LL['null'] == 'N2')].set_index('label')
 D = pd.read_csv(P + 'D_join_prob.csv')
 D = D.dropna(); D['j'] = D['mean'] * D['size']; D['p'] = D.pred * D['size']
 Dg = D.groupby('c')[['j', 'p', 'size']].sum(); Dp = pd.DataFrame({'pred': Dg.p / Dg['size'], 'obs': Dg.j / Dg['size']})
+k_above = np.round(j2.above * j2.cities).astype(int)              # cities in which the category is above 1
+cc = clear_seams('_categories.csv')
+c1 = cc[cc.k == 1].groupby('label')[['O', 'E']].sum()
 s6 = pd.DataFrame({'Category': [nice(x) for x in j2.index], 'Group': j2.group.replace({'original catalysts': 'most central in raw networks'}), 'Cities': j2.cities,
-                   'Joins, obs/N2 (pooled)': j2.pooled_ratio, 'Share of cities above 1': j2.above,
+                   'Joins, obs/N2 (pooled)': j2.pooled_ratio, 'Cities above 1': [f"{k_}/{n_}" for k_, n_ in zip(k_above, j2.cities)],
+                   'Sign-test P': [sign_p(int(k_), int(n_)) for k_, n_ in zip(k_above, j2.cities)],
+                   'Exact test at clear seams, O/E (pooled)': (c1.O / c1.E).reindex(j2.index).values,
                    'Joins, obs/N3 (pooled)': j3.pooled_ratio.reindex(j2.index).values,
                    'Bridge, obs/N2 (pooled)': br.pooled_ratio.reindex(j2.index).values,
                    'Neighbour diversity Jc (pooled)': Dp.pred.reindex(j2.index).values,
                    'Observed joining rate (pooled)': Dp.obs.reindex(j2.index).values}).sort_values('Joins, obs/N2 (pooled)', ascending=False)
-md(s6, 'S6_1_ranking', {'Joins, obs/N2 (pooled)': '{:.3f}', 'Share of cities above 1': '{:.2f}', 'Joins, obs/N3 (pooled)': '{:.3f}',
+md(s6, 'S6_1_ranking', {'Joins, obs/N2 (pooled)': '{:.3f}', 'Sign-test P': '{:.2g}', 'Exact test at clear seams, O/E (pooled)': '{:.3f}', 'Joins, obs/N3 (pooled)': '{:.3f}',
                          'Bridge, obs/N2 (pooled)': '{:.3f}', 'Neighbour diversity Jc (pooled)': '{:.3f}', 'Observed joining rate (pooled)': '{:.3f}'})
 from scipy.stats import spearmanr
 m_ = s6.dropna(subset=['Bridge, obs/N2 (pooled)'])
@@ -232,6 +254,11 @@ facts['rho_joins_bridge'] = spearmanr(m_['Joins, obs/N2 (pooled)'], m_['Bridge, 
 m_ = s6.dropna(subset=['Neighbour diversity Jc (pooled)'])
 facts['rho_pred_obs'] = spearmanr(m_['Neighbour diversity Jc (pooled)'], m_['Observed joining rate (pooled)']).correlation
 facts['rho_pred_ratio'] = spearmanr(m_['Neighbour diversity Jc (pooled)'], m_['Joins, obs/N2 (pooled)']).correlation
+m_ = s6.dropna(subset=['Exact test at clear seams, O/E (pooled)'])
+facts['rho_main_exact'] = spearmanr(m_['Joins, obs/N2 (pooled)'], m_['Exact test at clear seams, O/E (pooled)']).correlation
+facts['sig_up'] = int(((s6['Sign-test P'] < 0.01) & (s6['Joins, obs/N2 (pooled)'] > 1)).sum())
+facts['sig_dn'] = int(((s6['Sign-test P'] < 0.01) & (s6['Joins, obs/N2 (pooled)'] < 1)).sum())
+facts['expected_by_chance'] = 0.01 * len(s6)
 facts['n_ranked'] = len(s6); facts['sd_N3'] = float(np.nanstd(s6['Joins, obs/N3 (pooled)'])); facts['range_N3'] = (float(np.nanmin(s6['Joins, obs/N3 (pooled)'])), float(np.nanmax(s6['Joins, obs/N3 (pooled)'])))
 dd = D[D['size'] >= 100]
 per = dd.groupby('city').filter(lambda x: len(x) >= 10).groupby('city').apply(lambda x: np.corrcoef(x.pred, x['mean'])[0, 1])
@@ -252,6 +279,21 @@ for gname in ['personal services', 'small public services', 'everyday commerce',
         r_[f'Relative to other categories, {unit}'] = (f"{q_.vs_other.iloc[0]:.3f} ({q_.above.iloc[0]})" if len(q_) else '')
     rows.append(r_)
 md(pd.DataFrame(rows), 'S6_2_groups', {'Joins, obs/N2 (median city)': '{:.3f}', 'Joins, obs/N3 (median city)': '{:.3f}'})
+cg = clear_seams('_groups.csv')
+rows = []
+for k_ in (1, 2):
+    for gname in ['personal services', 'small public services', 'everyday commerce', 'original catalysts', 'other labels']:
+        d = cg[(cg.k == k_) & (cg.group == gname)]
+        ok = d[d.E >= 5]
+        r_ = ok.O / ok.E
+        up = int((r_ > 1).sum())
+        rows.append({'Runs on each side': f'at least {k_} site' + ('s' if k_ > 1 else ''),
+                     'Group': gname.replace('original catalysts', 'most central in raw networks').replace('other labels', 'other categories'),
+                     'Sites at such seams': f"{int(d.n.sum()):,}", 'Observed': f"{int(d.O.sum()):,}", 'Expected': f"{d.E.sum():,.0f}",
+                     'O/E (pooled)': d.O.sum() / d.E.sum(), 'O/E (median city)': r_.median(), 'Cities above 1': f"{up}/{len(r_)}",
+                     'Sign-test P': sign_p(up, len(r_))})
+        facts[f'cs_{k_}_{gname}'] = (float(d.O.sum() / d.E.sum()), up, len(r_), sign_p(up, len(r_)))
+md(pd.DataFrame(rows), 'S6_5_clearseams', {'O/E (pooled)': '{:.3f}', 'O/E (median city)': '{:.3f}', 'Sign-test P': '{:.2g}'})
 fl = pd.read_csv(R + 'sequence/main/R3/_flanks_consistency.csv').sort_values('pooled_ratio', ascending=False)
 s6c = pd.DataFrame({'Category': fl.l2.map(nice), 'Cities': fl.n, 'Next to a commercial run vs elsewhere (pooled)': fl.pooled_ratio,
                     'Median city': fl.median_ratio, 'Share of cities above 1': fl.above})
@@ -300,13 +342,17 @@ b2 = pd.read_csv(P + 'B2_thinned.csv').rename(columns={'South & SE Asia': 'South
                                                        'share': 'Share between regions'})
 md(b2, 'S8_4_thinned', {c: '{:.3f}' for c in ['North America', 'Europe', 'East Asia', 'South and South-East Asia', 'Latin America', 'Africa']} | {'Share between regions': '{:.2f}', 'p': '{:.2g}'})
 b3 = pd.read_csv(P + 'B3_region_pooled.csv')
-b3['Pooled (95% interval)'] = [f"{p_:.3f} ({l_:.3f}–{h_:.3f})" for p_, l_, h_ in zip(b3.pooled, b3.lo, b3.hi)]
+def _ci(p_, l_, h_):
+    # four decimals where a limit with three decimals would read as exactly 1
+    d = 4 if (f"{l_:.3f}" == "1.000" or f"{h_:.3f}" == "1.000") else 3
+    return f"{p_:.{d}f} ({l_:.{d}f}–{h_:.{d}f})"
+b3['Pooled (95% interval)'] = [_ci(p_, l_, h_) for p_, l_, h_ in zip(b3.pooled, b3.lo, b3.hi)]
 md(b3.pivot(index='feature', columns='region', values='Pooled (95% interval)').reset_index().rename(columns={'feature': 'Feature', 'South & SE Asia': 'South and South-East Asia'}), 'S8_5_pooled')
 
 # ------------------------------------------------------------------ S9 robustness
 rb = pd.read_csv(R + 'sequence/_robustness.csv')
 CFG = {('main', 'R3'): 'Main specification (site radius 3 m)', ('main', 'R0'): 'Site radius 0 m (places)', ('main', 'R1'): 'Site radius 1 m',
-       ('main', 'R10'): 'Site radius 10 m', ('main', 'R3_conf0.5'): 'Confidence ≥0.5', ('main', 'R3_generic_leaf'): 'Without generic leaf labels',
+       ('main', 'R10'): 'Site radius 10 m', ('main', 'R3_conf0.5'): 'Confidence ≥0.5', ('main', 'R3_generic_leaf'): 'Without places lacking a category below level 2',
        ('main', 'R3_l2_is_l1'): 'Without labels that repeat their domain', ('sites_j2j', 'R0'): 'Streets from junction to junction',
        ('sites_stroke', 'R0'): 'Whole streets (straight on through junctions)', ('assign_all', 'R3'): 'Every place assigned to all buffers (original code)',
        ('buf_uniform25', 'R3'): 'Uniform buffers of 25 m', ('buf_uniform50', 'R3'): 'Uniform buffers of 50 m', ('buf_x0.5', 'R3'): 'Buffers × 0.5',

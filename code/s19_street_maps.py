@@ -82,7 +82,7 @@ GROUP_OF_L1 = {
     "business_to_business": "business", "financial_service": "business",
     "real_estate": "business", "private_establishments_and_corporates": "business",
 }
-# civic places = the categories that most consistently sit among other domains (Fig. C);
+# civic places = the categories that most consistently sit among other domains;
 # names from the 2026 Overture taxonomy, plus a few pre-2026 equivalents
 CIVIC_L2 = {"place_of_worship", "religious_organization", "place_of_learning",
             "educational_facility", "library", "park", "sport_or_fitness_facility",

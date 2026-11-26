@@ -19,8 +19,10 @@ Stages
   sides     the two sides of each street analysed as separate streets (s15, then s04, s09-s14)
   units     streets joined from junction to junction and straight on through junctions (s18, then s04, s10-s13)
   maps      street maps of runs and of recurring sequences (s19, s20)
-  checks    positional noise, split-half reliability, equal density, regional pooling, neighbour diversity (s21)
-  tables    the tables of the Supplementary Information (s23)                      needs the 51 cities
+  checks    positional noise, split-half reliability, equal density, regional pooling, neighbour diversity (s21);
+            exact test at clear seams (s26)
+  tables    the tables of the Supplementary Information (s23) and the numbers
+            quoted in the text (s25)                                               needs the 51 cities
   figures   all figures (s24)                                                      needs the 51 cities
   topics    LDA topics of the original analysis (s03; needs gensim; slow)          not run by default
   osm       OpenStreetMap replication in six cities (s17; needs internet)          not run by default
@@ -165,9 +167,11 @@ def main():
 
     if "checks" in a.stages:
         run("s21_checks", *(["--quick"] if q else []))
+        run("s26_clear_seams")
 
     if "tables" in a.stages:
         run("s23_si_tables")
+        run("s25_story_numbers")
 
     if "figures" in a.stages:
         run("s24_figures")

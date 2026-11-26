@@ -1,26 +1,33 @@
 """
-Step s24 - figures of the revised manuscript (v7 storyline).
+Step s24 - figures of the revised manuscript (v8 storyline: runs, seams, and who stands between functions).
 
 Main figures
   Fig 1  reading streets as functional chains of sites: the 51 cities, a real street, the three
          null models, how seams are measured
-  Fig 2  like functions sit next to each other beyond sharing a street
-  Fig 3  runs of different functions meet at interleaved seams
-  Fig 4  small service facilities stand where different functions meet
-  Fig 5  regions share these arrangements but differ in their strength
+  Fig 2  runs and seams: like functions stand together in two layers, runs are longer than pairs imply,
+         different functions interleave where they meet
+  Fig 3  who stands between different functions: groups and all categories, consistency across cities,
+         flanks of commercial runs, corners and street ends, exact test at clear seams
+  Fig 4  generalists, hidden from counts and centrality: neighbour diversity, the shuffle that keeps every
+         pair, the groups on counts, centrality and joining
+  Fig 5  regions and robustness: direction across cities, rules pooled by region, equal density,
+         reliability, other definitions and sources
 Supplementary figures
   S1  street segments: length and number of places
   S2  level-1 domains: who shares a street, who stands next door
-  S3  neighbour diversity and joining two functions, within cities
-  S4  co-location networks, raw and corrected
-  S5  recurring patterns of length 3-10: power-law and exponential fits, against shuffled streets
-  S6  street maps of like-with-like runs in five cities, observed and shuffled
-  S7  streets with recurring sequences of 3, 6 and 10 sites in five cities
+  S3  like functions next door in detail: by region, by distance, over a few doors, themed streets
+  S4  pairs of different categories: how many have a preference, the strongest in each direction
+  S5  neighbour diversity and joining two functions, within cities
+  S6  exact test at clear seams: groups for runs of at least 1 and 2 sites, categories against the main measure
+  S7  co-location networks, raw and corrected
+  S8  recurring patterns of length 3-10: power-law and exponential fits, against shuffled streets
+  S9  street maps of like-with-like runs in five cities, observed and shuffled
+  S10 streets with recurring sequences of 3, 6 and 10 sites in five cities
 
-Everything is read from the aggregated outputs of s02-s23 under --base (default data/output/revision).
+Everything is read from the aggregated outputs of s02-s23 and s26 under --base (default data/output/revision).
 The panels on positional error, reliability, equal density, regional pooling and neighbour diversity read
 the tables of the checks (step s21) from --checks (default <base>/checks).
-Figs 1b, 3e, S6 and S7 also read the chains (<base>/chains/main/<city>) and the clipped road segments
+Figs 1b, 2g, S9 and S10 also read the chains (<base>/chains/main/<city>) and the clipped road segments
 (data/input/city_v2/<city>/<city>_segments_clipped.geoparquet); Fig 1b reads the Overture places of
 its city as well.
 
@@ -348,138 +355,7 @@ def log2ticks(ax, axis, vals, fmt="{:g}"):
     (ax.set_xticks if axis == "x" else ax.set_yticks)(np.log2(vals), t)
 
 
-# ============================================================================= Fig 2
-def fig2(base, checks, out):
-    G = read(base, "grammar/R3/_grammar_l2_labels.csv")
-    S = read(base, "sequence/main/R3/_summary_all.csv")
-    L = per_city(base, "local_diversity/R3/*/local_diversity.csv")
-    if G is None or S is None or L is None:
-        return
-    fig = new_fig(128)
-    gs = fig.add_gridspec(2, 2, left=0.075, right=0.985, top=0.93, bottom=0.075, wspace=0.26, hspace=0.42,
-                          width_ratios=[1.0, 1.0])
-
-    # a: like with like in two layers
-    ax = fig.add_subplot(gs[0, 0])
-    x, y = np.log2(G.med_str), np.log2(G.med_ord)
-    xmax = 4.6
-    ax.set_xlim(0, xmax)
-    ax.set_ylim(-0.035, 0.72)
-    for s, xe, text in ((0.1, 4.57, "order = 10%"), (0.2, 2.8, "order = 20% of the clustering")):
-        k = s / (1 - s)
-        ax.plot([0, xmax], [0, xmax * k], color=LINE, linewidth=0.7, zorder=1)
-        p0, p1 = ax.transData.transform([(0, 0), (1, k)])
-        ang = np.degrees(np.arctan2(p1[1] - p0[1], p1[0] - p0[0]))
-        ax.text(xe, xe * k + 0.012, text, fontsize=5, color=MUTED, ha="right", va="bottom",
-                rotation=ang, rotation_mode="anchor")
-    tog = (G.order_rule == "together").values
-    ax.scatter(x[~tog], y[~tog], s=13, facecolor=WHITE, edgecolor=MUTED, linewidth=0.6, zorder=3,
-               label=f"not a rule ({(~tog).sum()})")
-    ax.scatter(x[tog], y[tog], s=13, facecolor=BLUE, edgecolor=BLUE_D, linewidth=0.45, zorder=3,
-               label=f"next door: rule ({tog.sum()} categories)")
-    show = {"fueling_station": (-5, 0, "right"), "legal_service": (5, 0, "left"), "government_office": (5, -1, "left"),
-            "hotel": (5, 0, "left"), "restaurant": (-6, -17, "center"), "animal_or_pet_service": (-5, 1, "right"),
-            "fashion_and_apparel_store": (5, -1, "left"), "vehicle_dealer": (-5, 0, "right"),
-            "personal_or_beauty_service": (-14, 20, "center")}
-    for _, r in G[G.label.isin(show)].iterrows():
-        dx, dy, ha = show[r.label]
-        far = abs(dy) > 8
-        ax.annotate(lab(r.label), (np.log2(r.med_str), np.log2(r.med_ord)), xytext=(dx, dy),
-                    textcoords="offset points", fontsize=5, color=INK2, ha=ha, va="center", path_effects=HALO,
-                    zorder=4, arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.4, shrinkA=3, shrinkB=2.2)
-                    if far else None)
-    refline(ax, y=0)
-    log2ticks(ax, "y", [1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6], "{:.1f}")
-    log2ticks(ax, "x", [1, 1.5, 2, 3, 5, 8, 12, 20])
-    ax.set_xlabel("Sharing a street, E2 / E1 (log scale)")
-    ax.set_ylabel("Standing next door, O / E2 (log scale)")
-    style(ax, grid="both")
-    share = np.log2(G.med_ord.median()) / (np.log2(G.med_ord.median()) + np.log2(G.med_str.median()))
-    ax.legend(loc="upper left", handletextpad=0.2, borderaxespad=0.3, labelspacing=0.3, markerscale=1.0)
-    ax.text(0.985, 0.075, f"median category: ×{G.med_str.median():.2f} by sharing a street,\n"
-            f"a further ×{G.med_ord.median():.2f} next door ({share:.0%} of the clustering)",
-            transform=ax.transAxes, ha="right", va="bottom", fontsize=5.5, color=INK, path_effects=HALO,
-            linespacing=1.25)
-    panel(ax, "a", "Like with like, in two layers", dy=13)
-
-    # b: neighbouring places of the same category, by the distance between them
-    ax = fig.add_subplot(gs[1, 0])
-    S["group"] = S.city.map(region)
-    ok = S[S.l2_pairs > 2000].copy()
-    cols = ["gap_ratio_0_0.5", "gap_ratio_0.5_3", "gap_ratio_3_10", "gap_ratio_10_30", "gap_ratio_30_inf"]
-    xl = ["< 0.5", "0.5–3", "3–10", "10–30", "≥ 30"]
-    V = ok[cols].values
-    for row in V:
-        ax.plot(range(len(cols)), row, color=SKY, linewidth=0.45, zorder=2, alpha=0.9)
-    med = np.nanmedian(V, axis=0)
-    ax.plot(range(len(cols)), med, color=BLUE_D, linewidth=1.3, zorder=4)
-    ax.scatter(range(len(cols)), med, s=16, facecolor=BLUE_D, edgecolor=WHITE, linewidth=0.6, zorder=5)
-    for i, m in enumerate(med):
-        tag(ax, i + 0.09, m + 0.075, f"{m:.2f}", ha="left")
-    refline(ax, y=1)
-    ax.set_xticks(range(len(cols)), xl)
-    ax.set_xlim(-0.3, len(cols) - 0.55)
-    ax.set_ylim(0.7, 2.25)
-    ax.set_xlabel("Distance between neighbouring places (m)")
-    ax.set_ylabel("Same category as neighbour, O / E2")
-    style(ax, grid="y")
-    ax.legend(handles=[Line2D([], [], color=BLUE_D, linewidth=1.3, marker="o", markersize=3, markeredgecolor=WHITE,
-                              markeredgewidth=0.5, label=f"median of {len(ok)} cities"),
-                       Line2D([], [], color=SKY, linewidth=0.8, label="single cities")],
-              loc="upper right", borderaxespad=0.3, handlelength=1.6, labelspacing=0.3)
-    panel(ax, "c", "A preference of neighbouring doors", dy=12)
-
-    # b: share of neighbour information in order, by region
-    ax = fig.add_subplot(gs[0, 1])
-    ok["order"] = ok.l2_info_order_share * 100
-    shift(ax, left=0.052)
-    by_region(ax, ok, "order", "Share of the information between neighbouring sites\nthat lies in order, φ (%)",
-              seed=11, fmt="{:.0f}%", xlim=(0, 62))
-    m = ok.order.median()
-    ax.axvline(m, color=MUTED, linewidth=0.8, linestyle=(0, (3, 2)), zorder=1)
-    ax.text(m, 1.012, f"median of {len(ok)} cities: {m:.0f}%", transform=ax.get_xaxis_transform(), fontsize=5.5,
-            color=INK2, ha="center", va="bottom")
-    ax.text(1.0, 1.012, "regional median", transform=ax.transAxes, fontsize=5.5, color=RED_D, ha="right", va="bottom")
-    panel(ax, "b", "Order carries about a quarter of neighbour information", dx=-24 - 0.052 * 180 * MM * 72, dy=13)
-
-    # d: local diversity against the street shuffled (order) and the city shuffled (total)
-    ax = fig.add_subplot(gs[1, 1])
-    d = L[(L.level == "l2") & (L["sample"] == "common")].copy()
-    d["vsN2"] = d.D_obs / d.D_N2
-    d["vsN1"] = d.D_obs / d.D_N1
-    rs = sorted(d.r.unique())
-    for key, col_l, col_d, off, name in (("vsN1", PINK, RED_D, 0.14, "relative to N1 (total)"),
-                                         ("vsN2", SKY, BLUE_D, -0.14, "relative to N2 (order)")):
-        meds = []
-        for i, r_ in enumerate(rs):
-            v = d[d.r == r_][key].values
-            ax.scatter(i + off + jitter(len(v), 0.09, 20 + i), v, s=5, facecolor=col_l, edgecolor="none", zorder=2)
-            meds.append(np.median(v))
-        ax.plot(np.arange(len(rs)) + off, meds, color=col_d, linewidth=1.3, zorder=4, label=name)
-        ax.scatter(np.arange(len(rs)) + off, meds, s=16, facecolor=col_d, edgecolor=WHITE, linewidth=0.6, zorder=5)
-        for i, mm_ in enumerate(meds):
-            if i in (0, 2, 4):
-                tag(ax, i + off + (0.2 if key == "vsN2" else -0.2), mm_ + (0.0 if key == "vsN2" else 0.0),
-                    f"{mm_:.3f}", ha="left" if key == "vsN2" else "right")
-    refline(ax, y=1)
-    below = [(d[d.r == r_].D_obs < d[d.r == r_].D_N2).sum() for r_ in rs]
-    ax.set_xticks(range(len(rs)), [f"{r_:g}" for r_ in rs])
-    ax.set_xlim(-0.5, len(rs) - 0.5)
-    ax.set_ylim(0.80, 1.085)
-    ax.set_yticks([0.80, 0.85, 0.90, 0.95, 1.00])
-    ax.set_xlabel("Window: number of consecutive sites, r")
-    ax.set_ylabel("Local diversity, observed / expected")
-    style(ax, grid="y")
-    h, l_ = ax.get_legend_handles_labels()
-    ax.legend(handles=h[::-1] + [Line2D([], [], color=MUTED, linewidth=0.8)],
-              labels=l_[::-1] + ["entropy of the whole street (unchanged by N2)"],
-              loc="upper left", borderaxespad=0.3, handlelength=1.6, labelspacing=0.25, ncol=1)
-    panel(ax, "d", "Order lowers diversity over a few doors", dy=12)
-    save(fig, out, "fig2_like_next_door")
-    return dict(below=dict(zip(rs, below)), share=share)
-
-
-# ============================================================================= maps (Figs 3e, S6)
+# ============================================================================= maps (Figs 2g, S9)
 def map_inputs(base, input_dir, city, places=False):
     """True when the chains and street segments (and places) of a city are available for the map panels."""
     need = [os.path.join(base, "chains", "main", city, f"{city}_pois.parquet"),
@@ -652,33 +528,135 @@ def noise_table(A, min_alt=30):
     return rows
 
 
-def fig3(a):
-    base, checks, out = a.base, a.checks, a.out
-    T = read(base, "grammar/R3/_grammar_letters6.csv")
-    P = read(base, "grammar/R3/_grammar_l2_pairs.csv")
-    M = read(base, "grammar/R3/_mixing_letters6.csv")
-    I = read(base, "grammar/R3/_inserts_letters6.csv")
-    D = read(base, "dialects/_features.csv")
-    RL = per_city(base, "phrases/R3/*/runs.csv")
-    R2 = per_city(base, "grammar/R3/*/runs_l2.csv")
-    A = read(checks, "A_interleave_noise.csv")
-    MS = read(base, "maps_R3/street_map_stats.csv")
-    if any(x is None for x in (T, P, M, I, D, RL, R2, A, MS)):
-        return
-    r1, r2, r3 = 40, 47, 54                                 # row heights (mm)
-    g1, g2 = 18, 18                                         # gaps between rows (mm)
-    H = 8 + r1 + g1 + r2 + g2 + r3 + 9
-    fig = new_fig(H)
-    fy = lambda mm: mm / H                                  # mm -> figure fraction
-    fx = lambda mm: mm / 180
-    top = 1 - fy(8)
-    y1 = top - fy(r1)
-    y2 = y1 - fy(g1) - fy(r2)
-    y3 = y2 - fy(g2) - fy(r3)
-    pts = lambda mm: mm * MM * 72
+# ============================================================================= panels (shared by main and SI figures)
+def gcol(label):
+    """Fill and edge colour of a category: that of its predefined group, grey otherwise."""
+    g = GROUP_OF.get(label)
+    return (GROUP_COLOR[g], GROUP_EDGE[g]) if g else ("#dedede", "#b9b9b9")
 
-    # ---- a: long runs against N3
-    ax = fig.add_axes([fx(13), y1, fx(40), fy(r1)])
+
+def sign_p(k, n):
+    """Exact two-sided sign test: k of n cities on one side."""
+    from math import comb
+    if n <= 0:
+        return 1.0
+    k = max(k, n - k)
+    return min(1.0, 2 * sum(comb(n, i) for i in range(k, n + 1)) / 2 ** n)
+
+
+def group_handles(other=True):
+    hs = [Line2D([], [], marker="o", linestyle="", markerfacecolor=GROUP_COLOR[g], markeredgecolor=GROUP_EDGE[g],
+                 markeredgewidth=0.4, markersize=3.6, label=GROUP_TEXT[g]) for g in GROUP_KEYS]
+    if other:
+        hs.append(Line2D([], [], marker="o", linestyle="", markerfacecolor="#dedede", markeredgecolor="#b9b9b9",
+                         markeredgewidth=0.4, markersize=3.6, label="other categories"))
+    return hs
+
+
+def p_two_layers(ax, G):
+    """Like with like in two layers: sharing a street (E2 / E1) and standing next door (O / E2)."""
+    x, y = np.log2(G.med_str), np.log2(G.med_ord)
+    xmax = 4.6
+    ax.set_xlim(0, xmax)
+    ax.set_ylim(-0.035, 0.72)
+    for s, xe, text in ((0.1, 4.57, "order = 10%"), (0.2, 2.8, "order = 20% of the clustering")):
+        k = s / (1 - s)
+        ax.plot([0, xmax], [0, xmax * k], color=LINE, linewidth=0.7, zorder=1)
+        p0, p1 = ax.transData.transform([(0, 0), (1, k)])
+        ang = np.degrees(np.arctan2(p1[1] - p0[1], p1[0] - p0[0]))
+        ax.text(xe, xe * k + 0.012, text, fontsize=5, color=MUTED, ha="right", va="bottom",
+                rotation=ang, rotation_mode="anchor")
+    tog = (G.order_rule == "together").values
+    ax.scatter(x[~tog], y[~tog], s=13, facecolor=WHITE, edgecolor=MUTED, linewidth=0.6, zorder=3,
+               label=f"not a rule ({(~tog).sum()})")
+    ax.scatter(x[tog], y[tog], s=13, facecolor=BLUE, edgecolor=BLUE_D, linewidth=0.45, zorder=3,
+               label=f"next door: rule ({tog.sum()} categories)")
+    show = {"fueling_station": (-5, 0, "right"), "legal_service": (5, 0, "left"), "government_office": (5, 2, "left"),
+            "hotel": (5, -1, "left"), "restaurant": (-6, -15, "center"), "animal_or_pet_service": (-5, 1, "right"),
+            "fashion_and_apparel_store": (5, -1, "left"), "vehicle_dealer": (-5, -3, "right"),
+            "personal_or_beauty_service": (-14, 20, "center")}
+    for _, r in G[G.label.isin(show)].iterrows():
+        dx, dy, ha = show[r.label]
+        far = abs(dy) > 8
+        ax.annotate(lab(r.label), (np.log2(r.med_str), np.log2(r.med_ord)), xytext=(dx, dy),
+                    textcoords="offset points", fontsize=5, color=INK2, ha=ha, va="center", path_effects=HALO,
+                    zorder=4, arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.4, shrinkA=3, shrinkB=2.2)
+                    if far else None)
+    refline(ax, y=0)
+    log2ticks(ax, "y", [1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6], "{:.1f}")
+    log2ticks(ax, "x", [1, 1.5, 2, 3, 5, 8, 12, 20])
+    ax.set_xlabel("Sharing a street, E2 / E1 (log scale)")
+    ax.set_ylabel("Standing next door, O / E2 (log scale)")
+    style(ax, grid="both")
+    share = np.log2(G.med_ord.median()) / (np.log2(G.med_ord.median()) + np.log2(G.med_str.median()))
+    ax.legend(loc="upper left", handletextpad=0.2, borderaxespad=0.3, labelspacing=0.3, markerscale=1.0)
+    ax.text(0.985, 0.075, f"median category: ×{G.med_str.median():.2f} by sharing a street,\n"
+            f"a further ×{G.med_ord.median():.2f} next door ({share:.0%} of the clustering)",
+            transform=ax.transAxes, ha="right", va="bottom", fontsize=5.5, color=INK, path_effects=HALO,
+            linespacing=1.25)
+    return share
+
+
+def p_gap_decay(ax, ok):
+    """Neighbouring places of the same category, by the distance between them."""
+    cols = ["gap_ratio_0_0.5", "gap_ratio_0.5_3", "gap_ratio_3_10", "gap_ratio_10_30", "gap_ratio_30_inf"]
+    xl = ["< 0.5", "0.5–3", "3–10", "10–30", "≥ 30"]
+    V = ok[cols].values
+    for row in V:
+        ax.plot(range(len(cols)), row, color=SKY, linewidth=0.45, zorder=2, alpha=0.9)
+    med = np.nanmedian(V, axis=0)
+    ax.plot(range(len(cols)), med, color=BLUE_D, linewidth=1.3, zorder=4)
+    ax.scatter(range(len(cols)), med, s=16, facecolor=BLUE_D, edgecolor=WHITE, linewidth=0.6, zorder=5)
+    for i, m in enumerate(med):
+        tag(ax, i + 0.09, m + 0.075, f"{m:.2f}", ha="left")
+    refline(ax, y=1)
+    ax.set_xticks(range(len(cols)), xl)
+    ax.set_xlim(-0.3, len(cols) - 0.55)
+    ax.set_ylim(0.7, 2.25)
+    ax.set_xlabel("Distance between neighbouring places (m)")
+    ax.set_ylabel("Same category as neighbour, O / E2")
+    style(ax, grid="y")
+    ax.legend(handles=[Line2D([], [], color=BLUE_D, linewidth=1.3, marker="o", markersize=3, markeredgecolor=WHITE,
+                              markeredgewidth=0.5, label=f"median of {len(ok)} cities"),
+                       Line2D([], [], color=SKY, linewidth=0.8, label="single cities")],
+              loc="upper right", borderaxespad=0.3, handlelength=1.6, labelspacing=0.3)
+
+
+def p_local_diversity(ax, L):
+    """Local diversity against the street shuffled (order) and the city shuffled (total)."""
+    d = L[(L.level == "l2") & (L["sample"] == "common")].copy()
+    d["vsN2"] = d.D_obs / d.D_N2
+    d["vsN1"] = d.D_obs / d.D_N1
+    rs = sorted(d.r.unique())
+    for key, col_l, col_d, off, name in (("vsN1", PINK, RED_D, 0.14, "relative to N1 (total)"),
+                                         ("vsN2", SKY, BLUE_D, -0.14, "relative to N2 (order)")):
+        meds = []
+        for i, r_ in enumerate(rs):
+            v = d[d.r == r_][key].values
+            ax.scatter(i + off + jitter(len(v), 0.09, 20 + i), v, s=5, facecolor=col_l, edgecolor="none", zorder=2)
+            meds.append(np.median(v))
+        ax.plot(np.arange(len(rs)) + off, meds, color=col_d, linewidth=1.3, zorder=4, label=name)
+        ax.scatter(np.arange(len(rs)) + off, meds, s=16, facecolor=col_d, edgecolor=WHITE, linewidth=0.6, zorder=5)
+        for i, mm_ in enumerate(meds):
+            if i in (0, 2, 4):
+                tag(ax, i + off + (0.2 if key == "vsN2" else -0.2), mm_, f"{mm_:.3f}",
+                    ha="left" if key == "vsN2" else "right")
+    refline(ax, y=1)
+    ax.set_xticks(range(len(rs)), [f"{r_:g}" for r_ in rs])
+    ax.set_xlim(-0.5, len(rs) - 0.5)
+    ax.set_ylim(0.80, 1.085)
+    ax.set_yticks([0.80, 0.85, 0.90, 0.95, 1.00])
+    ax.set_xlabel("Window: number of consecutive sites, r")
+    ax.set_ylabel("Local diversity, observed / expected")
+    style(ax, grid="y")
+    h, l_ = ax.get_legend_handles_labels()
+    ax.legend(handles=h[::-1] + [Line2D([], [], color=MUTED, linewidth=0.8)],
+              labels=l_[::-1] + ["entropy of the whole street (unchanged by N2)"],
+              loc="upper left", borderaxespad=0.3, handlelength=1.6, labelspacing=0.25, ncol=1)
+
+
+def p_long_runs(ax, RL, R2):
+    """Runs of at least k like sites against N3, per city: six letters and level-2 categories."""
     lengths = [2, 3, 4, 5, 6]
     tl = city_tails(RL, lengths)
     t2 = city_tails(R2, lengths[:-1])
@@ -705,25 +683,14 @@ def fig3(a):
     ax.set_xlim(-0.5, len(lengths) - 0.5)
     ax.set_ylim(0.84, 1.26)
     ax.set_yticks([0.9, 1.0, 1.1, 1.2])
-    ax.set_xlabel("Run of at least k like sites (below: cities above N3)")
+    ax.set_xlabel("Run of at least k like sites\n(below: cities above N3)")
     ax.set_ylabel("Runs, observed / N3")
     style(ax, grid="y")
     ax.legend(loc="upper left", borderaxespad=0.2, handlelength=1.5, labelspacing=0.25)
-    panel(ax, "a", "Long runs exceed what pairs imply", dx=-pts(9))
 
-    # ---- b: themed streets, theme in one block
-    ax = fig.add_axes([fx(78), y1, fx(33), fy(r1)])
-    Dk = D[D.kept].copy()
-    by_region(ax, Dk, "theme_block", "Theme in one block, observed / N2", seed=51, ref=1, xlim=(0.5, 2.9))
-    ax.set_xticks([0.5, 1, 1.5, 2, 2.5])
-    panel(ax, "b", "Themes form one block", dx=-pts(18))
 
-    # ---- c: who stands next door (letters; pairs of categories)
-    x0c, x1c = fx(121), fx(178)
-    wc = x1c - x0c
-    wm_ = fx(31)
-    hm_ = wm_ * 180 / H
-    axm = fig.add_axes([x1c - wm_ - fx(1.5), top - hm_, wm_, hm_])
+def p_next_door_matrix(ax, T, cbar_pos=(0.47, 0.80, 0.50, 0.05)):
+    """Six letters: who stands next door (O / E2, median city); bold where the rule holds."""
     n = len(LETTERS)
     Amat = np.full((n, n), np.nan)
     txt, bold = {}, {}
@@ -732,14 +699,21 @@ def fig3(a):
         Amat[i, j] = np.log2(r.med_ord)
         txt[i, j] = f"{r.med_ord:.2f}"
         bold[i, j] = r.order_rule in ("together", "apart")
-    matrix6(axm, Amat, txt, bold, 0.25, "next door, O / E2\n(median city)", cbar_pos=(0.47, 0.80, 0.50, 0.05))
-    panel(axm, "c", "Who stands next door", dx=-pts(180 * (axm.get_position().x0 - x0c)), dy=5)
-    # the 880 pairs of different categories, by rule
+    matrix6(ax, Amat, txt, bold, 0.25, "next door, O / E2\n(median city)", cbar_pos=cbar_pos)
+
+
+def pair_classes(P):
     wm = P[P.well_measured & ~P.self]
     cnt = wm.order_rule.value_counts()
+    free = int(cnt.get("free", 0))
+    weak = int(cnt.get("weakly together", 0)) + int(cnt.get("weakly apart", 0))
+    return wm, cnt, free, weak
+
+
+def p_pair_bar(axb, P, legend_anchor=(-0.005, -0.3), fs=5.2):
+    """The pairs of different categories by rule, as one stacked bar."""
+    wm, cnt, free, weak = pair_classes(P)
     cls = [("together", BLUE), ("weakly together", SKY), ("free", "#e4e4e4"), ("weakly apart", PINK), ("apart", RED)]
-    yb = top - hm_ - fy(14.5)
-    axb = fig.add_axes([x0c, yb, wc, fy(3.0)])
     left = 0
     for key, col in cls:
         k = int(cnt.get(key, 0))
@@ -748,62 +722,18 @@ def fig3(a):
     axb.set_xlim(0, len(wm))
     axb.set_ylim(-0.5, 0.5)
     bare(axb)
-    free = int(cnt.get("free", 0))
-    weak = int(cnt.get("weakly together", 0)) + int(cnt.get("weakly apart", 0))
-    axb.set_title(f"{len(wm)} pairs of different categories: {(free + weak) / len(wm):.0%} have no strong preference", fontsize=5.5,
-                  color=INK, loc="left", pad=2.5)
-    axb.legend(handles=[Patch(facecolor=BLUE, edgecolor="none",
-                              label=f"together {cnt.get('together', 0)}"),
+    axb.set_title(f"{len(wm)} pairs of different categories: {(free + weak) / len(wm):.0%} have no strong preference",
+                  fontsize=5.5, color=INK, loc="left", pad=2.5)
+    axb.legend(handles=[Patch(facecolor=BLUE, edgecolor="none", label=f"together {cnt.get('together', 0)}"),
                         Patch(facecolor=SKY, edgecolor="none", label=f"weak {weak}"),
                         Patch(facecolor="#e4e4e4", edgecolor="none", label=f"none {free}"),
                         Patch(facecolor=RED, edgecolor="none", label=f"apart {cnt.get('apart', 0)}")],
-               loc="upper left", bbox_to_anchor=(-0.005, -0.3), ncol=4, handlelength=0.8, handleheight=0.7,
-               columnspacing=1.0, handletextpad=0.35, fontsize=5.2, borderaxespad=0)
-    # strongest pairs in each direction: names at the left, values at the right
-    short = {"performing_arts_venue": "performing arts", "building_or_construction_service": "construction service",
-             "social_or_community_service": "community service", "sport_or_fitness_facility": "sport facility",
-             "sport_or_recreation_club": "sport club", "technical_service": "technical service"}
-    nm = lambda x: short.get(x, lab(x))
-    named = wm[~wm.a.isin(DOMAIN_NAME) & ~wm.b.isin(DOMAIN_NAME)]
-    att = named[named.order_rule == "together"].sort_values("med_ord", ascending=False).head(12)
-    av = named[named.order_rule == "apart"].sort_values("med_ord").head(12)
-    ylist_top = yb - fy(8.5)
-    wbar = fx(15.5)
-    axl = fig.add_axes([x1c - wbar - fx(5.5), y2, wbar, ylist_top - y2])
-    y, rows, heads = 0.0, [], []
-    for text, d in (("Together: the 12 strongest pairs", att), ("Apart: the 12 strongest pairs", av)):
-        heads.append((y, text))
-        y += 1.1
-        for _, r in d.iterrows():
-            same = r.above_ord if r.med_ord >= 1 else r.below_ord
-            rows.append((y, f"{nm(r.a)} – {nm(r.b)}", r.med_ord, same / r.cities))
-            y += 1.0
-        y += 0.5
-    tr = axl.get_yaxis_transform()
-    xname = -(axl.get_position().x0 - x0c) / axl.get_position().width
-    for k, (yi, name, v, sh) in enumerate(rows):
-        c, ce = (BLUE, BLUE_D) if v >= 1 else (RED, RED_D)
-        if k % 2 == 0:
-            axl.add_patch(Rectangle((xname, yi - 0.5), 1 - xname + 0.36, 1.0, transform=tr, facecolor=GREY,
-                                    edgecolor="none", clip_on=False, zorder=0))
-        axl.plot([1, v], [yi, yi], color=c, linewidth=1.3, zorder=2, solid_capstyle="butt")
-        axl.scatter([v], [yi], s=9, facecolor=c, edgecolor=ce, linewidth=0.4, zorder=3)
-        axl.text(xname + 0.02, yi, name, transform=tr, fontsize=5.0, color=INK, ha="left", va="center")
-        axl.text(1.35, yi, f"{sh * 100:.0f}%", transform=tr, fontsize=5.0, color=INK2, ha="right", va="center")
-    for yi, text in heads:
-        axl.text(xname, yi, text, transform=tr, fontsize=5.5, fontweight="bold", color=INK, ha="left", va="center")
-    axl.text(1.35, 0, "cities", transform=tr, fontsize=5, color=MUTED, ha="right", va="center")
-    axl.axvline(1, color=MUTED, linewidth=0.7, zorder=1)
-    axl.set_xlim(0.76, 1.46)
-    axl.set_ylim(y - 0.9, -0.7)
-    axl.set_yticks([])
-    axl.set_xticks([0.8, 1.0, 1.2, 1.4])
-    axl.set_xlabel("Next door, O / E2\n(median city)")
-    style(axl)
-    axl.spines["left"].set_visible(False)
+               loc="upper left", bbox_to_anchor=legend_anchor, ncol=4, handlelength=0.8, handleheight=0.7,
+               columnspacing=1.0, handletextpad=0.35, fontsize=fs, borderaxespad=0)
 
-    # ---- d: how different functions meet
-    ax = fig.add_axes([fx(13), y2, fx(29), fy(r2)])
+
+def p_meet_pairs(ax, M):
+    """The 15 pairs of letters: alternation and hand-over against N3."""
     Ms = M.sort_values("median_interleave_log2", ascending=True).reset_index(drop=True)
     for i, r in Ms.iterrows():
         ax.plot([r.switch_vs_N3, r.alternate_vs_N3], [i, i], color=MID, linewidth=0.8, zorder=1)
@@ -820,7 +750,7 @@ def fig3(a):
     ax.set_ylim(-0.7, len(Ms) + 0.6)
     ax.set_xlim(0.9, 1.175)
     ax.set_xticks([0.9, 1.0, 1.1])
-    ax.set_xlabel("Observed / N3")
+    ax.set_xlabel("Observed / N3\n(bold: cities, P < 0.01)")
     style(ax, grid="x")
     ax.tick_params(axis="y", length=0)
     ax.spines["left"].set_visible(False)
@@ -828,11 +758,13 @@ def fig3(a):
                               markeredgewidth=0.4, markersize=3.6, label="alternation A-B-A-B"),
                        Line2D([], [], marker="o", linestyle="", markerfacecolor=RED, markeredgecolor=RED_D,
                               markeredgewidth=0.4, markersize=3.6, label="hand-over A-A-B-B")],
-              loc="lower left", bbox_to_anchor=(-0.2, 1.0), ncol=2, handletextpad=0.1, columnspacing=0.6,
+              loc="lower left", bbox_to_anchor=(-0.3, 1.0), ncol=1, handletextpad=0.1, labelspacing=0.2,
               borderaxespad=0.1)
-    panel(ax, "d", "Different functions interleave where they meet", dx=-pts(9), dy=14)
+    return int((M.interleave_above > M.interleave_below).sum()), len(M)
 
-    ax = fig.add_axes([fx(55), y2, fx(27), fy(r2)])
+
+def p_meet_noise(ax, A):
+    """Alternation over hand-over by the minimum gap between sites, against positional error alone."""
     NT = noise_table(A)
     xs = np.arange(len(NT))
     for i, r in enumerate(NT):
@@ -849,13 +781,15 @@ def fig3(a):
     ax.set_xlim(-0.45, len(NT) - 0.4)
     ax.set_ylim(0.75, 1.72)
     ax.set_yticks([0.8, 1.0, 1.2, 1.4, 1.6])
-    ax.set_xlabel("Minimum gap between sites (below: cities > 1)")
+    ax.set_xlabel("Minimum gap between sites\n(below: cities above 1)")
     ax.set_ylabel("Alternation / hand-over")
     style(ax, grid="y")
     ax.legend(loc="upper left", borderaxespad=0.1, handlelength=1.7, labelspacing=0.2, fontsize=5.2)
 
-    wi = fx(25)
-    ax = fig.add_axes([fx(92), y2 + fy(r2) - wi * 180 / H, wi, wi * 180 / H])
+
+def p_insert_matrix(ax, I):
+    """Single inserts A-x-A against N3 by host and insert (six letters)."""
+    n = len(LETTERS)
     Imat = np.full((n, n), np.nan)
     txt, bold = {}, {}
     for _, r in I.iterrows():
@@ -868,213 +802,76 @@ def fig3(a):
     ax.set_xlabel(f"Insert x in A-x-A,\nobserved / N3 ({above} of {len(I)}\nabove 1; bold: P < 0.01)")
     ax.set_ylabel("Host A", labelpad=1)
 
-    # ---- e: map of runs, observed and shuffled
-    city = a.map_city
-    if not map_inputs(base, a.input, city):
-        fig.text(0.5, y3 + fy(r3) / 2, MAP_NOTE.format(city=cname(city)), fontsize=6, color=MUTED, ha="center", va="center")
-        fig.text(fx(3), y3 + fy(r3) + 13 / 72 / fig.get_figheight(), "e", fontsize=8, fontweight="bold", color=INK)
-        save(fig, out, "fig3_interleaved_seams")
-        return
-    st = MS[MS.city == city].iloc[0]
-    side = a.map_km * 1000
-    cx, cy = st.window_x0 + st.window_km * 500, st.window_y0 + st.window_km * 500
-    win = (cx - side / 2, cy - side / 2, cx + side / 2, cy + side / 2)
-    layers = city_layers(base, a.input, city, window=win)
-    wmap, gap = fx(r3), fx(5)
-    xm0 = fx(4.5)
-    names = [("observed", "Observed", st.share_run_obs), ("N2", "Shuffled within each street (N2)", st.share_run_N2),
-             ("N1", "Shuffled across the city (N1)", st.share_run_N1)]
-    axes = []
-    for k, (world, name, share) in enumerate(names):
-        ax = fig.add_axes([xm0 + k * (wmap + gap), y3, wmap, fy(r3)])
-        draw_run_map(ax, layers, world, win, scalebar=500 if k == 0 else 0)
-        ax.set_title(name, fontsize=6, color=INK, loc="left", pad=3)
-        ax.text(1.0, 1.015, f"{share:.1%} of streets", transform=ax.transAxes, fontsize=6, color=BLUE_D, ha="right",
-                va="bottom", fontweight="bold")
-        axes.append(ax)
-    panel(axes[0], "e", f"Streets with a run of at least three like sites, {cname(city)}", dx=0, dy=13)
-    fig.legend(handles=[Line2D([], [], color=BLUE_D, linewidth=1.6, label="run of ≥ 3 sites of the same category"),
-                        Line2D([], [], color="#bdbdbd", linewidth=1.0, label="street with ≥ 3 sites"),
-                        Line2D([], [], color="#dcdcdc", linewidth=0.7, label="other streets")],
-               loc="upper left", bbox_to_anchor=(xm0 - fx(0.5), y3 - fy(2.0)), ncol=3, handlelength=1.6,
-               columnspacing=1.6, borderaxespad=0, fontsize=5.5)
-    fig.text(xm0 + 3 * wmap + 2 * gap, y3 - fy(2.2), f"{side / 1000:g} × {side / 1000:g} km of the study area; shares: all "
-             f"{int(st.streets_ge3):,} streets with ≥ 3 sites, mean of {int(st.n_shuffles)} shuffles",
-             fontsize=5.3, color=INK2, ha="right", va="top")
-    save(fig, out, "fig3_interleaved_seams")
 
-
-def fig4(a):
-    from scipy.stats import spearmanr
-    base, checks, out = a.base, a.checks, a.out
-    Lb = read(base, "linkers/R3/_linkers_labels.csv")
-    U = read(base, "joints/_units_linkers.csv")
-    F = read(base, "sequence/main/R3/_flanks_consistency.csv")
-    N = read(base, "networks/R3/_labels.csv")
-    Dj = read(checks, "D_join_prob.csv")
-    TY = per_city(base, "street_types/R3/*/types.csv")
-    if any(x is None for x in (Lb, U, F, N, Dj, TY)):
-        return
-    j = Lb[(Lb.measure == "joins") & (Lb.null == "N2") & (Lb.cities >= 20)].sort_values(
-        "pooled_ratio", ascending=False).reset_index(drop=True)
-    nrow = len(j)
-    pitch = 1.9                                             # mm per category row (5 pt text)
-    hrank = nrow * pitch
-    hgrp = 12.0
-    lead = 10.0                                             # room above the group strip (axis on top)
-    H = 8 + lead + hgrp + 11 + hrank + 13
-    fig = new_fig(H)
-    fy = lambda mm: mm / H
-    fx = lambda mm: mm / 180
-    pts = lambda mm: mm * MM * 72
-    top = 1 - fy(8)
-    C1, C2 = 1.04, 1.72                                     # value and city-count columns of panel a (axes units)
-
-    def gcol(label):
-        g = GROUP_OF.get(label)
-        return (GROUP_COLOR[g], GROUP_EDGE[g]) if g else ("#dedede", "#b9b9b9")
-
-    # ---- a: groups (top strip) and all categories (ranking)
-    xa, wa = fx(38), fx(21)
-    ax = fig.add_axes([xa, top - fy(lead + hgrp), wa, fy(hgrp)])
-    Us = U[U.unit == "segment"]
+def p_group_strip(ax, values, fmt, C1, C2, lo, hi, seed=70, labels=True, summary=None):
+    """One row per predefined group: a point per city, the median (or the value given in summary) as a bar,
+    and two columns of numbers at the right. values: {group: array of city values}."""
+    tr = ax.get_yaxis_transform()
     for i, g in enumerate(GROUP_KEYS):
-        v = Us[Us.group == g].vs_other.dropna().values
-        ax.scatter(np.clip(v, 0.865, 1.135), i + jitter(len(v), 0.22, 70 + i), s=3.5, facecolor=GROUP_COLOR[g],
-                   edgecolor="none", alpha=0.45, zorder=2)
-        m = np.median(v)
+        v = np.asarray(values[g], float)
+        v = v[np.isfinite(v)]
+        ax.scatter(np.clip(v, lo + 0.005, hi - 0.005), i + jitter(len(v), 0.22, seed + i), s=3.5,
+                   facecolor=GROUP_COLOR[g], edgecolor="none", alpha=0.45, zorder=2)
+        m = np.median(v) if summary is None else summary[g]
         ax.plot([m, m], [i - 0.4, i + 0.4], color=GROUP_EDGE[g], linewidth=1.5, zorder=4, solid_capstyle="butt")
-        ax.text(C1, i, f"{(m - 1) * 100:+.1f}%".replace("-", "−"), transform=ax.get_yaxis_transform(), fontsize=5.5,
-                color=INK, ha="left", va="center")
-        ax.text(C2, i, f"{int((v > 1).sum())}/{len(v)}", transform=ax.get_yaxis_transform(), fontsize=5.5,
-                color=INK2, ha="right", va="center")
-        ax.text(-0.14, i, GROUP_TEXT[g], transform=ax.get_yaxis_transform(), fontsize=5.5, color=INK, ha="right",
+        ax.text(C1, i, fmt(m), transform=tr, fontsize=5.5, color=INK, ha="left", va="center")
+        ax.text(C2, i, f"{int((v > 1).sum())}/{len(v)}", transform=tr, fontsize=5.5, color=INK2, ha="right",
                 va="center")
-        ax.scatter([-0.07], [i], s=10, marker="o", facecolor=GROUP_COLOR[g], edgecolor=GROUP_EDGE[g], linewidth=0.4,
-                   transform=ax.get_yaxis_transform(), clip_on=False, zorder=5)
-    ax.text(C2, -1.0, "cities > 1", transform=ax.get_yaxis_transform(), fontsize=5, color=MUTED, ha="right",
-            va="center")
-    ax.text(C1, -1.0, "median", transform=ax.get_yaxis_transform(), fontsize=5, color=MUTED, ha="left", va="center")
-    ax.text(-1.76, -1.0, "Groups", transform=ax.get_yaxis_transform(), fontsize=5.5, color=INK, ha="left", va="center",
-            fontweight="bold")
+        if labels:
+            ax.text(-0.14, i, GROUP_TEXT[g], transform=tr, fontsize=5.5, color=INK, ha="right", va="center")
+            ax.scatter([-0.07], [i], s=10, marker="o", facecolor=GROUP_COLOR[g], edgecolor=GROUP_EDGE[g],
+                       linewidth=0.4, transform=tr, clip_on=False, zorder=5)
+    ax.text(C2, -1.0, "cities > 1", transform=tr, fontsize=5, color=MUTED, ha="right", va="center")
     refline(ax, x=1)
-    ax.set_xlim(0.86, 1.14)
+    ax.set_xlim(lo, hi)
     ax.set_ylim(len(GROUP_KEYS) - 0.45, -0.55)
     ax.set_yticks([])
-    ax.set_xticks([0.9, 1.0, 1.1])
-    ax.xaxis.tick_top()
-    ax.xaxis.set_label_position("top")
-    ax.set_xlabel("Joining two functions, relative to other\ncategories on the same streets (cities)", labelpad=3)
     style(ax, grid="x")
-    ax.spines["bottom"].set_visible(False)
-    ax.spines["top"].set_visible(True)
     ax.spines["left"].set_visible(False)
     ax.tick_params(axis="x", length=2)
-    panel_at(fig, fx(3), top + 5 / 72 / fig.get_figheight(), "a", "Standing between two functions")
 
-    ax = fig.add_axes([xa, top - fy(lead + hgrp + 11 + hrank), wa, fy(hrank)])
-    tr = ax.get_yaxis_transform()
-    for i, r in j.iterrows():
-        c, ce = gcol(r.label)
-        if i % 2 == 0:
-            ax.add_patch(Rectangle((-1.78, i - 0.5), 1.78 + C2 + 0.02, 1.0, transform=tr, facecolor=GREY,
-                                   edgecolor="none", clip_on=False, zorder=0))
-        ax.plot([1, r.pooled_ratio], [i, i], color=ce if GROUP_OF.get(r.label) else MID, linewidth=0.9, zorder=2,
-                solid_capstyle="butt")
-        ax.scatter([r.pooled_ratio], [i], s=9, facecolor=c, edgecolor=ce, linewidth=0.4, zorder=3)
-        ax.text(-0.06, i, lab(r.label), transform=tr, fontsize=5, color=INK, ha="right", va="center")
-        ax.text(C1, i, f"{r.pooled_ratio:.3f}", transform=tr, fontsize=5, color=INK, ha="left", va="center")
-        ax.text(C2, i, f"{r.above * 100:.0f}%", transform=tr, fontsize=5, color=INK2, ha="right", va="center")
-    ax.text(C1, -1.2, "O / N2", transform=tr, fontsize=5, color=MUTED, ha="left", va="center")
-    ax.text(C2, -1.2, "cities > 1", transform=tr, fontsize=5, color=MUTED, ha="right", va="center")
-    refline(ax, x=1)
-    ax.set_xlim(0.9, 1.06)
-    ax.set_ylim(nrow - 0.5, -0.5)
-    ax.set_yticks([])
-    ax.set_xticks([0.9, 0.95, 1.0, 1.05], ["0.90", "0.95", "1", "1.05"])
-    ax.set_xlabel(f"Joining two functions, O / N2\n(pooled; {nrow} categories in ≥ 20 cities)")
-    style(ax, grid="x")
-    ax.spines["left"].set_visible(False)
-    ax.text(-1.76, -1.2, "Categories", transform=tr, fontsize=5.5, color=INK, ha="left", va="center",
-            fontweight="bold")
 
-    # ---- b: neighbour diversity predicts joining
-    xb, wb, hb = fx(91), fx(36), 44
-    ax = fig.add_axes([xb, top - fy(hb), wb, fy(hb)])
-    D = Dj.dropna().copy()
-    D["j"] = D["mean"] * D["size"]
-    D["p"] = D.pred * D["size"]
-    Dg = D.groupby("c")[["j", "p", "size"]].sum()
-    Dp = pd.DataFrame({"pred": Dg.p / Dg["size"], "obs": Dg.j / Dg["size"]}).reindex(j.label).dropna()
-    rho = spearmanr(Dp.pred, Dp.obs).correlation
-    lo, hi = 0.69, 0.875
-    ax.set_xlim(0.745, 0.875)
-    ax.set_ylim(lo, 0.835)
-    ax.plot([lo, hi], [lo, hi], color=LINE, linewidth=0.7, zorder=1)
-    p0, p1 = ax.transData.transform([(0.75, 0.75), (0.80, 0.80)])
-    ax.text(0.752, 0.754, "observed = J", fontsize=5, color=MUTED, ha="left", va="bottom",
-            rotation=np.degrees(np.arctan2(p1[1] - p0[1], p1[0] - p0[0])), rotation_mode="anchor")
-    order = [l for l in Dp.index if not GROUP_OF.get(l)] + [l for l in Dp.index if GROUP_OF.get(l)]
-    for l in order:
-        c, ce = gcol(l)
-        ax.scatter([Dp.pred[l]], [Dp.obs[l]], s=10, facecolor=c, edgecolor=ce, linewidth=0.4, zorder=3 if GROUP_OF.get(l) else 2)
-    show = {"personal_or_beauty_service": (0.872, 0.757, "right"), "convenience_store": (0.872, 0.742, "right"),
-            "restaurant": (0.797, 0.713, "left"), "sport_or_recreation_club": (0.872, 0.829, "right"),
-            "financial_service": (0.872, 0.727, "right")}
-    for l, (tx, ty, ha) in show.items():
-        if l in Dp.index:
-            ax.annotate(lab(l), (Dp.pred[l], Dp.obs[l]), xytext=(tx, ty), textcoords="data", fontsize=5,
-                        color=INK2, ha=ha, va="center", zorder=5,
-                        arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.4, shrinkA=1.5, shrinkB=2.2))
-    ax.text(0.97, 0.04, f"Spearman ρ = {rho:.2f}\n{len(Dp)} categories", transform=ax.transAxes, fontsize=5.5,
-            color=INK, ha="right", va="bottom", linespacing=1.3)
-    ax.set_xticks([0.76, 0.80, 0.84])
-    ax.set_xlabel("Neighbour diversity, J (equation 5)")
-    ax.set_ylabel("Observed share of sites that join\ntwo different functions")
-    style(ax, grid="both")
-    panel(ax, "b", "Diverse neighbours, more joining", dx=-pts(13))
-
-    # ---- c: flanks of commercial runs
+def p_flanks(ax, F, wide=1.40, left=-1.32):
+    """Non-commercial categories beside a run of at least three shopping or food sites."""
     Fk = F[F.n >= 16].sort_values("pooled_ratio", ascending=False).reset_index(drop=True)
     Fk = Fk[~Fk.l2.isin(DOMAIN_NAME)].reset_index(drop=True)
     nf = len(Fk)
-    hc = nf * 1.9
-    xc, wc = fx(155), fx(16)
-    ax = fig.add_axes([xc, top - fy(hc), wc, fy(hc)])
     tr = ax.get_yaxis_transform()
     for i, r in Fk.iterrows():
         c, ce = gcol(r.l2)
         solid = r.n >= 20
         if i % 2 == 0:
-            ax.add_patch(Rectangle((-1.32, i - 0.5), 1.32 + 1.40, 1.0, transform=tr, facecolor=GREY, edgecolor="none",
+            ax.add_patch(Rectangle((left, i - 0.5), -left + wide, 1.0, transform=tr, facecolor=GREY, edgecolor="none",
                                    clip_on=False, zorder=0))
         ax.plot([1, r.pooled_ratio], [i, i], color=ce if GROUP_OF.get(r.l2) else MID, linewidth=0.9, zorder=2,
                 solid_capstyle="butt")
         ax.scatter([r.pooled_ratio], [i], s=9, facecolor=c if solid else WHITE, edgecolor=ce, linewidth=0.5, zorder=3)
         ax.text(-0.06, i, lab(r.l2), transform=tr, fontsize=5, color=INK, ha="right", va="center")
-        ax.text(1.36, i, f"{r.pooled_ratio:.2f}", transform=tr, fontsize=5, color=INK, ha="right", va="center")
+        ax.text(wide - 0.04, i, f"{r.pooled_ratio:.2f}", transform=tr, fontsize=5, color=INK, ha="right", va="center")
     refline(ax, x=1)
     ax.set_xlim(0.9, 1.115)
     ax.set_ylim(nf - 0.5, -0.5)
     ax.set_yticks([])
     ax.set_xticks([0.9, 1.0, 1.1])
-    ax.set_xlabel("Beside a run of ≥ 3 shopping or\nfood sites, relative to elsewhere\non the same street", x=0.35)
     style(ax, grid="x")
     ax.spines["left"].set_visible(False)
-    panel(ax, "c", "Beside commercial runs", dx=-pts(180 * (xc - fx(134))))
+    return nf
 
-    # ---- d: junctions and street ends, by type of street
+
+def flank_rows(F):
+    Fk = F[F.n >= 16]
+    return int((~Fk.l2.isin(DOMAIN_NAME)).sum())
+
+
+def p_junctions(ax, TY, head_x, K1=1.42, K2=1.93):
+    """Sites within 15 m of a junction and first or last sites, by group and type of street, against N2."""
+    TY = TY.copy()
     TY["group"] = TY.lab.map(GROUP_OF)
     TY = TY.dropna(subset=["group"])
     groups = ["everyday commerce", "personal services", "small public services"]
     stypes = [("mixed", "Mixed streets"), ("commercial", "Commercial streets"),
               ("services_and_business", "Business-service streets")]
-    hd = 50
-    yd = top - fy(hb) - fy(23) - fy(hd)
-    xd, wd = xb + fx(9), wb - fx(9 + 13)
-    ax = fig.add_axes([xd, yd, wd, fy(hd)])
     tr = ax.get_yaxis_transform()
-    K1, K2 = 1.42, 1.93                                     # count columns (axes units)
     y, heads = 0.0, []
     for st, name in stypes:
         heads.append((y, name))
@@ -1095,11 +892,11 @@ def fig4(a):
                 ax.text(kx, y, f"{(r > 1).sum()}/{len(r)}", transform=tr, fontsize=5, color=INK2, ha="right",
                         va="center")
             ax.text(-0.06, y, g, transform=tr, fontsize=5.5, color=INK, ha="right", va="center")
+            ax.scatter([-0.06 - 0.0], [y], s=0)
             y += 1.0
         y += 0.35
     for yi, name in heads:
-        ax.text(-(xd - xb + fx(13)) / wd, yi, name, transform=tr, fontsize=5.5, color=INK, ha="left", va="center",
-                fontweight="bold")
+        ax.text(head_x, yi, name, transform=tr, fontsize=5.5, color=INK, ha="left", va="center", fontweight="bold")
     ax.scatter([K1 - 0.17], [0], s=13, marker="o", facecolor=BLUE, edgecolor=BLUE_D, linewidth=0.6, transform=tr,
                clip_on=False)
     ax.scatter([K2 - 0.17], [0], s=10, marker="D", facecolor=WHITE, edgecolor=LILAC_D, linewidth=0.6, transform=tr,
@@ -1117,54 +914,502 @@ def fig4(a):
                               markeredgewidth=0.6, markersize=3.6, label="within 15 m of a junction"),
                        Line2D([], [], marker="D", linestyle="", markerfacecolor=WHITE, markeredgecolor=LILAC_D,
                               markeredgewidth=0.6, markersize=3.2, label="first or last site")],
-              loc="lower left", bbox_to_anchor=(-(xd - xb + fx(13)) / wd - 0.03, 1.07), ncol=2, handletextpad=0.1,
+              loc="lower left", bbox_to_anchor=(head_x - 0.03, 1.07), ncol=2, handletextpad=0.1,
               columnspacing=0.8, borderaxespad=0.1)
-    panel(ax, "d", "Junctions and street ends", dx=-pts(13 + 9), dy=24)
 
-    # ---- e: not revealed by counts or by raw centrality
+
+def join_ranking(Lb):
+    """Categories in at least 20 cities: joining two functions against N2, with the sign test across cities."""
+    j = Lb[(Lb.measure == "joins") & (Lb.null == "N2") & (Lb.cities >= 20)].sort_values(
+        "pooled_ratio", ascending=False).reset_index(drop=True)
+    j["above_n"] = np.round(j.above * j.cities).astype(int)
+    j["p"] = [sign_p(k, n) for k, n in zip(j.above_n, j.cities)]
+    j["sig"] = j.p < 0.01
+    return j
+
+
+def diversity_table(Dj, labels):
+    """Observed share of joining sites and neighbour diversity J per category, pooled over cities."""
+    D = Dj.dropna().copy()
+    D["j"] = D["mean"] * D["size"]
+    D["p"] = D.pred * D["size"]
+    Dg = D.groupby("c")[["j", "p", "size"]].sum()
+    return pd.DataFrame({"pred": Dg.p / Dg["size"], "obs": Dg.j / Dg["size"]}).reindex(labels).dropna()
+
+
+def p_region_pooled(axp, B3, f, title, ylabels):
+    """One rule pooled over the cities of each region (95% interval)."""
+    rows = ["All"] + REGIONS
+    d = B3[B3.feature == f].set_index("region")
+    conv = (lambda v: 2 ** v) if f.endswith("log2") else (lambda v: v)
+    for i, g in enumerate(rows):
+        if i % 2 == 1:
+            axp.axhspan(i - 0.5, i + 0.5, color=GREY, linewidth=0, zorder=0)
+        m, lo, hi = conv(d.pooled[g]), conv(d.lo[g]), conv(d.hi[g])
+        sure = (lo > 1) or (hi < 1)
+        col = (BLUE_D if m > 1 else RED_D) if sure else MUTED
+        axp.plot([lo, hi], [i, i], color=col, linewidth=0.9, zorder=2, solid_capstyle="butt")
+        axp.scatter([m], [i], s=11 if g == "All" else 8, marker="D" if g == "All" else "o",
+                    facecolor=col if sure else WHITE, edgecolor=col, linewidth=0.6, zorder=3)
+    refline(axp, x=1)
+    lo, hi = conv(d.lo.min()), conv(d.hi.max())
+    span = max(hi - 1, 1 - lo) * 1.12
+    left, right = (1 - span * 0.35, 1 + span) if hi - 1 > 1 - lo else (1 - span, 1 + span * 0.35)
+    axp.set_xlim(left, right)
+    step = 0.02 if span < 0.07 else 0.05 if span < 0.16 else 0.1
+    ticks = [t for t in np.round(np.arange(0.5, 1.6, step), 2) if left <= t <= right]
+    axp.set_xticks(ticks, [f"{t:g}" for t in ticks])
+    axp.set_ylim(len(rows) - 0.5, -0.5)
+    axp.set_yticks(range(len(rows)))
+    axp.set_yticklabels((["all 47 cities"] + [REGION_TEXT.get(g, g).replace("\n", " ") for g in REGIONS])
+                        if ylabels else [])
+    axp.set_title(title, fontsize=5.5, color=INK, pad=2.5, linespacing=1.05)
+    style(axp, grid="x")
+    axp.tick_params(axis="y", length=0)
+    axp.spines["left"].set_visible(False)
+
+
+# ============================================================================= Fig 2
+def fig2(a):
+    """Runs and seams: like functions stand together in two layers, runs are longer than pairs imply, and
+    different functions interleave where they meet."""
+    base, checks, out = a.base, a.checks, a.out
+    G = read(base, "grammar/R3/_grammar_l2_labels.csv")
+    T = read(base, "grammar/R3/_grammar_letters6.csv")
+    P = read(base, "grammar/R3/_grammar_l2_pairs.csv")
+    M = read(base, "grammar/R3/_mixing_letters6.csv")
+    I = read(base, "grammar/R3/_inserts_letters6.csv")
+    RL = per_city(base, "phrases/R3/*/runs.csv")
+    R2 = per_city(base, "grammar/R3/*/runs_l2.csv")
+    A = read(checks, "A_interleave_noise.csv")
+    MS = read(base, "maps_R3/street_map_stats.csv")
+    if any(x is None for x in (G, T, P, M, I, RL, R2, A, MS)):
+        return
+    r1, r2, r3 = 50, 46, 54                                 # row heights (mm)
+    g1, g2 = 20, 22                                         # gaps between rows (mm)
+    H = 8 + r1 + g1 + r2 + g2 + r3 + 9
+    fig = new_fig(H)
+    fy = lambda mm: mm / H                                  # mm -> figure fraction
+    fx = lambda mm: mm / 180
+    pts = lambda mm: mm * MM * 72
+    top = 1 - fy(8)
+    y1 = top - fy(r1)
+    y2 = y1 - fy(g1) - fy(r2)
+    y3 = y2 - fy(g2) - fy(r3)
+
+    # ---- a: like with like in two layers
+    ax = fig.add_axes([fx(13), y1, fx(84), fy(r1)])
+    share = p_two_layers(ax, G)
+    panel(ax, "a", "Like functions stand together, in two layers", dx=-pts(9))
+
+    # ---- b: who stands next door (six letters) and the pairs of categories
+    x0b, x1b = fx(116), fx(178)
+    wm_ = fx(31)
+    hm_ = wm_ * 180 / H
+    axm = fig.add_axes([x0b + fx(25), top - hm_, wm_, hm_])
+    p_next_door_matrix(axm, T)
+    panel(axm, "b", "Who stands next door", dx=-pts(25 + 5), dy=5)
+    axb = fig.add_axes([x0b - fx(4), y1 + fy(5.5), x1b - x0b + fx(4), fy(3.0)])
+    p_pair_bar(axb, P)
+
+    # ---- c: long runs against N3
+    ax = fig.add_axes([fx(13), y2, fx(33), fy(r2)])
+    p_long_runs(ax, RL, R2)
+    panel(ax, "c", "Runs are longer than pairs imply", dx=-pts(9), dy=16)
+
+    # ---- d: alternation and hand-over, the 15 pairs of letters
+    ax = fig.add_axes([fx(65), y2, fx(27), fy(r2)])
+    p_meet_pairs(ax, M)
+    panel(ax, "d", "Functions interleave at seams", dx=-pts(11), dy=16)
+
+    # ---- e: positional error
+    ax = fig.add_axes([fx(109), y2, fx(31), fy(r2)])
+    p_meet_noise(ax, A)
+    panel(ax, "e", "Beyond positional error", dx=-pts(10), dy=16)
+
+    # ---- f: single inserts
+    wi = fx(26)
+    ax = fig.add_axes([fx(152), y2 + fy(r2) - wi * 180 / H, wi, wi * 180 / H])
+    p_insert_matrix(ax, I)
+    panel(ax, "f", "Single inserts", dx=-pts(8), dy=16)
+
+    # ---- g: map of runs, observed and shuffled
+    city = a.map_city
+    if not map_inputs(base, a.input, city):
+        fig.text(0.5, y3 + fy(r3) / 2, MAP_NOTE.format(city=cname(city)), fontsize=6, color=MUTED, ha="center", va="center")
+        fig.text(fx(3), y3 + fy(r3) + 13 / 72 / fig.get_figheight(), "g", fontsize=8, fontweight="bold", color=INK)
+        save(fig, out, "fig2_runs_and_seams")
+        return
+    st = MS[MS.city == city].iloc[0]
+    side = a.map_km * 1000
+    cx, cy = st.window_x0 + st.window_km * 500, st.window_y0 + st.window_km * 500
+    win = (cx - side / 2, cy - side / 2, cx + side / 2, cy + side / 2)
+    layers = city_layers(base, a.input, city, window=win)
+    wmap, gap = fx(r3), fx(5)
+    xm0 = fx(4.5)
+    names = [("observed", "Observed", st.share_run_obs), ("N2", "Shuffled within each street (N2)", st.share_run_N2),
+             ("N1", "Shuffled across the city (N1)", st.share_run_N1)]
+    axes = []
+    for k, (world, name, share_) in enumerate(names):
+        ax = fig.add_axes([xm0 + k * (wmap + gap), y3, wmap, fy(r3)])
+        draw_run_map(ax, layers, world, win, scalebar=500 if k == 0 else 0)
+        ax.set_title(name, fontsize=6, color=INK, loc="left", pad=3)
+        ax.text(1.0, 1.015, f"{share_:.1%} of streets", transform=ax.transAxes, fontsize=6, color=BLUE_D, ha="right",
+                va="bottom", fontweight="bold")
+        axes.append(ax)
+    panel(axes[0], "g", f"Streets with a run of at least three like sites, {cname(city)}", dx=0, dy=13)
+    fig.legend(handles=[Line2D([], [], color=BLUE_D, linewidth=1.6, label="run of ≥ 3 sites of the same category"),
+                        Line2D([], [], color="#bdbdbd", linewidth=1.0, label="street with ≥ 3 sites"),
+                        Line2D([], [], color="#dcdcdc", linewidth=0.7, label="other streets")],
+               loc="upper left", bbox_to_anchor=(xm0 - fx(0.5), y3 - fy(2.0)), ncol=3, handlelength=1.6,
+               columnspacing=1.6, borderaxespad=0, fontsize=5.5)
+    fig.text(xm0 + 3 * wmap + 2 * gap, y3 - fy(2.2), f"{side / 1000:g} × {side / 1000:g} km of the study area; shares: all "
+             f"{int(st.streets_ge3):,} streets with ≥ 3 sites, mean of {int(st.n_shuffles)} shuffles",
+             fontsize=5.3, color=INK2, ha="right", va="top")
+    save(fig, out, "fig2_runs_and_seams")
+    return dict(share=share)
+
+
+# ============================================================================= Fig 3
+def fig3(a):
+    """Who stands between different functions: the predefined groups and all categories, the consistency
+    across cities, the flanks of commercial runs, junctions and street ends, and the exact test."""
+    base, checks, out = a.base, a.checks, a.out
+    Lb = read(base, "linkers/R3/_linkers_labels.csv")
+    U = read(base, "joints/_units_linkers.csv")
+    F = read(base, "sequence/main/R3/_flanks_consistency.csv")
+    TY = per_city(base, "street_types/R3/*/types.csv")
+    CS = read(base, "clear_seams/_groups.csv")
+    if any(x is None for x in (Lb, U, F, TY)):
+        return
+    j = join_ranking(Lb)
+    nrow = len(j)
+    pitch = 1.9                                             # mm per category row (5 pt text)
+    hrank = nrow * pitch
+    hgrp = 12.0
+    lead = 10.0                                             # room above the group strip (axis on top)
+    H = 8 + lead + hgrp + 11 + hrank + 13
+    fig = new_fig(H)
+    fy = lambda mm: mm / H
+    fx = lambda mm: mm / 180
+    pts = lambda mm: mm * MM * 72
+    top = 1 - fy(8)
+    C1, C2 = 1.04, 1.72                                     # value and city-count columns of panel a (axes units)
+
+    # ---- a: groups (top strip) and all categories (ranking)
+    xa, wa = fx(38), fx(21)
+    ax = fig.add_axes([xa, top - fy(lead + hgrp), wa, fy(hgrp)])
+    Us = U[U.unit == "segment"]
+    p_group_strip(ax, {g: Us[Us.group == g].vs_other.dropna().values for g in GROUP_KEYS},
+                  lambda m: f"{(m - 1) * 100:+.1f}%".replace("-", "−"), C1, C2, 0.86, 1.14)
+    tr = ax.get_yaxis_transform()
+    ax.text(C1, -1.0, "median", transform=tr, fontsize=5, color=MUTED, ha="left", va="center")
+    ax.text(-1.76, -1.0, "Groups", transform=tr, fontsize=5.5, color=INK, ha="left", va="center", fontweight="bold")
+    ax.set_xticks([0.9, 1.0, 1.1])
+    ax.xaxis.tick_top()
+    ax.xaxis.set_label_position("top")
+    ax.set_xlabel("Joining two functions, relative to other\ncategories on the same streets (cities)", labelpad=3)
+    ax.spines["bottom"].set_visible(False)
+    ax.spines["top"].set_visible(True)
+    panel_at(fig, fx(3), top + 5 / 72 / fig.get_figheight(), "a", "Standing between two functions")
+
+    ybot = top - fy(lead + hgrp + 11 + hrank)
+    ax = fig.add_axes([xa, ybot, wa, fy(hrank)])
+    tr = ax.get_yaxis_transform()
+    for i, r in j.iterrows():
+        c, ce = gcol(r.label)
+        if i % 2 == 0:
+            ax.add_patch(Rectangle((-1.78, i - 0.5), 1.78 + C2 + 0.02, 1.0, transform=tr, facecolor=GREY,
+                                   edgecolor="none", clip_on=False, zorder=0))
+        ax.plot([1, r.pooled_ratio], [i, i], color=ce if GROUP_OF.get(r.label) else MID, linewidth=0.9, zorder=2,
+                solid_capstyle="butt")
+        ax.scatter([r.pooled_ratio], [i], s=9, facecolor=c, edgecolor=ce, linewidth=0.4, zorder=3)
+        w = "bold" if r.sig else "normal"
+        ax.text(-0.06, i, lab(r.label), transform=tr, fontsize=5, color=INK, ha="right", va="center", fontweight=w)
+        ax.text(C1, i, f"{r.pooled_ratio:.3f}", transform=tr, fontsize=5, color=INK, ha="left", va="center",
+                fontweight=w)
+        ax.text(C2, i, f"{r.above_n}/{r.cities}", transform=tr, fontsize=5, color=INK if r.sig else INK2, ha="right",
+                va="center", fontweight=w)
+    ax.text(C1, -1.2, "O / N2", transform=tr, fontsize=5, color=MUTED, ha="left", va="center")
+    ax.text(C2, -1.2, "cities > 1", transform=tr, fontsize=5, color=MUTED, ha="right", va="center")
+    refline(ax, x=1)
+    ax.set_xlim(0.9, 1.06)
+    ax.set_ylim(nrow - 0.5, -0.5)
+    ax.set_yticks([])
+    ax.set_xticks([0.9, 0.95, 1.0, 1.05], ["0.90", "0.95", "1", "1.05"])
+    ax.set_xlabel(f"Joining two functions, O / N2\n(pooled; {nrow} categories in ≥ 20 cities)")
+    style(ax, grid="x")
+    ax.spines["left"].set_visible(False)
+    ax.text(-1.76, -1.2, "Categories", transform=tr, fontsize=5.5, color=INK, ha="left", va="center",
+            fontweight="bold")
+    n_up, n_dn = int((j.sig & (j.pooled_ratio > 1)).sum()), int((j.sig & (j.pooled_ratio < 1)).sum())
+    ax.text(-1.76, -2.75, f"bold: sign test across cities, P < 0.01 ({n_up} above, {n_dn} below)", transform=tr,
+            fontsize=5, color=INK2, ha="left", va="center")
+
+    # ---- b: consistency across cities
+    xb, wb, hb, ob = fx(94), fx(37), 44, 9.0
+    ax = fig.add_axes([xb, top - fy(ob + hb), wb, fy(hb)])
+    refline(ax, x=1)
+    ax.axhline(50, color=MUTED, linewidth=0.8, zorder=1)
+    order = pd.concat([j[~j.sig], j[j.sig]])
+    for _, r in order.iterrows():
+        c, ce = gcol(r.label)
+        if not GROUP_OF.get(r.label) and r.sig:
+            c, ce = "#b4b4b4", "#7d7d7d"
+        ax.scatter([r.pooled_ratio], [r.above * 100], s=11, facecolor=c if r.sig else WHITE, edgecolor=ce,
+                   linewidth=0.5, zorder=4 if r.sig else 2)
+    named = ["sport_or_fitness_facility", "personal_or_beauty_service", "wellness_service",
+             "social_or_community_service", "civic_organization", "restaurant", "alcoholic_beverage_venue",
+             "convenience_store", "casual_eatery", "non_alcoholic_beverage_venue"]
+    jn = j[j.label.isin(named)]
+    up = jn[jn.pooled_ratio > 1].sort_values("above", ascending=False)
+    dn = jn[jn.pooled_ratio < 1].sort_values("above", ascending=False)
+    short = {"social_or_community_service": "community service", "sport_or_fitness_facility": "fitness facility",
+             "sport_or_recreation_club": "recreation club", "personal_or_beauty_service": "beauty and personal care",
+             "travel_and_transportation": "travel (general)", "non_alcoholic_beverage_venue": "café or drinks venue"}
+    nm = lambda x: short.get(x, lab(x))
+    for d, x_t, y0, step, ha, rel in ((up, 0.9045, 94.0, -6.3, "left", (1.0, 0.5)), (dn, 1.0555, 43.0, -7.4, "right", (0.0, 0.5))):
+        for k, (_, r) in enumerate(d.iterrows()):
+            ax.annotate(nm(r.label), (r.pooled_ratio, r.above * 100), xytext=(x_t, y0 + k * step), textcoords="data",
+                        fontsize=5, color=INK, ha=ha, va="center", zorder=5,
+                        arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.35, shrinkA=1.0, shrinkB=2.0,
+                                        relpos=rel))
+    ax.set_xlim(0.90, 1.06)
+    ax.set_ylim(2, 100)
+    ax.set_xticks([0.9, 0.95, 1.0, 1.05], ["0.90", "0.95", "1", "1.05"])
+    ax.set_yticks([0, 25, 50, 75, 100])
+    ax.set_xlabel("Joining two functions, O / N2 (pooled)")
+    ax.set_ylabel("Cities in which the category\nis above 1 (%)")
+    style(ax, grid="both")
+    ax.legend(handles=[Line2D([], [], marker="o", linestyle="", markerfacecolor="#b4b4b4", markeredgecolor="#7d7d7d",
+                              markeredgewidth=0.5, markersize=3.4, label="sign test, P < 0.01"),
+                       Line2D([], [], marker="o", linestyle="", markerfacecolor=WHITE, markeredgecolor="#b9b9b9",
+                              markeredgewidth=0.5, markersize=3.4, label="not significant")],
+              loc="lower left", bbox_to_anchor=(0.0, 1.0), ncol=2, handletextpad=0.1, columnspacing=0.8,
+              borderaxespad=0.15)
+    panel_at(fig, fx(84), top + 5 / 72 / fig.get_figheight(), "b", "The same categories in city after city")
+
+    # ---- c: flanks of commercial runs
+    nf = flank_rows(F)
+    pc = 2.3
+    hc = nf * pc
+    xc, wc = fx(160), fx(12.5)
+    ax = fig.add_axes([xc, top - fy(hc), wc, fy(hc)])
+    p_flanks(ax, F, wide=1.44, left=-2.12)
+    ax.set_xlabel("Beside a run of ≥ 3 shopping or\nfood sites, relative to elsewhere\non the same street", x=0.1)
+    panel(ax, "c", "Beside commercial runs", dx=-pts(160 - 134))
+    hs = group_handles() + [Line2D([], [], marker="o", linestyle="", markerfacecolor=WHITE, markeredgecolor="#b9b9b9",
+                                   markeredgewidth=0.5, markersize=3.6, label="c: fewer than 20 cities")]
+    lg = fig.legend(handles=hs, loc="upper left", bbox_to_anchor=(fx(141), top - fy(hc) - fy(17)), ncol=1,
+                    handletextpad=0.2, borderaxespad=0, labelspacing=0.45, title="Groups defined before ranking",
+                    title_fontsize=5.5, alignment="left")
+    lg.get_title().set_color(INK)
+
+    # ---- d: junctions and street ends, by type of street
+    hd = 50
+    yd = top - fy(ob + hb) - fy(27) - fy(hd)
+    xd, wd = fx(102), fx(14)
+    ax = fig.add_axes([xd, yd, wd, fy(hd)])
+    p_junctions(ax, TY, head_x=-fx(18) / wd)
+    panel(ax, "d", "Corners and street ends", dx=-pts(18), dy=24)
+
+    # ---- e: exact test at clear seams (one site between two runs of other functions)
+    if CS is not None:
+        he = 12.0
+        xe, we = fx(114), fx(24)
+        ax = fig.add_axes([xe, ybot, we, fy(he)])
+        g = (CS[CS.test == "T1_wedge"] if "test" in CS else CS)
+        g = g[g.k == 1]
+        vals = {k: (lambda d: (d.O / d.E)[d.E >= 5].values)(g[g.group == k]) for k in GROUP_KEYS}
+        pooled = {k: g[g.group == k].O.sum() / g[g.group == k].E.sum() for k in GROUP_KEYS}
+        p_group_strip(ax, vals, lambda m: f"{m:.3f}", 1.06, 1.86, 0.86, 1.14, seed=90, summary=pooled)
+        ax.text(1.06, -1.0, "pooled", transform=ax.get_yaxis_transform(), fontsize=5, color=MUTED, ha="left", va="center")
+        ax.set_xticks([0.9, 1.0, 1.1])
+        ax.set_xlabel("One site between runs of two other functions,\nobserved / expected (exact; cities)")
+        panel_at(fig, fx(84), ybot + fy(he) + 12 / 72 / fig.get_figheight(), "e", "Exact test at clear seams")
+    save(fig, out, "fig3_between_functions")
+
+
+# ============================================================================= Fig 4
+def fig4(a):
+    """Generalists, hidden from counts and centrality: neighbour diversity predicts joining, the shuffle that
+    keeps every pair reproduces every category, centrality follows counts and joining follows neither."""
+    from scipy.stats import spearmanr
+    base, checks, out = a.base, a.checks, a.out
+    Lb = read(base, "linkers/R3/_linkers_labels.csv")
+    U = read(base, "joints/_units_linkers.csv")
+    N = read(base, "networks/R3/_labels.csv")
+    NC = read(base, "networks/R3/_cities.csv")
+    NG = read(base, "networks/R3/_groups.csv")
+    Dj = read(checks, "D_join_prob.csv")
+    if any(x is None for x in (Lb, U, N, NC, NG, Dj)):
+        return
+    j = join_ranking(Lb)
+    r1, r2, g1 = 46.0, 42.0, 21.0
+    H = 8 + r1 + g1 + r2 + 15
+    fig = new_fig(H)
+    fy = lambda mm: mm / H
+    fx = lambda mm: mm / 180
+    pts = lambda mm: mm * MM * 72
+    top = 1 - fy(8)
+    y1 = top - fy(r1)
+    y2 = y1 - fy(g1) - fy(r2)
+
+    # ---- a: neighbour diversity predicts joining
+    ax = fig.add_axes([fx(14), y1, fx(46), fy(r1)])
+    Dp = diversity_table(Dj, j.label)
+    rho = spearmanr(Dp.pred, Dp.obs).correlation
+    lo, hi = 0.69, 0.875
+    ax.set_xlim(0.745, 0.875)
+    ax.set_ylim(lo, 0.835)
+    ax.plot([lo, hi], [lo, hi], color=LINE, linewidth=0.7, zorder=1)
+    p0, p1 = ax.transData.transform([(0.75, 0.75), (0.80, 0.80)])
+    ax.text(0.752, 0.754, "observed = J", fontsize=5, color=MUTED, ha="left", va="bottom",
+            rotation=np.degrees(np.arctan2(p1[1] - p0[1], p1[0] - p0[0])), rotation_mode="anchor")
+    order = [l for l in Dp.index if not GROUP_OF.get(l)] + [l for l in Dp.index if GROUP_OF.get(l)]
+    for l in order:
+        c, ce = gcol(l)
+        ax.scatter([Dp.pred[l]], [Dp.obs[l]], s=10, facecolor=c, edgecolor=ce, linewidth=0.4, zorder=3 if GROUP_OF.get(l) else 2)
+    show = {"personal_or_beauty_service": (0.872, 0.746, "right"), "convenience_store": (0.872, 0.733, "right"),
+            "restaurant": (0.797, 0.713, "left"), "sport_or_recreation_club": (0.846, 0.829, "right"),
+            "financial_service": (0.872, 0.720, "right")}
+    for l, (tx, ty, ha) in show.items():
+        if l in Dp.index:
+            ax.annotate(lab(l), (Dp.pred[l], Dp.obs[l]), xytext=(tx, ty), textcoords="data", fontsize=5,
+                        color=INK2, ha=ha, va="center", zorder=5,
+                        arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.4, shrinkA=1.5, shrinkB=2.2))
+    ax.text(0.97, 0.04, f"Spearman ρ = {rho:.2f}\n{len(Dp)} categories", transform=ax.transAxes, fontsize=5.5,
+            color=INK, ha="right", va="bottom", linespacing=1.3)
+    ax.set_xticks([0.76, 0.80, 0.84])
+    ax.set_xlabel("Neighbour diversity, J (equation 5)")
+    ax.set_ylabel("Observed share of sites that join\ntwo different functions")
+    style(ax, grid="both")
+    panel(ax, "a", "Diverse neighbours, more joining", dx=-pts(11), dy=8)
+
+    # ---- b: against the shuffle that keeps every pair of neighbours, no category stands out
+    ax = fig.add_axes([fx(84), y1, fx(36), fy(r1)])
+    j3 = Lb[(Lb.measure == "joins") & (Lb.null == "N3")].set_index("label").pooled_ratio.reindex(j.label)
+    v2, v3 = j.pooled_ratio.values, j3.values
+    grouped = j.label.map(lambda l: bool(GROUP_OF.get(l))).values
+    for is_g in (False, True):
+        for l, x2, x3 in zip(j.label[grouped == is_g], v2[grouped == is_g], v3[grouped == is_g]):
+            c, ce = gcol(l)
+            ax.plot([x2, x3], [1, 0], color=ce if is_g else MID, linewidth=0.55 if is_g else 0.4, zorder=3 if is_g else 1,
+                    alpha=1.0 if is_g else 0.9)
+            ax.scatter([x2, x3], [1, 0], s=8, facecolor=c, edgecolor=ce, linewidth=0.35, zorder=4 if is_g else 2)
+    refline(ax, x=1, z=0)
+    for y_, v, va, dy in ((1, v2, "bottom", 0.085), (0, v3, "top", -0.085)):
+        ax.text(0.5, y_ + dy, f"{np.nanmin(v):.3f} to {np.nanmax(v):.3f}  (s.d. {np.nanstd(v, ddof=1):.3f})",
+                transform=ax.get_yaxis_transform(), fontsize=5.5, color=INK, ha="center", va=va)
+    ax.set_xlim(0.9, 1.06)
+    ax.set_ylim(-0.3, 1.3)
+    ax.set_yticks([1, 0], ["shuffled within\neach street (N2)", "shuffled, every\npair kept (N3)"])
+    ax.set_xticks([0.9, 0.95, 1.0, 1.05], ["0.90", "0.95", "1", "1.05"])
+    ax.set_xlabel(f"Joining two functions, observed / shuffled\n(pooled; {len(j)} categories)")
+    style(ax, grid="x")
+    ax.tick_params(axis="y", length=0)
+    ax.spines["left"].set_visible(False)
+    panel(ax, "b", "With every pair kept, no category stands out", dx=-pts(21), dy=8)
+
+    # ---- c: the four groups on counts, centrality and joining
+    xc, cw, ch = 150.0, 9.3, 7.2
+    ncol_, nrow_ = 3, len(GROUP_KEYS)
+    ax = fig.add_axes([fx(xc), top - fy(11 + nrow_ * ch), fx(ncol_ * cw), fy(nrow_ * ch)])
+    Us = U[U.unit == "segment"]
+    ng = NG.set_index("group")
+    for i, g in enumerate(GROUP_KEYS):
+        v = Us[Us.group == g].vs_other.dropna().values
+        cells = [(ng.sites_pct[g], f"{ng.sites_pct[g] * 100:.0f}", ng.sites_vs_other[g].replace(":", " : ")),
+                 (ng.betweenness_binary_pct[g], f"{ng.betweenness_binary_pct[g] * 100:.0f}",
+                  ng.betweenness_binary_vs_other[g].replace(":", " : ")),
+                 (0.5 + (np.median(v) - 1) / 0.05 * 0.5, f"{(np.median(v) - 1) * 100:+.1f}%".replace("-", "−"),
+                  f"{int((v > 1).sum())} : {int((v < 1).sum())}")]
+        for k, (shade, big, small) in enumerate(cells):
+            shade = float(np.clip(shade, 0, 1))
+            ax.add_patch(Rectangle((k + 0.03, i + 0.05), 0.94, 0.90, facecolor=DIVERGING(shade), edgecolor="none"))
+            strong = abs(shade - 0.5) > 0.36
+            ax.text(k + 0.5, i + 0.36, big, ha="center", va="center", fontsize=6, color=WHITE if strong else INK)
+            ax.text(k + 0.5, i + 0.73, small, ha="center", va="center", fontsize=5, color=WHITE if strong else INK2)
+        ax.text(-0.42, i + 0.5, GROUP_TEXT[g], fontsize=5.5, color=INK, ha="right", va="center")
+        ax.scatter([-0.2], [i + 0.5], s=10, marker="o", facecolor=GROUP_COLOR[g], edgecolor=GROUP_EDGE[g],
+                   linewidth=0.4, clip_on=False, zorder=5)
+    ax.set_xlim(0, ncol_)
+    ax.set_ylim(nrow_, 0)
+    ax.set_xticks(np.arange(ncol_) + 0.5, ["number\nof sites", "between-\nness", "joining two\nfunctions"], fontsize=5.5,
+                  linespacing=1.0)
+    ax.xaxis.tick_top()
+    ax.set_yticks([])
+    ax.tick_params(length=0, pad=2)
+    for sp in ax.spines.values():
+        sp.set_visible(False)
+    ax.text(ncol_, nrow_ + 0.3, "Sites and betweenness (raw network): median\npercentile within a city. Joining: against the\n"
+            "other categories of the same streets.\nSmall: cities above : below the other categories.",
+            fontsize=5, color=INK2, ha="right", va="top", linespacing=1.25)
+    panel_at(fig, fx(125), top + 8 / 72 / fig.get_figheight(), "c", "Common and central, yet not in between")
+
+    # ---- d: raw centrality follows the number of sites
     n = N.dropna(subset=["joins_N2"])
-    he = 31
-    ye = fy(13)
-    for k, (col, xl) in enumerate((("sites_pct", "Number of sites\n(percentile within city)"),
-                                   ("betweenness_binary_pct", "Betweenness, raw network\n(percentile within city)"))):
-        ax = fig.add_axes([xb + k * fx(45), ye, fx(40), fy(he)])
-        r_ = spearmanr(n[col], n.joins_N2).correlation
+    ws = 42.0
+    xs = [14.0, 76.0, 123.0]
+
+    def cloud(ax, xcol, ycol, yscale=1.0):
         order = pd.concat([n[~n.label.isin(GROUP_OF)], n[n.label.isin(GROUP_OF)]])
         for _, r in order.iterrows():
             c, ce = gcol(r.label)
-            ax.scatter([r[col] * 100], [r.joins_N2], s=8, facecolor=c, edgecolor=ce,
-                       linewidth=0.35, zorder=3 if GROUP_OF.get(r.label) else 2)
+            ax.scatter([r[xcol] * 100], [r[ycol] * yscale], s=8, facecolor=c, edgecolor=ce, linewidth=0.35,
+                       zorder=3 if GROUP_OF.get(r.label) else 2)
+        ax.set_xlim(0, 100)
+        ax.set_xticks([0, 25, 50, 75, 100])
+        style(ax, grid="both")
+
+    ax = fig.add_axes([fx(xs[0]), y2, fx(ws), fy(r2)])
+    ax.plot([0, 100], [0, 100], color=LINE, linewidth=0.7, zorder=1)
+    cloud(ax, "sites_pct", "betweenness_binary_pct", 100.0)
+    ax.set_ylim(0, 100)
+    ax.set_yticks([0, 25, 50, 75, 100])
+    ax.set_xlabel("Number of sites\n(percentile within city)")
+    ax.set_ylabel("Betweenness, raw network\n(percentile within city)")
+    rc = NC.rho_betweenness_binary_sites
+    ax.text(0.04, 0.96, f"Spearman ρ = {rc.median():.2f}\n(median of {len(rc)} cities)", transform=ax.transAxes,
+            fontsize=5.5, color=INK, ha="left", va="top", linespacing=1.3)
+    for l, (tx, ty, ha) in {"restaurant": (74, 96, "right"), "personal_or_beauty_service": (98, 38, "right"),
+                            "convenience_store": (98, 22, "right")}.items():
+        r = n[n.label == l]
+        if len(r):
+            ax.annotate(lab(l), (r.sites_pct.iloc[0] * 100, r.betweenness_binary_pct.iloc[0] * 100), xytext=(tx, ty),
+                        textcoords="data", fontsize=5, color=INK2, ha=ha, va="center", zorder=5, path_effects=HALO,
+                        arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.4, shrinkA=1.5, shrinkB=2.2))
+    panel(ax, "d", "Centrality follows counts", dx=-pts(11), dy=8)
+
+    # ---- e: joining two functions follows neither
+    for k, (col, xl) in enumerate((("sites_pct", "Number of sites\n(percentile within city)"),
+                                   ("betweenness_binary_pct", "Betweenness, raw network\n(percentile within city)"))):
+        ax = fig.add_axes([fx(xs[1 + k]), y2, fx(ws), fy(r2)])
+        r_ = spearmanr(n[col], n.joins_N2).correlation
+        cloud(ax, col, "joins_N2")
         refline(ax, y=1)
         ax.text(0.97, 0.95, f"Spearman ρ = {r_:.2f}".replace("-", "−"), transform=ax.transAxes, fontsize=5.5, color=INK,
                 ha="right", va="top")
-        ax.set_xlim(0, 100)
         ax.set_ylim(0.86, 1.18)
         ax.set_yticks([0.9, 1.0, 1.1])
-        ax.set_xticks([0, 25, 50, 75, 100])
         ax.set_xlabel(xl)
         if k == 0:
             ax.set_ylabel("Joining two functions,\nO / N2")
-            panel(ax, "e", f"Hidden from counts and from centrality ({len(n)} categories)", dx=-pts(13))
+            panel(ax, "e", f"Standing between functions follows neither ({len(n)} categories)", dx=-pts(11), dy=8)
         else:
             ax.set_yticklabels([])
-        style(ax, grid="both")
-
-    # legend of groups (shared by a-c and e)
-    hs = [Line2D([], [], marker="o", linestyle="", markerfacecolor=GROUP_COLOR[g], markeredgecolor=GROUP_EDGE[g],
-                 markeredgewidth=0.4, markersize=3.6, label=GROUP_TEXT[g]) for g in GROUP_KEYS]
-    hs.append(Line2D([], [], marker="o", linestyle="", markerfacecolor="#dedede", markeredgecolor="#b9b9b9",
-                     markeredgewidth=0.4, markersize=3.6, label="other categories"))
-    lg = fig.legend(handles=hs, loc="upper left", bbox_to_anchor=(fx(140), top - fy(hc) - fy(22)), ncol=1,
-                    handletextpad=0.2, borderaxespad=0, labelspacing=0.5, title="Groups defined before ranking",
-                    title_fontsize=5.5, alignment="left")
-    lg.get_title().set_color(INK)
-    save(fig, out, "fig4_small_services")
+    lg = fig.legend(handles=group_handles(), loc="lower left", bbox_to_anchor=(fx(14), fy(1.2)), ncol=5,
+                    handletextpad=0.2, borderaxespad=0, columnspacing=1.6)
+    save(fig, out, "fig4_generalists_hidden")
+    return dict(rho=rho)
 
 
+# ============================================================================= Fig 5
 def fig5(a):
+    """Regions and robustness: the direction of every rule across cities, the rules of mixing pooled by
+    region, equal density, the reliability of city values, and other definitions and sources."""
     base, checks, out = a.base, a.checks, a.out
     Uv = read(base, "dialects/_universality.csv")
-    D = read(base, "dialects/_features.csv")
     B1 = read(checks, "B1_reliability.csv")
     B2 = read(checks, "B2_thinned.csv")
     B3 = read(checks, "B3_region_pooled.csv")
@@ -1172,7 +1417,7 @@ def fig5(a):
     UN = read(base, "joints/_units_comparison.csv")
     SD = read(base, "joints/_sides_comparison.csv")
     OS = read(base, "osm/_comparison.csv")
-    if any(x is None for x in (Uv, D, B1, B2, B3, RC, UN, SD, OS)):
+    if any(x is None for x in (Uv, B1, B2, B3, RC, UN, SD, OS)):
         return
     fam = B1.set_index("feature").family
     sort_f = [f for f in Uv.feature if fam[f] == "sorting"]
@@ -1180,8 +1425,8 @@ def fig5(a):
     FAM_FILL = {"sorting": BLUE, "mixing": LILAC}
     FAM_EDGE = {"sorting": BLUE_D, "mixing": LILAC_D}
 
-    r1, r2, r3 = 56.0, 41.0, 46.0                            # row heights (mm)
-    g1, g2 = 21.0, 23.0
+    r1, r2, r3 = 56.0, 37.0, 46.0                            # row heights (mm)
+    g1, g2 = 26.0, 23.0
     H = 8 + r1 + g1 + r2 + g2 + r3 + 11
     fig = new_fig(H)
     fy = lambda mm: mm / H
@@ -1194,7 +1439,7 @@ def fig5(a):
     ax = fig.add_axes([xa, top - fy(r1), wa, fy(r1)])
     tr = ax.get_yaxis_transform()
     U = Uv.set_index("feature")
-    y, ypos = 0.0, {}
+    y = 0.0
     for name, feats in (("Sorting", sort_f), ("Mixing", mix_f)):
         ax.text(-fx(54) / wa, y, name, transform=tr, fontsize=5.5, fontweight="bold", color=INK, ha="left", va="center")
         if name == "Sorting":
@@ -1203,7 +1448,6 @@ def fig5(a):
         y += 1.0
         for f in feats:
             r = U.loc[f]
-            ypos[f] = y
             ax.text(-0.05, y, FEATURE_TEXT[f], transform=tr, fontsize=5.5, color=INK, ha="right", va="center")
             n = int(r.cities)
             if r.direction in ("above", "below"):
@@ -1221,106 +1465,68 @@ def fig5(a):
     bare(ax)
     panel_at(fig, fx(3), top + 5 / 72 / fig.get_figheight(), "a", "The same direction in almost every city")
 
-    # ---------------------------------------------------------------- a (right): rules of mixing pooled by region
+    # ---------------------------------------------------------------- b: rules of mixing pooled by region
     feats = ["interleave_log2", "inserts", "long_blocks", "link_personal", "link_public", "link_commerce"]
     title = {"interleave_log2": "alternation /\nhand-over", "inserts": "single inserts\nA-x-A", "long_blocks":
              "runs of at least\n5 sites", "link_personal": "personal services\njoin two functions",
              "link_public": "small public services\njoin two functions", "link_commerce":
              "everyday commerce\njoins two functions"}
-    rows = ["All"] + REGIONS
     hp = 7 * 2.45
     x0, wp, gp = fx(118), fx(17.5), fx(3.5)
     ytops = [top - fy(8.0), top - fy(8.0) - fy(hp) - fy(14.5)]
     for k, f in enumerate(feats):
         axp = fig.add_axes([x0 + (k % 3) * (wp + gp), ytops[k // 3] - fy(hp), wp, fy(hp)])
-        d = B3[B3.feature == f].set_index("region")
-        conv = (lambda v: 2 ** v) if f.endswith("log2") else (lambda v: v)
-        for i, g in enumerate(rows):
-            if i % 2 == 1:
-                axp.axhspan(i - 0.5, i + 0.5, color=GREY, linewidth=0, zorder=0)
-            m, lo, hi = conv(d.pooled[g]), conv(d.lo[g]), conv(d.hi[g])
-            sure = (lo > 1) or (hi < 1)
-            col = (BLUE_D if m > 1 else RED_D) if sure else MUTED
-            axp.plot([lo, hi], [i, i], color=col, linewidth=0.9, zorder=2, solid_capstyle="butt")
-            axp.scatter([m], [i], s=11 if g == "All" else 8, marker="D" if g == "All" else "o",
-                        facecolor=col if sure else WHITE, edgecolor=col, linewidth=0.6, zorder=3)
-        refline(axp, x=1)
-        lo, hi = conv(d.lo.min()), conv(d.hi.max())
-        span = max(hi - 1, 1 - lo) * 1.12
-        left, right = (1 - span * 0.35, 1 + span) if hi - 1 > 1 - lo else (1 - span, 1 + span * 0.35)
-        axp.set_xlim(left, right)
-        step = 0.02 if span < 0.07 else 0.05 if span < 0.16 else 0.1
-        ticks = [t for t in np.round(np.arange(0.5, 1.6, step), 2) if left <= t <= right]
-        axp.set_xticks(ticks, [f"{t:g}" for t in ticks])
-        axp.set_ylim(len(rows) - 0.5, -0.5)
-        axp.set_yticks(range(len(rows)))
-        if k % 3 == 0:
-            axp.set_yticklabels(["all 47 cities"] + [REGION_TEXT.get(g, g).replace("\n", " ") for g in REGIONS])
-        else:
-            axp.set_yticklabels([])
-        axp.set_title(title[f], fontsize=5.5, color=INK, pad=2.5, linespacing=1.05)
-        style(axp, grid="x")
-        axp.tick_params(axis="y", length=0)
-        axp.spines["left"].set_visible(False)
-    fig.text(x0 + 1.5 * wp + gp, ytops[1] - fy(hp) - fy(5.0), "Observed / null model, cities of a region pooled "
-             "(line: 95% interval)", fontsize=6, color=INK2, ha="center", va="top")
-    fig.text(x0 - fx(27), top + 5 / 72 / fig.get_figheight() + 0.4 / 72 / fig.get_figheight(),
-             "Rules of mixing, pooled by region", fontsize=6.5, color=INK, ha="left", va="bottom")
-
-    # ---------------------------------------------------------------- b: strength of sorting by region
-    K = D[D.kept].copy()
-    K["info_pct"] = K.info_order * 100
-    yb = top - fy(r1 + g1 + r2)
-    hb = r2 - 4.0
-    xb, wb = fx(26), fx(24)
-    ax = fig.add_axes([xb, yb, wb, fy(hb)])
-    by_region(ax, K, "like_order", "Like functions next door,\nO / N2", seed=31, ref=1, xlim=(0.97, 1.42))
-    ax.set_xticks([1.0, 1.1, 1.2, 1.3])
-    panel(ax, "b", "Strength of sorting by region", dx=-pts(23), dy=17)
-    ax = fig.add_axes([xb + wb + fx(3), yb, wb, fy(hb)])
-    by_region(ax, K, "info_pct", "Order share of neighbour\ninformation, φ (%)", seed=37, fmt="{:.0f}%",
-              xlim=(0, 62), labels=False)
-    ax.set_xticks([0, 20, 40])
+        p_region_pooled(axp, B3, f, title[f], ylabels=(k % 3 == 0))
+    fig.text(x0 + 1.5 * wp + gp, ytops[1] - fy(hp) - fy(5.0), "Observed / null model, cities of a region pooled\n"
+             "(line: 95% interval; grey: the interval includes 1)", fontsize=6, color=INK2, ha="center", va="top",
+             linespacing=1.25)
+    panel_at(fig, x0 - fx(27), top + 5 / 72 / fig.get_figheight(), "b", "Rules of mixing, pooled by region")
 
     # ---------------------------------------------------------------- c: thinning to equal density
-    xc, wc = fx(85), fx(19)
+    yb = top - fy(r1 + g1 + r2)
+    hb = r2
+    xc, wc = fx(27), fx(27)
     for k, (f, xl, fmt, scale, lim, ticks) in enumerate((
-            ("like_order", "Like functions next door,\nO / N2", "{:.2f}", 1.0, (1.03, 1.36), [1.1, 1.2]),
-            ("info_order", "Order share of neighbour\ninformation, φ (%)", "{:.0f}", 100.0, (14, 48), [20, 30]))):
-        ax = fig.add_axes([xc + k * (wc + fx(9)), yb, wc, fy(hb)])
+            ("like_order", "Like functions next door,\nO / N2", "{:.2f}", 1.0, (1.03, 1.30), [1.1, 1.2, 1.3]),
+            ("info_order", "Order share of neighbour\ninformation, φ (%)", "{:.0f}", 100.0, (14, 40), [20, 30, 40]))):
+        ax = fig.add_axes([xc + k * (wc + fx(15)), yb, wc, fy(hb)])
         tr = ax.get_yaxis_transform()
         full = B2[(B2.feature == f) & (B2.version == "full")].iloc[0]
         thin = B2[(B2.feature == f) & (B2.version == "thinned")].iloc[0]
         for i, g in enumerate(REGIONS):
             if i % 2 == 0:
-                ax.axhspan(i - 0.5, i + 0.5, color=GREY, linewidth=0, zorder=0)
+                ax.add_patch(Rectangle((0, i - 0.5), 1.36, 1.0, transform=tr, facecolor=GREY, edgecolor="none",
+                                       clip_on=False, zorder=0))
             v0, v1 = full[g] * scale, thin[g] * scale
             ax.plot([v0, v1], [i, i], color=LINE, linewidth=0.9, zorder=2)
             ax.scatter([v0], [i], s=11, facecolor=WHITE, edgecolor=INK2, linewidth=0.6, zorder=3)
             ax.scatter([v1], [i], s=11, facecolor=BLUE, edgecolor=BLUE_D, linewidth=0.6, zorder=4)
-            ax.text(1.05, i, fmt.format(v1) + ("%" if scale > 1 else ""), transform=tr, fontsize=5.5, color=INK,
-                    ha="left", va="center")
+            pc_ = "%" if scale > 1 else ""
+            ax.text(1.34, i, f"{fmt.format(v0)}{pc_} → {fmt.format(v1)}{pc_}", transform=tr, fontsize=5.5, color=INK,
+                    ha="right", va="center")
         ax.set_ylim(len(REGIONS) - 0.5, -0.5)
-        ax.set_yticks([])
+        ax.set_yticks(range(len(REGIONS)), [REGION_TEXT.get(g, g) for g in REGIONS] if k == 0 else [""] * 6)
         ax.set_xlim(*lim)
         ax.set_xticks(ticks)
         ax.set_xlabel(xl)
         style(ax, grid="x")
+        ax.tick_params(axis="y", length=0)
         ax.spines["left"].set_visible(False)
         pf = lambda p: f"{p:.4f}".rstrip("0") if p < 0.001 else f"{p:.3f}".rstrip("0") if p < 0.01 else f"{p:.2f}"
-        ax.text(0.5, -0.285, f"regions: P = {pf(full.p)} → {pf(thin.p)}", transform=ax.transAxes, fontsize=5,
-                color=INK, ha="center", va="top")
+        ax.text(0.68, 1.03, f"between regions: {full.share:.0%} → {thin.share:.0%} of the variance\n"
+                f"(P = {pf(full.p)} → {pf(thin.p)})", transform=ax.transAxes, fontsize=5, color=INK, ha="center",
+                va="bottom", linespacing=1.2)
         if k == 0:
-            panel(ax, "c", "After thinning to equal density", dx=-pts(4), dy=17)
-            ax.legend(handles=[Line2D([], [], marker="o", linestyle="", markerfacecolor=WHITE, markeredgecolor=INK2,
-                                      markeredgewidth=0.6, markersize=3.4, label="all places"),
-                               Line2D([], [], marker="o", linestyle="", markerfacecolor=BLUE, markeredgecolor=BLUE_D,
-                                      markeredgewidth=0.6, markersize=3.4, label="thinned to 17.4 places per km")],
-                      loc="lower left", bbox_to_anchor=(-0.06, 1.0), ncol=1, handletextpad=0.1, labelspacing=0.25,
-                      borderaxespad=0.1)
+            panel_at(fig, fx(3), yb + fy(hb) + 25 / 72 / fig.get_figheight(), "c", "After thinning to equal density")
+            fig.legend(handles=[Line2D([], [], marker="o", linestyle="", markerfacecolor=WHITE, markeredgecolor=INK2,
+                                       markeredgewidth=0.6, markersize=3.4, label="all places"),
+                                Line2D([], [], marker="o", linestyle="", markerfacecolor=BLUE, markeredgecolor=BLUE_D,
+                                       markeredgewidth=0.6, markersize=3.4, label="thinned to 17.4 places per km")],
+                       loc="lower left", bbox_to_anchor=(fx(52), yb + fy(hb) + 24.5 / 72 / fig.get_figheight()), ncol=2,
+                       handletextpad=0.1, columnspacing=0.9, borderaxespad=0)
 
     # ---------------------------------------------------------------- d: split-half reliability
-    xd, wd = fx(162), fx(16)
+    xd, wd = fx(146), fx(22)
     ax = fig.add_axes([xd, yb, wd, fy(hb)])
     tr = ax.get_yaxis_transform()
     R = B1.set_index("feature")
@@ -1330,28 +1536,29 @@ def fig5(a):
         med = np.median(R.reliability_full[fs_])
         ax.plot([med, med], [y - 0.5, y + len(fs_) - 0.5], color=FAM_EDGE[name], linewidth=0.8, zorder=1,
                 linestyle=(0, (2.2, 1.6)))
-        ax.text(med - 0.04, y + len(fs_) - 0.45, f"median {med + 1e-9:.2f}", fontsize=5, color=FAM_EDGE[name],
-                ha="right", va="top")
         for f in fs_:
             v = R.reliability_full[f]
             ax.plot([0, v], [y, y], color=MID, linewidth=0.6, zorder=2)
             ax.scatter([v], [y], s=10, facecolor=FAM_FILL[name], edgecolor=FAM_EDGE[name], linewidth=0.5, zorder=3)
             ax.text(-0.07, y, FEATURE_SHORT[f], transform=tr, fontsize=5, color=INK, ha="right", va="center")
+            ax.text(1.42, y, f"{v:.2f}".replace("-", "−"), transform=tr, fontsize=5, color=INK2, ha="right", va="center")
             y += 1.0
-        y += 1.3
+        ax.text(1.42, y - 0.15, f"median {med + 1e-9:.2f}", transform=tr, fontsize=5, color=FAM_EDGE[name], ha="right",
+                va="center", fontweight="bold")
+        y += 1.6
     refline(ax, x=0)
     ax.set_xlim(-0.68, 1.05)
-    ax.set_ylim(y - 0.4, -0.7)
+    ax.set_ylim(y - 1.0, -0.7)
     ax.set_yticks([])
     ax.set_xticks([-0.5, 0, 0.5, 1.0], ["−0.5", "0", "0.5", "1"])
     ax.set_xlabel("Split-half reliability\n(Spearman–Brown)")
     style(ax, grid="x")
     ax.spines["left"].set_visible(False)
-    panel(ax, "d", "Reliability of city values", dx=-pts(22), dy=17)
-    ax.legend(handles=[Line2D([], [], marker="o", linestyle="", markerfacecolor=FAM_FILL[n_], markeredgecolor=FAM_EDGE[n_],
-                              markeredgewidth=0.5, markersize=3.4, label=n_) for n_ in ("sorting", "mixing")],
-              loc="lower left", bbox_to_anchor=(-1.3, 1.0), ncol=2, handletextpad=0.1, columnspacing=0.8,
-              borderaxespad=0.1)
+    panel_at(fig, fx(113), yb + fy(hb) + 25 / 72 / fig.get_figheight(), "d", "Reliability of city values")
+    fig.legend(handles=[Line2D([], [], marker="o", linestyle="", markerfacecolor=FAM_FILL[n_], markeredgecolor=FAM_EDGE[n_],
+                               markeredgewidth=0.5, markersize=3.4, label=n_) for n_ in ("sorting", "mixing")],
+               loc="lower left", bbox_to_anchor=(fx(152), yb + fy(hb) + 24.5 / 72 / fig.get_figheight()), ncol=2,
+               handletextpad=0.1, columnspacing=0.8, borderaxespad=0)
 
     # ---------------------------------------------------------------- e (left): variants of sites, labels, streets
     ye = fy(11)
@@ -1451,7 +1658,8 @@ def fig5(a):
         ax.text((x_0 + x_1) / 2, yb_ + 0.2, text, fontsize=5, color=INK2, ha="center", va="top")
     ax.text(6.26, yb_ + 1.15, "Cells: departure from the null model named in brackets (%), median city", fontsize=5.5, color=INK2,
             ha="right", va="top")
-    save(fig, out, "fig5_regions")
+    save(fig, out, "fig5_regions_robustness")
+
 
 
 def letter_of(l1):
@@ -1960,7 +2168,7 @@ def figS2(a):
     save(fig, a.out, "figS2_domain_pairs")
 
 
-def figS3(a):
+def figS5(a):
     D = read(a.checks, "D_join_prob.csv")
     if D is None:
         return
@@ -2000,7 +2208,7 @@ def figS3(a):
                 va="center", linespacing=1.0)
     ax.set_xticks([0.5, 0.75, 1.0], ["0.5", "0.75", "1"])
     panel(ax, "b", f"{len(r)} cities, median {r.r.median():.2f}", dx=-pts_mm(21), dy=13)
-    save(fig, a.out, "figS3_neighbour_diversity")
+    save(fig, a.out, "figS5_neighbour_diversity")
 
 
 NET_CENTRALITY = [("strength", "strength"), ("betweenness_binary", "betweenness (binary)"), ("eigenvector", "eigenvector"),
@@ -2016,7 +2224,7 @@ NET_COLS = [("sites", "number\nof sites"), ("betweenness_binary", "raw\nbetweenn
             ("L_street", "linker score\n(street)"), ("L_order", "linker score\n(order)"), ("mean_w", "mean\nweight")]
 
 
-def figS4(a):
+def figS7(a):
     base = a.base
     C = read(base, "networks/R3/_cities.csv")
     R = read(base, "networks/R3/_reliability.csv")
@@ -2133,10 +2341,10 @@ def figS4(a):
     ax.text(0.0, -0.04, "Median within-city percentile; right, cities above : below the other categories", transform=ax.transAxes,
             fontsize=5, color=INK2, ha="left", va="top")
     panel_at(fig, fx(84), fy(y2 + 2.5), "d", "The four groups on every measure")
-    save(fig, a.out, "figS4_networks")
+    save(fig, a.out, "figS7_networks")
 
 
-def figS5(a):
+def figS8(a):
     base = a.base
     P = per_city(base, "analysis/main/*/e1b_pattern_counts.csv")
     S = city_summaries(base)
@@ -2230,7 +2438,7 @@ def figS5(a):
     style(ax, grid="y")
     ax.spines["bottom"].set_visible(False)
     panel(ax, "d", "Neither form is favoured", dx=-pts_mm(9.5))
-    save(fig, a.out, "figS5_pattern_fits")
+    save(fig, a.out, "figS8_pattern_fits")
 
 
 SI_MAP_CITIES = ["cairo", "london", "new_york", "sao_paulo", "tokyo"]
@@ -2255,7 +2463,7 @@ def si_layers(a, side_km):
     return cache
 
 
-def figS6(a):
+def figS9(a):
     side = 3.0
     lay = si_layers(a, 8.0)
     MS = read(a.base, "maps_R3/street_map_stats.csv")
@@ -2286,10 +2494,10 @@ def figS6(a):
                loc="lower left", bbox_to_anchor=(3.5 / 180, 5.6 / H), ncol=3, columnspacing=1.6, handlelength=1.8, borderaxespad=0)
     fig.text(3.5 / 180, 1.8 / H, f"{side:g} × {side:g} km at the centre of each city; shares: all streets with at least three "
              "sites, mean of 50 shuffles", fontsize=5.5, color=INK2, ha="left", va="bottom")
-    save(fig, a.out, "figS6_run_maps", dpi_pdf=500)
+    save(fig, a.out, "figS9_run_maps", dpi_pdf=500)
 
 
-def figS7(a):
+def figS10(a):
     side = 8.0
     lay = si_layers(a, side)
     RS = read(a.base, "repeat_maps_R3/repeat_stats.csv")
@@ -2323,23 +2531,201 @@ def figS7(a):
                loc="lower left", bbox_to_anchor=(3.5 / 180, 5.6 / H), ncol=3, columnspacing=1.6, handlelength=1.8, borderaxespad=0)
     fig.text(3.5 / 180, 1.8 / H, f"{side:g} × {side:g} km; counts: whole city, observed and mean of five shuffles (N2, N1)",
              fontsize=5.5, color=INK2, ha="left", va="bottom")
-    save(fig, a.out, "figS7_recurring_sequences", dpi_pdf=500)
+    save(fig, a.out, "figS10_recurring_sequences", dpi_pdf=500)
+
+
+def figS3(a):
+    """Like functions next door in detail: by region, by the distance between places, over a few doors."""
+    base = a.base
+    D = read(base, "dialects/_features.csv")
+    S = read(base, "sequence/main/R3/_summary_all.csv")
+    L = per_city(base, "local_diversity/R3/*/local_diversity.csv")
+    if any(x is None for x in (D, S, L)):
+        return
+    r1, r2, g1 = 44.0, 50.0, 24.0
+    H = 10 + r1 + g1 + r2 + 12
+    fig = new_fig(H)
+    fy = lambda mm: mm / H
+    fx = lambda mm: mm / 180
+    top = 1 - fy(10)
+    K = D[D.kept].copy()
+    K["info_pct"] = K.info_order * 100
+    specs = [("like_order", "Like functions next door,\nO / N2", "{:.2f}", 1, (0.97, 1.42), [1.0, 1.1, 1.2, 1.3],
+              "Like functions next door"),
+             ("info_pct", "Share of the information between\nneighbouring sites that lies in order, φ (%)", "{:.0f}%",
+              None, (0, 62), [0, 20, 40, 60], "Order share of neighbour information"),
+             ("theme_block", "Theme in one block,\nobserved / N2", "{:.2f}", 1, (0.5, 2.9), [0.5, 1, 1.5, 2, 2.5],
+              "Themes form one block")]
+    xs = [27.0, 82.0, 137.0]
+    for k, (col, xl, fmt, ref, lim, ticks, title_) in enumerate(specs):
+        ax = fig.add_axes([fx(xs[k]), top - fy(r1), fx(41), fy(r1)])
+        by_region(ax, K, col, xl, seed=31 + 6 * k, fmt=fmt, ref=ref, xlim=lim, labels=(k == 0))
+        ax.set_xticks(ticks)
+        if col == "info_pct":
+            m = K[col].median()
+            ax.axvline(m, color=MUTED, linewidth=0.8, linestyle=(0, (3, 2)), zorder=1)
+        panel_at(fig, fx(xs[k] - (24 if k == 0 else 4)), top + 5 / 72 / fig.get_figheight(), "abc"[k], title_)
+    fig.text(fx(178), top - fy(r1 + 12.5), f"One point per city ({len(K)} cities); red bar and number: regional median; "
+             "dashed line in b: median of all cities", fontsize=5.3, color=INK2, ha="right", va="top")
+    y2 = top - fy(r1 + g1 + r2)
+    S = S.copy()
+    S["group"] = S.city.map(region)
+    ok = S[S.l2_pairs > 2000].copy()
+    ax = fig.add_axes([fx(14), y2, fx(72), fy(r2)])
+    p_gap_decay(ax, ok)
+    panel(ax, "d", "A preference of neighbouring doors", dx=-pts_mm(10), dy=6)
+    ax = fig.add_axes([fx(106), y2, fx(72), fy(r2)])
+    p_local_diversity(ax, L)
+    panel(ax, "e", "Order lowers diversity over a few doors", dx=-pts_mm(11), dy=6)
+    save(fig, a.out, "figS3_like_next_door")
+
+
+def figS4(a):
+    """Pairs of different categories: how many have a preference, and the strongest in each direction."""
+    P = read(a.base, "grammar/R3/_grammar_l2_pairs.csv")
+    if P is None:
+        return
+    wm, cnt, free, weak = pair_classes(P)
+    nshow = 15
+    pitch = 2.7
+    hl = (nshow + 1.2) * pitch
+    H = 12 + 3 + 12 + hl + 14
+    fig = new_fig(H)
+    fy = lambda mm: mm / H
+    fx = lambda mm: mm / 180
+    top = 1 - fy(12)
+    axb = fig.add_axes([fx(4), top - fy(3), fx(174), fy(3)])
+    p_pair_bar(axb, P, legend_anchor=(-0.002, -0.35), fs=5.5)
+    panel_at(fig, fx(3), top + 12 / 72 / fig.get_figheight(), "a", "Most pairs of categories have no preference")
+    short = {"performing_arts_venue": "performing arts", "building_or_construction_service": "construction service",
+             "social_or_community_service": "community service", "sport_or_fitness_facility": "sport facility",
+             "sport_or_recreation_club": "sport club", "technical_service": "technical service"}
+    nm = lambda x: short.get(x, lab(x))
+    named = wm[~wm.a.isin(DOMAIN_NAME) & ~wm.b.isin(DOMAIN_NAME)]
+    att = named[named.order_rule == "together"].sort_values("med_ord", ascending=False).head(nshow)
+    av = named[named.order_rule == "apart"].sort_values("med_ord").head(nshow)
+    yl = top - fy(3 + 12 + hl)
+    for k, (d, text, x0, lim, ticks) in enumerate(((att, f"Together: the {nshow} strongest pairs", 4.0, (0.97, 1.47), [1.0, 1.2, 1.4]),
+                                                   (av, f"Apart: the {nshow} strongest pairs", 95.0, (0.76, 1.015), [0.8, 0.9, 1.0]))):
+        wl, wn = 24.0, 49.0                                  # width of the axis and of the names (mm)
+        ax = fig.add_axes([fx(x0 + wn), yl, fx(wl), fy(hl)])
+        tr = ax.get_yaxis_transform()
+        xname = -wn / wl
+        for i, (_, r) in enumerate(d.iterrows()):
+            c, ce = (BLUE, BLUE_D) if r.med_ord >= 1 else (RED, RED_D)
+            same = r.above_ord if r.med_ord >= 1 else r.below_ord
+            if i % 2 == 0:
+                ax.add_patch(Rectangle((xname, i - 0.5), -xname + 1.42, 1.0, transform=tr, facecolor=GREY,
+                                       edgecolor="none", clip_on=False, zorder=0))
+            ax.plot([1, r.med_ord], [i, i], color=c, linewidth=1.3, zorder=2, solid_capstyle="butt")
+            ax.scatter([r.med_ord], [i], s=10, facecolor=c, edgecolor=ce, linewidth=0.4, zorder=3)
+            ax.text(xname + 0.03, i, f"{nm(r.a)} – {nm(r.b)}", transform=tr, fontsize=5.3, color=INK, ha="left", va="center")
+            ax.text(1.17, i, f"{r.med_ord:.2f}", transform=tr, fontsize=5.3, color=INK, ha="right", va="center")
+            ax.text(1.40, i, f"{same / r.cities * 100:.0f}%", transform=tr, fontsize=5.3, color=INK2, ha="right", va="center")
+        ax.text(1.17, -1.0, "O / E2", transform=tr, fontsize=5, color=MUTED, ha="right", va="center")
+        ax.text(1.40, -1.0, "cities", transform=tr, fontsize=5, color=MUTED, ha="right", va="center")
+        ax.axvline(1, color=MUTED, linewidth=0.8, zorder=1)
+        ax.set_xlim(*lim)
+        ax.set_ylim(nshow - 0.5, -0.5)
+        ax.set_yticks([])
+        ax.set_xticks(ticks)
+        ax.set_xlabel("Next door, O / E2 (median city)")
+        style(ax, grid="x")
+        ax.spines["left"].set_visible(False)
+        panel_at(fig, fx(x0 - 1), yl + fy(hl) + 9 / 72 / fig.get_figheight(), "bc"[k], text)
+    save(fig, a.out, "figS4_category_pairs")
+
+
+def figS6(a):
+    """Exact test at clear seams: one site between runs of at least k sites of two other functions."""
+    from scipy.stats import spearmanr
+    CS = read(a.base, "clear_seams/_groups.csv")
+    CC = read(a.base, "clear_seams/_categories.csv")
+    Lb = read(a.base, "linkers/R3/_linkers_labels.csv")
+    if any(x is None for x in (CS, CC, Lb)):
+        return
+    H = 10 + 14 + 16 + 14 + 46 + 14
+    fig = new_fig(H)
+    fy = lambda mm: mm / H
+    fx = lambda mm: mm / 180
+    top = 1 - fy(10 + 14)
+    hs = 16.0
+    xs = [40.0, 112.0]
+    for k_, x0 in zip((1, 2), xs):
+        ax = fig.add_axes([fx(x0), top - fy(hs), fx(26), fy(hs)])
+        g = (CS[CS.test == "T1_wedge"] if "test" in CS else CS)
+        g = g[g.k == k_]
+        vals = {k: (lambda d: (d.O / d.E)[d.E >= 5].values)(g[g.group == k]) for k in GROUP_KEYS}
+        pooled = {k: g[g.group == k].O.sum() / g[g.group == k].E.sum() for k in GROUP_KEYS}
+        lo, hi = (0.86, 1.14) if k_ == 1 else (0.6, 1.4)
+        p_group_strip(ax, vals, lambda m: f"{m:.3f}", 1.06, 1.78, lo, hi, seed=90 + k_, labels=(k_ == 1), summary=pooled)
+        tr = ax.get_yaxis_transform()
+        ax.text(1.06, -1.0, "pooled", transform=tr, fontsize=5, color=MUTED, ha="left", va="center")
+        n = {k: int(g[g.group == k].n.sum()) for k in GROUP_KEYS}
+        for i, k in enumerate(GROUP_KEYS):
+            ax.text(2.30, i, f"{n[k]:,}", transform=tr, fontsize=5.5, color=INK2, ha="right", va="center")
+        ax.text(2.30, -1.0, "sites", transform=tr, fontsize=5, color=MUTED, ha="right", va="center")
+        ax.set_xticks([0.9, 1.0, 1.1] if k_ == 1 else [0.75, 1.0, 1.25])
+        ax.xaxis.tick_top()
+        ax.xaxis.set_label_position("top")
+        ax.set_xlabel(f"Runs of at least {k_} site{'s' if k_ > 1 else ''} on each side,\nobserved / expected (cities)", labelpad=3)
+        ax.spines["bottom"].set_visible(False)
+        ax.spines["top"].set_visible(True)
+    panel_at(fig, fx(3), 1 - fy(10) + 5 / 72 / fig.get_figheight(), "a",
+             "One site between runs of two other functions, against the exact expectation")
+
+    j = join_ranking(Lb)
+    c1 = CC[CC.k == 1].groupby("label")[["n", "O", "E"]].sum()
+    c1["r"] = c1.O / c1.E
+    m = j.set_index("label")[["pooled_ratio"]].join(c1[["r"]]).dropna()
+    rho = spearmanr(m.pooled_ratio, m.r).correlation
+    yb = fy(14)
+    ax = fig.add_axes([fx(40), yb, fx(52), fy(46)])
+    refline(ax, x=1)
+    refline(ax, y=1)
+    lo, hi = 0.89, 1.085
+    ax.plot([lo, hi], [lo, hi], color=LINE, linewidth=0.7, zorder=1)
+    order = [l for l in m.index if not GROUP_OF.get(l)] + [l for l in m.index if GROUP_OF.get(l)]
+    for l in order:
+        c, ce = gcol(l)
+        ax.scatter([m.pooled_ratio[l]], [np.clip(m.r[l], lo + 0.003, hi - 0.003)], s=10, facecolor=c, edgecolor=ce,
+                   linewidth=0.4, zorder=3 if GROUP_OF.get(l) else 2)
+    for l, (tx, ty, ha) in {"convenience_store": (0.93, 0.905, "left"), "restaurant": (0.985, 0.925, "left")}.items():
+        if l in m.index:
+            ax.annotate(lab(l), (m.pooled_ratio[l], m.r[l]), xytext=(tx, ty), textcoords="data", fontsize=5, color=INK2,
+                        ha=ha, va="center", zorder=5, path_effects=HALO,
+                        arrowprops=dict(arrowstyle="-", color=MUTED, linewidth=0.4, shrinkA=1.5, shrinkB=2.2))
+    ax.text(0.04, 0.96, f"Spearman ρ = {rho:.2f}\n{len(m)} categories", transform=ax.transAxes, fontsize=5.5, color=INK,
+            ha="left", va="top", linespacing=1.3)
+    ax.set_xlim(0.9, 1.06)
+    ax.set_ylim(lo, hi)
+    ax.set_xticks([0.9, 0.95, 1.0, 1.05], ["0.90", "0.95", "1", "1.05"])
+    ax.set_xlabel("Joining two functions, O / N2\n(main measure, pooled)")
+    ax.set_ylabel("Exact test at clear seams, O / E\n(runs of at least 1 site, pooled)")
+    style(ax, grid="both")
+    panel(ax, "b", "The two measures, category by category", dx=-pts_mm(37), dy=6)
+    fig.legend(handles=group_handles(), loc="upper left", bbox_to_anchor=(fx(112), yb + fy(44)), ncol=1,
+               handletextpad=0.2, borderaxespad=0, labelspacing=0.5, title="Groups defined before ranking",
+               title_fontsize=5.5, alignment="left")
+    save(fig, a.out, "figS6_clear_seams")
+
 
 
 # ============================================================================= main
 FIGS = {"1": fig1, "2": fig2, "3": fig3, "4": fig4, "5": fig5,
-        "S1": figS1, "S2": figS2, "S3": figS3, "S4": figS4, "S5": figS5, "S6": figS6, "S7": figS7}
+        "S1": figS1, "S2": figS2, "S3": figS3, "S4": figS4, "S5": figS5, "S6": figS6, "S7": figS7,
+        "S8": figS8, "S9": figS9, "S10": figS10}
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Figures of the revised manuscript (v7).")
+    ap = argparse.ArgumentParser(description="Figures of the revised manuscript (v8).")
     ap.add_argument("--base", default=os.path.join(REPO, "data", "output", "revision"))
     ap.add_argument("--checks", default=None, help="tables of the checks (default <base>/checks)")
     ap.add_argument("--input", default=os.path.join(REPO, "data", "input", "city_v2"))
     ap.add_argument("--out", default=None)
     ap.add_argument("--only", nargs="*", default=None)
-    ap.add_argument("--map-city", default="london", help="city of Figs 1b and 3e")
-    ap.add_argument("--map-km", type=float, default=2.5, help="side of the map window of Fig 3e (km)")
+    ap.add_argument("--map-city", default="london", help="city of Figs 1b and 2g")
+    ap.add_argument("--map-km", type=float, default=2.5, help="side of the map window of Fig 2g (km)")
     ap.add_argument("--street", default=STREET_1B, help="segment id of the street of Fig 1b (in --map-city)")
     ap.add_argument("--land", default=os.path.join(REPO, "data", "input", "basemap", "ne_110m_land.geojson"),
                     help="land outline for the map of cities (Natural Earth, 1:110m)")
