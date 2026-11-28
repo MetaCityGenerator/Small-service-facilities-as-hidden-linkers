@@ -1,0 +1,208 @@
+{
+ "assigned_share_of_after_stack": 0.9035570123010308,
+ "median_places_per_site": 1.3785219820257468,
+ "median_share_multi": 0.4349092092888664,
+ "l1_domains_in_modules": [
+  "arts_and_entertainment",
+  "community_and_government",
+  "cultural_and_historic",
+  "education",
+  "food_and_drink",
+  "geographic_entities",
+  "health_care",
+  "lifestyle_services",
+  "lodging",
+  "services_and_business",
+  "shopping",
+  "sports_and_recreation",
+  "travel_and_transportation"
+ ],
+ "ld_levels": [
+  [
+   "l1",
+   "all"
+  ],
+  [
+   "l1",
+   "common"
+  ],
+  [
+   "l2",
+   "all"
+  ],
+  [
+   "l2",
+   "common"
+  ]
+ ],
+ "joint_bands": [
+  -1,
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "joint_types": [
+  "pseudo",
+  "pseudo_far",
+  "through",
+  "through_far",
+  "through_samename",
+  "through_samename_far",
+  "turn",
+  "turn_far",
+  "within"
+ ],
+ "joint_levels": [
+  "l1",
+  "l2",
+  "letter"
+ ],
+ "pairs_well": 880,
+ "pairs_rules": {
+  "free": 745,
+  "apart": 82,
+  "together": 38,
+  "weakly apart": 10,
+  "weakly together": 5
+ },
+ "gen_cities": 37,
+ "rho_joins_bridge": 0.6229813664596274,
+ "rho_pred_obs": 0.9115089514066498,
+ "rho_pred_ratio": 0.4831567409572525,
+ "rho_main_exact": 0.5254658385093168,
+ "sig_up": 9,
+ "sig_dn": 9,
+ "expected_by_chance": 0.6900000000000001,
+ "n_ranked": 69,
+ "sd_N3": 0.0020386108201859124,
+ "range_N3": [
+  0.9923103653136944,
+  1.005225522552255
+ ],
+ "within_city_pearson_median": 0.7731169790530388,
+ "within_city_pearson_p10": 0.6397144520746041,
+ "within_city_n": 36,
+ "over_pred": 0.05186132646461784,
+ "cs_1_personal services": [
+  1.0288133750342952,
+  39,
+  50,
+  9.021490107130603e-05
+ ],
+ "cs_1_small public services": [
+  0.9876796408171601,
+  18,
+  51,
+  0.04887389231827033
+ ],
+ "cs_1_everyday commerce": [
+  0.9793630285799925,
+  20,
+  50,
+  0.20263875106454066
+ ],
+ "cs_1_original catalysts": [
+  0.9723658942840694,
+  13,
+  51,
+  0.0006210434562277101
+ ],
+ "cs_1_other labels": [
+  1.0184353652715712,
+  42,
+  51,
+  3.3888279489246997e-06
+ ],
+ "cs_2_personal services": [
+  1.0068387949078852,
+  15,
+  32,
+  0.860050065908581
+ ],
+ "cs_2_small public services": [
+  1.0159371674161564,
+  18,
+  36,
+  1.0
+ ],
+ "cs_2_everyday commerce": [
+  0.9809899348746982,
+  12,
+  31,
+  0.28104151505976915
+ ],
+ "cs_2_original catalysts": [
+  0.9480979449842335,
+  15,
+  38,
+  0.2558750795433298
+ ],
+ "cs_2_other labels": [
+  1.0242726157908943,
+  24,
+  41,
+  0.34888887944907765
+ ],
+ "modules": 10,
+ "modules_cov": 108,
+ "S10": {
+  "cities_fit": 44,
+  "alpha_obs": 6.081929121549645,
+  "alpha_N2": 7.374856099602134,
+  "alpha_N1": 12.054076162114383,
+  "obs_lt_N1": 44,
+  "obs_lt_N2": 40,
+  "aic_pl_better": 24,
+  "aic_exp_better": 20,
+  "rho_len_npoi": 0.2326827879515588,
+  "rho_len_npoi_lo": 0.0118037087449134,
+  "rho_len_npoi_hi": 0.4066064819756857,
+  "rho_pielou": -0.6599000491597594,
+  "rho_freq_btw": 0.9563731780393222,
+  "rho_freq_btw_lo": 0.9309118363165064,
+  "rho_freq_btw_hi": 0.9682001816857724,
+  "cv": 0.546015907753557,
+  "cv_lo": 0.4136217401694583,
+  "cv_hi": 0.7536333296940879,
+  "ctp_seed": 0.3239650351411945,
+  "ctp_seed_lo": 0.0584167116615328,
+  "ctp_seed_hi": 0.8229902623484001,
+  "ctp_top10": 3.7372549019607844,
+  "ctp_freq": 0.316070589272756,
+  "seglen_median": 64.50504216133581
+ },
+ "S11": {
+  "run_obs": 0.0516843147253802,
+  "run_N2": 0.0458051689860835,
+  "run_N1": 0.0077474585339753,
+  "rep": {
+   "streets_repeat": {
+    "3": 2319.0,
+    "6": 20.0,
+    "10": 0.0
+   },
+   "streets_repeat_N2": {
+    "3": 2307.8,
+    "6": 17.0,
+    "10": 0.0
+   },
+   "streets_repeat_N1": {
+    "3": 2161.8,
+    "6": 0.0,
+    "10": 0.0
+   },
+   "share_single_category": {
+    "3": 0.0383872525350072,
+    "6": 0.1285746653935166,
+    "10": 0.179718875502008
+   },
+   "share_le2_categories": {
+    "3": 0.4346938775510204,
+    "6": 0.7606897524391053,
+    "10": 1.0
+   }
+  }
+ }
+}

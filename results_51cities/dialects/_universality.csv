@@ -1,0 +1,16 @@
+feature,label,family,null,cities,above,below,direction,median,kw_H,kw_p
+like_street,Like with like on the same street (N2 / N1),aggregation,1.0,47,47.0,0.0,above,2.138844500381746,15.421651929630652,0.004899510048995101
+like_order,Like with like as neighbours (obs / N2),pairs,1.0,47,47.0,0.0,above,1.1426117631918749,32.850315464677166,9.999000099990002e-05
+like_order_share,Order share of like-with-like (log),pairs,0.0,47,47.0,0.0,above,0.1483886905562405,26.33037211015934,9.999000099990002e-05
+info_order,Order share of neighbour information,pairs,0.0,47,47.0,0.0,above,0.2792893156982571,17.508800773694393,0.0016998300169983002
+local_div,"Local diversity, order effect (% of N2)",pairs,0.0,47,1.0,46.0,below,-1.7791030519713513,17.97143087409045,0.0007999200079992001
+food_apart,Food next to business or civic (obs / N2),pairs,1.0,47,0.0,47.0,below,0.9431687364872986,26.201648705904027,9.999000099990002e-05
+themed_share,Streets with a theme (share),themes,,47,,,,0.24193223480117643,14.971136133370173,0.005699430056994301
+theme_block,Theme in one block (obs / N2),themes,1.0,47,43.0,4.0,above,1.4269573586642674,16.918186423505567,0.0015998400159984002
+link_public,Small public services as linkers (obs / N2),linkers,1.0,47,28.0,19.0,above,1.0096619578310717,9.635269871971996,0.07549245075492451
+link_personal,Personal services as linkers (obs / N2),linkers,1.0,47,37.0,10.0,above,1.025380996647793,3.9500575665469273,0.577042295770423
+link_commerce,Everyday commerce as linkers (obs / N2),linkers,1.0,47,7.0,40.0,below,0.9577050386171386,13.566498572349635,0.0115988401159884
+j2,"Order beyond pairs, J2 (obs / N3 - 1)",beyond pairs,0.0,47,40.0,7.0,above,0.11583486594114745,9.041298240766325,0.0983901609839016
+interleave,Interleave rather than hand over (log2),beyond pairs,0.0,47,40.0,7.0,above,0.12396708609792961,3.1648015105461926,0.698030196980302
+inserts,Single inserts A-x-A (obs / N3),beyond pairs,1.0,47,41.0,6.0,above,1.016381458714072,7.670403311227779,0.17328267173282672
+long_blocks,Runs of >= 5 sites (obs / N3),beyond pairs,1.0,47,36.0,10.0,above,1.0320900381359874,4.733466887722207,0.46015398460153983

@@ -1,0 +1,17 @@
+null,L,F_obs,F_null_mean,F_null_sd,ratio,z
+shuffle_city,3,28,14.86,4.890682519874305,1.8842530282637955,2.6867415634940275
+shuffle_city,4,0,0.44,0.8369039151929606,0.0,-0.5257473313391675
+shuffle_city,5,0,0.0,0.0,,
+shuffle_city,6,0,0.0,0.0,,
+shuffle_city,7,0,0.0,0.0,,
+shuffle_city,8,0,0.0,0.0,,
+shuffle_city,9,0,0.0,0.0,,
+shuffle_city,10,0,0.0,0.0,,
+shuffle_street,3,28,21.86,5.488429387616929,1.280878316559927,1.118717134970007
+shuffle_street,4,0,0.44,0.9293403409880339,0.0,-0.4734541056640362
+shuffle_street,5,0,0.0,0.0,,
+shuffle_street,6,0,0.0,0.0,,
+shuffle_street,7,0,0.0,0.0,,
+shuffle_street,8,0,0.0,0.0,,
+shuffle_street,9,0,0.0,0.0,,
+shuffle_street,10,0,0.0,0.0,,

@@ -1,0 +1,726 @@
+city,k,group,n,O,E
+abidjan,1,everyday commerce,59,20.0,18.12665945165945
+abidjan,1,personal services,82,24.0,22.64090909090909
+abidjan,1,small public services,98,31.0,37.1936507936508
+abidjan,1,original catalysts,236,94.0,100.08398268398268
+abidjan,1,other labels,270,141.0,131.95479797979797
+abidjan,2,everyday commerce,2,0.0,1.0
+abidjan,2,personal services,2,1.0,0.75
+abidjan,2,small public services,4,3.0,1.8333333333333333
+abidjan,2,original catalysts,5,3.0,2.583333333333333
+abidjan,2,other labels,5,1.0,1.8333333333333333
+abidjan,3,everyday commerce,0,0.0,0.0
+abidjan,3,personal services,0,0.0,0.0
+abidjan,3,small public services,0,0.0,0.0
+abidjan,3,original catalysts,0,0.0,0.0
+abidjan,3,other labels,0,0.0,0.0
+accra,1,everyday commerce,92,26.0,23.773791486291486
+accra,1,personal services,84,26.0,24.251569264069264
+accra,1,small public services,146,46.0,52.641810966810965
+accra,1,original catalysts,215,89.0,87.8013333888334
+accra,1,other labels,278,136.0,134.53149489399487
+accra,2,everyday commerce,1,1.0,0.3333333333333333
+accra,2,personal services,1,0.0,0.3333333333333333
+accra,2,small public services,2,0.0,0.6666666666666666
+accra,2,original catalysts,1,0.0,0.3333333333333333
+accra,2,other labels,3,2.0,1.3333333333333333
+addis_ababa,1,everyday commerce,40,13.0,12.211507936507935
+addis_ababa,1,personal services,32,12.0,8.282142857142857
+addis_ababa,1,small public services,39,16.0,17.019047619047615
+addis_ababa,1,original catalysts,91,26.0,38.60198412698413
+addis_ababa,1,other labels,102,59.0,49.88531746031746
+addis_ababa,2,everyday commerce,1,0.0,0.3333333333333333
+addis_ababa,2,personal services,1,0.0,0.3333333333333333
+addis_ababa,2,small public services,0,0.0,0.0
+addis_ababa,2,original catalysts,1,1.0,0.3333333333333333
+addis_ababa,2,other labels,0,0.0,0.0
+addis_ababa,3,everyday commerce,0,0.0,0.0
+addis_ababa,3,personal services,0,0.0,0.0
+addis_ababa,3,small public services,0,0.0,0.0
+addis_ababa,3,original catalysts,0,0.0,0.0
+addis_ababa,3,other labels,0,0.0,0.0
+amsterdam,1,everyday commerce,1488,343.0,366.5885192690083
+amsterdam,1,personal services,1357,319.0,323.73576885848746
+amsterdam,1,small public services,1498,426.0,429.8314973092451
+amsterdam,1,original catalysts,2625,869.0,906.877343153986
+amsterdam,1,other labels,3430,1786.0,1715.9668714092732
+amsterdam,2,everyday commerce,35,3.0,7.184596225095247
+amsterdam,2,personal services,46,11.0,12.942764709535655
+amsterdam,2,small public services,60,18.0,19.08988188332752
+amsterdam,2,original catalysts,71,25.0,24.827247221360064
+amsterdam,2,other labels,103,58.0,50.95550996068151
+amsterdam,3,everyday commerce,3,0.0,0.6851119894598154
+amsterdam,3,personal services,4,2.0,1.396135265700483
+amsterdam,3,small public services,4,0.0,0.5111989459815547
+amsterdam,3,original catalysts,4,1.0,1.2367149758454106
+amsterdam,3,other labels,6,4.0,3.170838823012736
+bangalore,1,everyday commerce,2630,638.0,645.4376673996323
+bangalore,1,personal services,2442,582.0,565.6863104117506
+bangalore,1,small public services,3953,1281.0,1291.3947401832547
+bangalore,1,original catalysts,6473,2263.0,2327.4730544161976
+bangalore,1,other labels,8045,4065.0,3999.008227589165
+bangalore,2,everyday commerce,75,24.0,19.265335902020684
+bangalore,2,personal services,66,18.0,14.998575912578469
+bangalore,2,small public services,95,28.0,31.16184648684649
+bangalore,2,original catalysts,169,58.0,62.77894757984272
+bangalore,2,other labels,214,108.0,107.79529411871164
+bangalore,3,everyday commerce,4,2.0,1.2916666666666663
+bangalore,3,personal services,1,0.0,0.1666666666666666
+bangalore,3,small public services,4,1.0,1.282051282051282
+bangalore,3,original catalysts,10,3.0,3.647435897435897
+bangalore,3,other labels,12,6.0,5.612179487179487
+bangkok,1,everyday commerce,15646,3857.0,3887.6858951281793
+bangkok,1,personal services,11102,2592.0,2498.5357970680034
+bangkok,1,small public services,11059,2742.0,2660.2456255827747
+bangkok,1,original catalysts,23256,8217.0,8386.151076904336
+bangkok,1,other labels,29049,14181.0,14156.381605316705
+bangkok,2,everyday commerce,436,103.0,99.91205151649343
+bangkok,2,personal services,383,81.0,86.00724122132475
+bangkok,2,small public services,378,102.0,92.46291883430854
+bangkok,2,original catalysts,658,217.0,211.0196002608028
+bangkok,2,other labels,892,454.0,467.5981881670705
+bangkok,3,everyday commerce,37,11.0,7.865695770842829
+bangkok,3,personal services,34,5.0,8.266935943406532
+bangkok,3,small public services,27,7.0,6.341993953758661
+bangkok,3,original catalysts,53,12.0,17.073002483296598
+bangkok,3,other labels,70,42.0,37.452371848695385
+bordeaux,1,everyday commerce,490,149.0,135.24596736425232
+bordeaux,1,personal services,386,109.0,110.8343436813439
+bordeaux,1,small public services,464,152.0,143.61130996711546
+bordeaux,1,original catalysts,815,302.0,319.9283231853167
+bordeaux,1,other labels,1049,468.0,470.3800558019717
+bordeaux,2,everyday commerce,13,3.0,4.001190476190476
+bordeaux,2,personal services,8,2.0,2.326190476190476
+bordeaux,2,small public services,19,4.0,6.116781874039939
+bordeaux,2,original catalysts,23,11.0,8.653494623655915
+bordeaux,2,other labels,34,18.0,16.902342549923194
+bordeaux,3,everyday commerce,0,0.0,0.0
+bordeaux,3,personal services,0,0.0,0.0
+bordeaux,3,small public services,1,0.0,0.25
+bordeaux,3,original catalysts,2,2.0,0.9166666666666666
+bordeaux,3,other labels,2,0.0,0.8333333333333333
+cairo,1,everyday commerce,1910,474.0,508.6574009070147
+cairo,1,personal services,1450,356.0,332.77588823777467
+cairo,1,small public services,1959,640.0,659.0561155613633
+cairo,1,original catalysts,3143,1089.0,1071.8743523864557
+cairo,1,other labels,4104,1995.0,1981.636242907392
+cairo,2,everyday commerce,47,9.0,11.288836043183869
+cairo,2,personal services,41,7.0,10.084586669369276
+cairo,2,small public services,49,16.0,18.796457950262297
+cairo,2,original catalysts,67,29.0,25.24276677428852
+cairo,2,other labels,103,54.0,49.58735256289605
+cairo,3,everyday commerce,0,0.0,0.0
+cairo,3,personal services,2,0.0,0.2625
+cairo,3,small public services,4,1.0,1.4125
+cairo,3,original catalysts,2,0.0,0.2625
+cairo,3,other labels,4,3.0,2.0625
+cambridge_uk,1,everyday commerce,207,51.0,50.17305157121616
+cambridge_uk,1,personal services,209,59.0,53.29881684008401
+cambridge_uk,1,small public services,238,57.0,69.51654212520953
+cambridge_uk,1,original catalysts,305,103.0,96.14338000491313
+cambridge_uk,1,other labels,453,219.0,219.8682094585772
+cambridge_uk,2,everyday commerce,8,2.0,1.9694444444444443
+cambridge_uk,2,personal services,8,4.0,2.4761904761904763
+cambridge_uk,2,small public services,9,0.0,1.859920634920635
+cambridge_uk,2,original catalysts,11,2.0,4.356349206349207
+cambridge_uk,2,other labels,11,7.0,4.338095238095239
+cape_town,1,everyday commerce,1196,308.0,297.1168332290262
+cape_town,1,personal services,937,238.0,237.35689263710668
+cape_town,1,small public services,1262,349.0,378.991439083679
+cape_town,1,original catalysts,1981,674.0,673.2690700730247
+cape_town,1,other labels,2735,1396.0,1378.2657649771631
+cape_town,2,everyday commerce,30,13.0,7.795752695017401
+cape_town,2,personal services,30,11.0,7.851134976134976
+cape_town,2,small public services,49,12.0,16.575480075480076
+cape_town,2,original catalysts,55,17.0,19.025233916410382
+cape_town,2,other labels,83,39.0,40.75239833695717
+cape_town,3,everyday commerce,0,0.0,0.0
+cape_town,3,personal services,2,1.0,0.3095238095238095
+cape_town,3,small public services,4,2.0,1.6714285714285713
+cape_town,3,original catalysts,1,1.0,0.1666666666666666
+cape_town,3,other labels,4,0.0,1.8523809523809525
+casablanca,1,everyday commerce,334,101.0,116.14191641691644
+casablanca,1,personal services,241,73.0,79.89042624042625
+casablanca,1,small public services,357,132.0,133.34681152181153
+casablanca,1,original catalysts,591,233.0,227.6887584637585
+casablanca,1,other labels,819,415.0,396.93208735708737
+casablanca,2,everyday commerce,6,0.0,2.1357142857142857
+casablanca,2,personal services,4,1.0,1.1428571428571428
+casablanca,2,small public services,6,5.0,2.5333333333333337
+casablanca,2,original catalysts,16,5.0,6.061904761904762
+casablanca,2,other labels,17,10.0,9.126190476190477
+dakar,1,everyday commerce,17,3.0,5.656746031746031
+dakar,1,personal services,19,7.0,6.257936507936508
+dakar,1,small public services,20,4.0,6.837301587301586
+dakar,1,original catalysts,38,24.0,16.265079365079366
+dakar,1,other labels,46,18.0,20.982936507936508
+dakar,2,everyday commerce,0,0.0,0.0
+dakar,2,personal services,0,0.0,0.0
+dakar,2,small public services,0,0.0,0.0
+dakar,2,original catalysts,1,0.0,0.8
+dakar,2,other labels,1,1.0,0.2
+dar_es_salaam,1,everyday commerce,77,31.0,25.776190476190475
+dar_es_salaam,1,personal services,49,15.0,12.966666666666663
+dar_es_salaam,1,small public services,89,32.0,34.820650183150185
+dar_es_salaam,1,original catalysts,169,63.0,67.06304528804529
+dar_es_salaam,1,other labels,248,130.0,130.37344738594737
+dar_es_salaam,2,everyday commerce,1,1.0,0.3333333333333333
+dar_es_salaam,2,personal services,0,0.0,0.0
+dar_es_salaam,2,small public services,1,0.0,0.6666666666666666
+dar_es_salaam,2,original catalysts,2,1.0,0.625
+dar_es_salaam,2,other labels,2,1.0,1.375
+dar_es_salaam,3,everyday commerce,0,0.0,0.0
+dar_es_salaam,3,personal services,0,0.0,0.0
+dar_es_salaam,3,small public services,0,0.0,0.0
+dar_es_salaam,3,original catalysts,0,0.0,0.0
+dar_es_salaam,3,other labels,0,0.0,0.0
+freiburg,1,everyday commerce,322,69.0,77.96059556000901
+freiburg,1,personal services,333,78.0,81.79192783327197
+freiburg,1,small public services,410,149.0,154.1404484366396
+freiburg,1,original catalysts,567,197.0,194.1419189645029
+freiburg,1,other labels,784,379.0,363.9651092055765
+freiburg,2,everyday commerce,18,4.0,4.653089905263818
+freiburg,2,personal services,18,3.0,3.634006211180124
+freiburg,2,small public services,14,7.0,5.071969696969697
+freiburg,2,original catalysts,22,8.0,7.716961540874585
+freiburg,2,other labels,31,12.0,12.923972645711771
+freiburg,3,everyday commerce,2,1.0,0.2428571428571428
+freiburg,3,personal services,2,0.0,0.2428571428571428
+freiburg,3,small public services,1,0.0,0.4
+freiburg,3,original catalysts,0,0.0,0.0
+freiburg,3,other labels,2,1.0,1.1142857142857143
+fukuoka,1,everyday commerce,745,194.0,204.19801189880923
+fukuoka,1,personal services,644,197.0,201.12975438058209
+fukuoka,1,small public services,739,240.0,230.1694642198976
+fukuoka,1,original catalysts,1357,575.0,560.8485261307154
+fukuoka,1,other labels,1718,731.0,740.6542433699958
+fukuoka,2,everyday commerce,17,3.0,2.9958283326132293
+fukuoka,2,personal services,17,3.0,5.051068376068376
+fukuoka,2,small public services,19,5.0,5.466107297228579
+fukuoka,2,original catalysts,25,10.0,8.745764056690831
+fukuoka,2,other labels,36,17.0,15.741231937398986
+guadalajara,1,everyday commerce,2754,744.0,798.1365398722351
+guadalajara,1,personal services,2597,801.0,794.5309568145276
+guadalajara,1,small public services,3066,1075.0,1045.9418382920085
+guadalajara,1,original catalysts,5195,1881.0,1971.1531908546049
+guadalajara,1,other labels,6841,3416.0,3307.2374741666235
+guadalajara,2,everyday commerce,49,15.0,12.71915731327496
+guadalajara,2,personal services,56,14.0,15.975387112887113
+guadalajara,2,small public services,57,30.0,22.75316023845436
+guadalajara,2,original catalysts,98,33.0,36.67304141936496
+guadalajara,2,other labels,139,59.0,62.87925391601862
+guadalajara,3,everyday commerce,0,0.0,0.0
+guadalajara,3,personal services,0,0.0,0.0
+guadalajara,3,small public services,4,2.0,2.095238095238095
+guadalajara,3,original catalysts,3,2.0,1.6666666666666663
+guadalajara,3,other labels,5,2.0,2.238095238095238
+jakarta,1,everyday commerce,7099,1847.0,1784.4320621083157
+jakarta,1,personal services,4502,1010.0,978.3964694912112
+jakarta,1,small public services,7130,2071.0,2098.4858160952167
+jakarta,1,original catalysts,12220,4416.0,4487.688490991998
+jakarta,1,other labels,14734,7068.0,7062.997161313258
+jakarta,2,everyday commerce,199,58.0,47.26717105439917
+jakarta,2,personal services,152,32.0,32.592054586491244
+jakarta,2,small public services,236,82.0,70.284655251716
+jakarta,2,original catalysts,328,107.0,111.0114379117796
+jakarta,2,other labels,452,204.0,221.844681195614
+jakarta,3,everyday commerce,13,7.0,2.8645421245421248
+jakarta,3,personal services,11,3.0,2.419459706959707
+jakarta,3,small public services,13,4.0,3.686324786324786
+jakarta,3,original catalysts,20,3.0,6.237417582417582
+jakarta,3,other labels,29,13.0,14.792255799755797
+johannesburg,1,everyday commerce,1292,360.0,342.30150522062354
+johannesburg,1,personal services,1428,390.0,391.2146125742885
+johannesburg,1,small public services,1644,491.0,521.7215775693674
+johannesburg,1,original catalysts,2545,872.0,882.8130194398911
+johannesburg,1,other labels,3608,1863.0,1837.949285195829
+johannesburg,2,everyday commerce,31,8.0,8.931349206349207
+johannesburg,2,personal services,39,15.0,11.091450216450216
+johannesburg,2,small public services,37,12.0,9.354412254412257
+johannesburg,2,original catalysts,66,22.0,23.033763458763456
+johannesburg,2,other labels,92,43.0,47.589024864024864
+johannesburg,3,everyday commerce,0,0.0,0.0
+johannesburg,3,personal services,3,3.0,1.2666666666666666
+johannesburg,3,small public services,2,1.0,0.45
+johannesburg,3,original catalysts,1,0.0,0.125
+johannesburg,3,other labels,4,0.0,2.158333333333333
+kampala,1,everyday commerce,288,61.0,61.45237416931931
+kampala,1,personal services,296,61.0,60.631186619505485
+kampala,1,small public services,352,103.0,110.17634981254156
+kampala,1,original catalysts,600,198.0,204.74850957603297
+kampala,1,other labels,798,425.0,410.9915798226007
+kampala,2,everyday commerce,6,2.0,1.5166666666666666
+kampala,2,personal services,11,3.0,2.561111111111112
+kampala,2,small public services,8,2.0,2.094444444444445
+kampala,2,original catalysts,17,6.0,5.625
+kampala,2,other labels,21,10.0,11.202777777777778
+kampala,3,everyday commerce,0,0.0,0.0
+kampala,3,personal services,1,0.0,0.25
+kampala,3,small public services,1,0.0,0.2
+kampala,3,original catalysts,1,1.0,0.6
+kampala,3,other labels,2,1.0,0.95
+kigali,1,everyday commerce,25,8.0,7.369047619047618
+kigali,1,personal services,12,3.0,2.9079365079365083
+kigali,1,small public services,21,7.0,9.2
+kigali,1,original catalysts,54,17.0,19.401587301587305
+kigali,1,other labels,59,36.0,32.121428571428574
+kigali,2,everyday commerce,1,1.0,0.1428571428571428
+kigali,2,personal services,1,0.0,0.1428571428571428
+kigali,2,small public services,0,0.0,0.0
+kigali,2,original catalysts,2,0.0,0.9285714285714286
+kigali,2,other labels,2,1.0,0.7857142857142857
+kinshasa,1,everyday commerce,11,3.0,4.076190476190476
+kinshasa,1,personal services,20,5.0,6.476190476190477
+kinshasa,1,small public services,24,9.0,8.602380952380951
+kinshasa,1,original catalysts,37,21.0,15.96190476190476
+kinshasa,1,other labels,45,21.0,23.883333333333333
+kinshasa,2,everyday commerce,0,0.0,0.0
+kinshasa,2,personal services,0,0.0,0.0
+kinshasa,2,small public services,1,1.0,0.3333333333333333
+kinshasa,2,original catalysts,0,0.0,0.0
+kinshasa,2,other labels,1,0.0,0.6666666666666666
+kochi_japan,1,everyday commerce,81,23.0,25.511110438598458
+kochi_japan,1,personal services,61,23.0,16.88235449354994
+kochi_japan,1,small public services,54,17.0,16.946139046139045
+kochi_japan,1,original catalysts,122,56.0,49.8847998916023
+kochi_japan,1,other labels,157,64.0,73.77559613011027
+kochi_japan,2,everyday commerce,0,0.0,0.0
+kochi_japan,2,personal services,4,1.0,0.9583333333333331
+kochi_japan,2,small public services,3,0.0,0.5444444444444445
+kochi_japan,2,original catalysts,5,1.0,1.0805555555555555
+kochi_japan,2,other labels,5,3.0,2.416666666666667
+kyoto,1,everyday commerce,1417,389.0,382.1314710156176
+kyoto,1,personal services,1059,276.0,280.8775045081545
+kyoto,1,small public services,1273,372.0,365.9740453590651
+kyoto,1,original catalysts,2133,752.0,813.0213877361707
+kyoto,1,other labels,2822,1373.0,1319.9955913809922
+kyoto,2,everyday commerce,23,3.0,5.511287078934138
+kyoto,2,personal services,33,9.0,10.07939087056734
+kyoto,2,small public services,41,15.0,13.611383061383062
+kyoto,2,original catalysts,50,16.0,16.96315302344714
+kyoto,2,other labels,76,42.0,38.83478596566832
+kyoto,3,everyday commerce,1,0.0,0.6666666666666666
+kyoto,3,personal services,0,0.0,0.0
+kyoto,3,small public services,2,0.0,0.65
+kyoto,3,original catalysts,2,2.0,0.5833333333333333
+kyoto,3,other labels,2,1.0,1.1
+lagos,1,everyday commerce,397,120.0,116.85838677146728
+lagos,1,personal services,576,169.0,166.86743961494602
+lagos,1,small public services,868,325.0,336.751789946828
+lagos,1,original catalysts,1313,505.0,498.882533768336
+lagos,1,other labels,1746,856.0,855.6398498984227
+lagos,2,everyday commerce,9,1.0,2.0339285714285715
+lagos,2,personal services,13,4.0,3.915079365079365
+lagos,2,small public services,23,10.0,8.395039682539682
+lagos,2,original catalysts,27,12.0,9.236507936507936
+lagos,2,other labels,37,15.0,18.419444444444444
+lagos,3,everyday commerce,0,0.0,0.0
+lagos,3,personal services,0,0.0,0.0
+lagos,3,small public services,0,0.0,0.0
+lagos,3,original catalysts,0,0.0,0.0
+lagos,3,other labels,0,0.0,0.0
+lima,1,everyday commerce,4703,1182.0,1164.3603814493622
+lima,1,personal services,5024,1386.0,1370.3313015960796
+lima,1,small public services,6153,2042.0,2018.336748771648
+lima,1,original catalysts,10091,3492.0,3667.783889995712
+lima,1,other labels,13131,6416.0,6297.187678187198
+lima,2,everyday commerce,115,23.0,30.62330904389728
+lima,2,personal services,137,31.0,38.47734458352105
+lima,2,small public services,165,57.0,51.47660199277846
+lima,2,original catalysts,264,103.0,97.87097771509536
+lima,2,other labels,338,165.0,160.55176666470783
+lima,3,everyday commerce,6,1.0,1.6004329004329003
+lima,3,personal services,4,1.0,0.9437229437229436
+lima,3,small public services,6,1.0,1.500865800865801
+lima,3,original catalysts,12,5.0,4.195382395382396
+lima,3,other labels,15,7.0,6.759595959595961
+ljubljana,1,everyday commerce,306,82.0,76.99883749778486
+ljubljana,1,personal services,313,75.0,78.66016982530141
+ljubljana,1,small public services,370,128.0,129.58483900258668
+ljubljana,1,original catalysts,485,163.0,150.6268819264098
+ljubljana,1,other labels,753,369.0,381.1292717479173
+ljubljana,2,everyday commerce,8,2.0,2.7857142857142856
+ljubljana,2,personal services,9,2.0,2.1888278388278386
+ljubljana,2,small public services,12,7.0,4.606349206349206
+ljubljana,2,original catalysts,11,1.0,3.4942612942612943
+ljubljana,2,other labels,17,10.0,8.924847374847374
+ljubljana,3,everyday commerce,0,0.0,0.0
+ljubljana,3,personal services,1,0.0,0.4285714285714285
+ljubljana,3,small public services,0,0.0,0.0
+ljubljana,3,original catalysts,0,0.0,0.0
+ljubljana,3,other labels,1,1.0,0.5714285714285714
+london,1,everyday commerce,14514,3616.0,3572.7549028668736
+london,1,personal services,13337,3345.0,3312.2197379582485
+london,1,small public services,14129,3850.0,3986.99669651048
+london,1,original catalysts,22199,7180.0,7303.402854743947
+london,1,other labels,29291,13956.0,13771.625807920453
+london,2,everyday commerce,449,112.0,107.5717306551571
+london,2,personal services,406,100.0,105.54091107964112
+london,2,small public services,464,132.0,129.9624142392185
+london,2,original catalysts,632,178.0,193.6899475739065
+london,2,other labels,888,432.0,417.2349964520768
+london,3,everyday commerce,17,3.0,5.19845513963161
+london,3,personal services,16,1.0,4.156030897207367
+london,3,small public services,24,9.0,7.63355614973262
+london,3,original catalysts,34,5.0,9.923187759952466
+london,3,other labels,40,28.0,19.088770053475933
+lucerne,1,everyday commerce,263,61.0,58.95779823050907
+lucerne,1,personal services,215,61.0,51.18845094973477
+lucerne,1,small public services,318,103.0,104.9545751580876
+lucerne,1,original catalysts,445,127.0,137.60790377840982
+lucerne,1,other labels,619,315.0,314.2912718832588
+lucerne,2,everyday commerce,8,3.0,2.206453634085213
+lucerne,2,personal services,7,2.0,1.6498538011695905
+lucerne,2,small public services,7,2.0,1.9647034252297408
+lucerne,2,original catalysts,10,3.0,3.641081871345029
+lucerne,2,other labels,15,7.0,7.537907268170426
+lucerne,3,everyday commerce,1,1.0,0.5
+lucerne,3,personal services,0,0.0,0.0
+lucerne,3,small public services,0,0.0,0.0
+lucerne,3,original catalysts,0,0.0,0.0
+lucerne,3,other labels,1,0.0,0.5
+lyon,1,everyday commerce,1155,272.0,283.42596229646176
+lyon,1,personal services,1004,276.0,267.8464323870294
+lyon,1,small public services,1180,378.0,378.7635781569969
+lyon,1,original catalysts,1987,730.0,744.0859979466704
+lyon,1,other labels,2451,1128.0,1109.8780292128413
+lyon,2,everyday commerce,35,9.0,10.483351851514543
+lyon,2,personal services,25,5.0,6.897381203804765
+lyon,2,small public services,31,7.0,9.069164941338856
+lyon,2,original catalysts,54,16.0,20.047528763117825
+lyon,2,other labels,68,41.0,31.502573240224013
+lyon,3,everyday commerce,4,1.0,0.8811594202898549
+lyon,3,personal services,3,2.0,0.8768115942028984
+lyon,3,small public services,4,0.0,1.363768115942029
+lyon,3,original catalysts,2,0.0,0.2536231884057971
+lyon,3,other labels,4,2.0,1.6246376811594203
+manila,1,everyday commerce,17005,4186.0,4191.8278492744375
+manila,1,personal services,13297,2773.0,2782.529798797481
+manila,1,small public services,15033,4154.0,4236.834066684505
+manila,1,original catalysts,23464,7259.0,7314.63914016066
+manila,1,other labels,31008,15118.0,14964.169145082917
+manila,2,everyday commerce,441,115.0,99.55717883099472
+manila,2,personal services,396,83.0,82.4493390372799
+manila,2,small public services,371,103.0,100.67143661249575
+manila,2,original catalysts,581,153.0,167.6609992350564
+manila,2,other labels,831,418.0,421.6610462841732
+manila,3,everyday commerce,16,2.0,2.8349077872255624
+manila,3,personal services,19,1.0,4.746770055709684
+manila,3,small public services,22,5.0,5.4620090691752425
+manila,3,original catalysts,24,9.0,7.224810992110595
+manila,3,other labels,40,24.0,20.73150209577892
+medellin,1,everyday commerce,1740,402.0,420.9242400833036
+medellin,1,personal services,1497,396.0,381.89410821695583
+medellin,1,small public services,1957,570.0,583.7938314183016
+medellin,1,original catalysts,3459,1168.0,1213.075002636138
+medellin,1,other labels,4476,2337.0,2273.312817645301
+medellin,2,everyday commerce,44,7.0,9.558238162766026
+medellin,2,personal services,37,10.0,9.804290154290154
+medellin,2,small public services,54,17.0,14.749746349281953
+medellin,2,original catalysts,89,21.0,31.205834456221453
+medellin,2,other labels,114,66.0,55.681890877440416
+medellin,3,everyday commerce,0,0.0,0.0
+medellin,3,personal services,1,0.0,0.5
+medellin,3,small public services,0,0.0,0.0
+medellin,3,original catalysts,2,0.0,0.8999999999999999
+medellin,3,other labels,3,3.0,1.6
+mexico_city,1,everyday commerce,11312,2809.0,2975.722004129628
+mexico_city,1,personal services,10580,2972.0,2837.36953980648
+mexico_city,1,small public services,12622,4231.0,4212.369621228578
+mexico_city,1,original catalysts,20022,6911.0,7130.56917963913
+mexico_city,1,other labels,26712,13046.0,12812.969655196184
+mexico_city,2,everyday commerce,251,54.0,64.24703525001344
+mexico_city,2,personal services,253,70.0,62.64457243822569
+mexico_city,2,small public services,298,86.0,93.41196814115276
+mexico_city,2,original catalysts,447,160.0,152.94292339441415
+mexico_city,2,other labels,603,301.0,297.753500776194
+mexico_city,3,everyday commerce,13,3.0,3.2319444444444447
+mexico_city,3,personal services,15,3.0,3.999242424242424
+mexico_city,3,small public services,13,2.0,3.606818181818182
+mexico_city,3,original catalysts,24,8.0,7.855429292929292
+mexico_city,3,other labels,30,17.0,14.306565656565656
+milan,1,everyday commerce,3270,718.0,767.762709698447
+milan,1,personal services,3369,850.0,827.3290657597577
+milan,1,small public services,4190,1268.0,1257.0843308200574
+milan,1,original catalysts,6928,2428.0,2444.418006924263
+milan,1,other labels,8731,4256.0,4223.405886797475
+milan,2,everyday commerce,91,16.0,20.682744587178224
+milan,2,personal services,111,23.0,27.87757137488427
+milan,2,small public services,116,41.0,35.946843842432074
+milan,2,original catalysts,172,66.0,59.27742866251919
+milan,2,other labels,240,117.0,119.21541153298624
+milan,3,everyday commerce,4,2.0,1.2396825396825395
+milan,3,personal services,6,0.0,2.1833333333333336
+milan,3,small public services,5,1.0,1.644047619047619
+milan,3,original catalysts,6,0.0,2.2123015873015874
+milan,3,other labels,13,11.0,6.72063492063492
+montreal,1,everyday commerce,3077,740.0,753.827376285914
+montreal,1,personal services,2961,765.0,750.688209670472
+montreal,1,small public services,3448,1032.0,1030.1564612532502
+montreal,1,original catalysts,4980,1664.0,1704.595300171407
+montreal,1,other labels,6509,3075.0,3036.732652618957
+montreal,2,everyday commerce,118,28.0,29.112779856595644
+montreal,2,personal services,100,23.0,23.10546962793766
+montreal,2,small public services,124,31.0,34.29369774930752
+montreal,2,original catalysts,181,56.0,60.07080347171612
+montreal,2,other labels,242,123.0,114.41724929444308
+montreal,3,everyday commerce,4,0.0,0.5859649122807018
+montreal,3,personal services,4,1.0,0.9023809523809524
+montreal,3,small public services,6,3.0,1.675751879699248
+montreal,3,original catalysts,7,3.0,1.797535505430242
+montreal,3,other labels,9,2.0,4.038366750208855
+mumbai,1,everyday commerce,4104,1002.0,1047.5861550486013
+mumbai,1,personal services,3048,760.0,718.6212030604424
+mumbai,1,small public services,5655,1865.0,1902.567303937956
+mumbai,1,original catalysts,9366,3266.0,3355.920836346505
+mumbai,1,other labels,11887,6067.0,5935.304501606494
+mumbai,2,everyday commerce,127,36.0,34.38023436831486
+mumbai,2,personal services,77,23.0,18.895609945609948
+mumbai,2,small public services,147,50.0,45.79703792939087
+mumbai,2,original catalysts,237,80.0,85.3454629821503
+mumbai,2,other labels,317,157.0,161.58165477453403
+mumbai,3,everyday commerce,5,2.0,1.8166666666666669
+mumbai,3,personal services,2,1.0,0.3095238095238095
+mumbai,3,small public services,5,2.0,1.8214285714285712
+mumbai,3,original catalysts,6,3.0,1.6697802197802196
+mumbai,3,other labels,9,2.0,4.382600732600733
+munich,1,everyday commerce,2656,597.0,624.2660681046428
+munich,1,personal services,2677,655.0,622.456861103241
+munich,1,small public services,3455,1141.0,1174.3434318051368
+munich,1,original catalysts,5050,1611.0,1645.1590720319025
+munich,1,other labels,6406,3037.0,2974.774566955077
+munich,2,everyday commerce,90,21.0,24.00052366216159
+munich,2,personal services,81,22.0,18.657948424124893
+munich,2,small public services,105,40.0,38.54038624773919
+munich,2,original catalysts,140,42.0,46.06220025466983
+munich,2,other labels,174,82.0,79.7389414113045
+munich,3,everyday commerce,8,3.0,1.6027777777777776
+munich,3,personal services,5,1.0,1.0722222222222222
+munich,3,small public services,5,0.0,2.208333333333333
+munich,3,original catalysts,8,2.0,3.7944444444444447
+munich,3,other labels,9,6.0,3.322222222222222
+nairobi,1,everyday commerce,732,147.0,148.70960277571277
+nairobi,1,personal services,992,211.0,218.9241012293964
+nairobi,1,small public services,1112,310.0,302.8913975667502
+nairobi,1,original catalysts,1903,613.0,611.0065363314949
+nairobi,1,other labels,2434,1291.0,1290.4683620966457
+nairobi,2,everyday commerce,17,1.0,2.948795648795649
+nairobi,2,personal services,30,6.0,7.144686073383765
+nairobi,2,small public services,28,9.0,6.853725019556938
+nairobi,2,original catalysts,45,16.0,14.574517068037991
+nairobi,2,other labels,54,26.0,26.478276190225653
+nairobi,3,everyday commerce,1,0.0,0.2
+nairobi,3,personal services,4,1.0,0.8390145801910507
+nairobi,3,small public services,1,0.0,0.1111111111111111
+nairobi,3,original catalysts,3,0.0,0.8584356819650938
+nairobi,3,other labels,5,4.0,2.9914386267327444
+new_york,1,everyday commerce,15279,3527.0,3707.3220838274815
+new_york,1,personal services,15197,4134.0,3919.379122110386
+new_york,1,small public services,15588,4608.0,4897.576281124559
+new_york,1,original catalysts,25058,8314.0,8725.10161531547
+new_york,1,other labels,31032,14573.0,13906.620897622102
+new_york,2,everyday commerce,502,103.0,121.708276679225
+new_york,2,personal services,565,147.0,151.76202376866902
+new_york,2,small public services,512,158.0,156.527418107375
+new_york,2,original catalysts,854,266.0,285.9345141130226
+new_york,2,other labels,1057,532.0,490.0677673317084
+new_york,3,everyday commerce,32,5.0,6.952438495681193
+new_york,3,personal services,46,8.0,12.13490366037546
+new_york,3,small public services,28,8.0,7.968618948168685
+new_york,3,original catalysts,57,22.0,20.32798602722415
+new_york,3,other labels,80,42.0,37.61605286855051
+paris,1,everyday commerce,8067,1680.0,1761.5383166767067
+paris,1,personal services,6914,1493.0,1415.100988147022
+paris,1,small public services,8868,2431.0,2422.360263084849
+paris,1,original catalysts,15170,5176.0,5505.779338888581
+paris,1,other labels,17614,8285.0,7960.221093202841
+paris,2,everyday commerce,234,45.0,55.85969275994044
+paris,2,personal services,236,58.0,55.17529383801762
+paris,2,small public services,312,90.0,91.52229365685989
+paris,2,original catalysts,484,155.0,173.81020829541004
+paris,2,other labels,585,298.0,269.63251144977204
+paris,3,everyday commerce,11,0.0,2.437637362637363
+paris,3,personal services,10,2.0,2.0702380952380954
+paris,3,small public services,21,9.0,6.188757076257077
+paris,3,original catalysts,26,7.0,8.604495504495505
+paris,3,other labels,31,15.0,13.698871961371964
+portland,1,everyday commerce,1035,304.0,300.34890095848874
+portland,1,personal services,969,317.0,293.21293236821805
+portland,1,small public services,1079,367.0,365.0444306364431
+portland,1,original catalysts,1813,632.0,661.6906907008428
+portland,1,other labels,2524,1218.0,1217.703045336007
+portland,2,everyday commerce,36,9.0,11.576562326562328
+portland,2,personal services,29,6.0,8.33896103896104
+portland,2,small public services,42,17.0,17.04352869352869
+portland,2,original catalysts,53,18.0,18.8799839049839
+portland,2,other labels,90,50.0,44.16096403596404
+portland,3,everyday commerce,0,0.0,0.0
+portland,3,personal services,1,0.0,0.3333333333333333
+portland,3,small public services,1,0.0,0.3333333333333333
+portland,3,original catalysts,0,0.0,0.0
+portland,3,other labels,2,2.0,1.3333333333333333
+porto,1,everyday commerce,1148,232.0,248.40046041076243
+porto,1,personal services,1027,224.0,207.2290121832882
+porto,1,small public services,1171,293.0,318.21882722707824
+porto,1,original catalysts,1871,588.0,597.1387412133786
+porto,1,other labels,2365,1175.0,1141.0129589654923
+porto,2,everyday commerce,31,8.0,6.83872624990272
+porto,2,personal services,25,7.0,4.608054984231455
+porto,2,small public services,32,6.0,9.557548801666448
+porto,2,original catalysts,52,16.0,15.522742115683291
+porto,2,other labels,58,25.0,25.47292784851608
+porto,3,everyday commerce,2,0.0,0.3636363636363636
+porto,3,personal services,3,0.0,0.3623737373737373
+porto,3,small public services,3,1.0,0.8156565656565657
+porto,3,original catalysts,5,3.0,1.1351010101010102
+porto,3,other labels,5,1.0,2.3232323232323235
+san_francisco,1,everyday commerce,1632,366.0,399.568801455174
+san_francisco,1,personal services,1519,396.0,381.2369294090896
+san_francisco,1,small public services,1689,508.0,524.9443013525057
+san_francisco,1,original catalysts,2746,898.0,964.8711133293668
+san_francisco,1,other labels,3544,1728.0,1625.3788544538638
+san_francisco,2,everyday commerce,65,16.0,17.022395088571557
+san_francisco,2,personal services,52,17.0,14.489835164835164
+san_francisco,2,small public services,63,16.0,17.16909838527486
+san_francisco,2,original catalysts,91,26.0,30.84321275130099
+san_francisco,2,other labels,127,65.0,60.47545861001744
+san_francisco,3,everyday commerce,6,1.0,1.8357142857142856
+san_francisco,3,personal services,6,2.0,2.6023809523809525
+san_francisco,3,small public services,6,2.0,1.3504329004329003
+san_francisco,3,original catalysts,8,3.0,2.68030303030303
+san_francisco,3,other labels,13,8.0,7.531168831168832
+sao_paulo,1,everyday commerce,19589,4430.0,4677.024773776529
+sao_paulo,1,personal services,25177,7267.0,7094.699129277054
+sao_paulo,1,small public services,25560,8397.0,8559.546284670983
+sao_paulo,1,original catalysts,38555,12720.0,12833.791666498466
+sao_paulo,1,other labels,52284,25209.0,24857.938145776963
+sao_paulo,2,everyday commerce,511,118.0,120.3688165505218
+sao_paulo,2,personal services,649,185.0,188.69876786209505
+sao_paulo,2,small public services,578,208.0,197.24958332479844
+sao_paulo,2,original catalysts,960,287.0,311.7290875239006
+sao_paulo,2,other labels,1296,640.0,619.9537447386842
+sao_paulo,3,everyday commerce,28,5.0,5.84351282246019
+sao_paulo,3,personal services,33,10.0,9.36611707006444
+sao_paulo,3,small public services,27,5.0,9.031599832915624
+sao_paulo,3,original catalysts,46,11.0,14.943643247590614
+sao_paulo,3,other labels,70,43.0,34.81512702696913
+seoul,1,everyday commerce,3793,1217.0,1217.8338825265791
+seoul,1,personal services,2128,603.0,580.823602498708
+seoul,1,small public services,2885,942.0,925.7499312106728
+seoul,1,original catalysts,5236,2029.0,2082.35536362279
+seoul,1,other labels,6460,2884.0,2868.2372201412504
+seoul,2,everyday commerce,70,20.0,22.897526061103648
+seoul,2,personal services,59,23.0,18.92308888429578
+seoul,2,small public services,69,23.0,24.810418054168053
+seoul,2,original catalysts,109,41.0,38.88227184692702
+seoul,2,other labels,160,76.0,77.48669515350551
+seoul,3,everyday commerce,5,1.0,1.8464646464646464
+seoul,3,personal services,7,3.0,2.6242424242424245
+seoul,3,small public services,4,3.0,1.7727272727272727
+seoul,3,original catalysts,6,2.0,2.1944444444444446
+seoul,3,other labels,14,6.0,6.5621212121212125
+singapore,1,everyday commerce,3868,880.0,856.5755540770682
+singapore,1,personal services,3274,766.0,704.7440058364548
+singapore,1,small public services,3671,984.0,974.5995753096786
+singapore,1,original catalysts,5750,1853.0,1929.4473350013045
+singapore,1,other labels,7178,3223.0,3240.633529775494
+singapore,2,everyday commerce,135,45.0,34.11731117839499
+singapore,2,personal services,142,44.0,35.83120717354697
+singapore,2,small public services,147,39.0,41.93581235601944
+singapore,2,original catalysts,208,58.0,65.1946606177467
+singapore,2,other labels,298,131.0,139.9210086742919
+singapore,3,everyday commerce,12,5.0,4.23030303030303
+singapore,3,personal services,9,2.0,2.4845238095238096
+singapore,3,small public services,8,1.0,2.684199134199134
+singapore,3,original catalysts,13,3.0,3.51439393939394
+singapore,3,other labels,22,12.0,10.086580086580089
+taipei,1,everyday commerce,13157,2694.0,2748.813193420914
+taipei,1,personal services,10525,2168.0,2124.8965847001564
+taipei,1,small public services,11556,2786.0,2852.344256700965
+taipei,1,original catalysts,18005,5941.0,6199.220297068026
+taipei,1,other labels,21601,9633.0,9296.72566810994
+taipei,2,everyday commerce,424,80.0,84.51418943979233
+taipei,2,personal services,405,93.0,89.9431815462535
+taipei,2,small public services,410,96.0,101.0868070242556
+taipei,2,original catalysts,621,173.0,198.89072788229416
+taipei,2,other labels,806,410.0,377.5650941074044
+taipei,3,everyday commerce,21,4.0,3.5224056988762875
+taipei,3,personal services,25,8.0,6.382075114428055
+taipei,3,small public services,30,10.0,8.328759802289214
+taipei,3,original catalysts,33,7.0,7.801183783536724
+taipei,3,other labels,49,21.0,23.96557560086972
+tokyo,1,everyday commerce,9534,2588.0,2559.3654536977865
+tokyo,1,personal services,8200,2300.0,2299.546451571909
+tokyo,1,small public services,9213,2871.0,2763.3334265541243
+tokyo,1,original catalysts,16344,6324.0,6540.367769675729
+tokyo,1,other labels,20350,9177.0,9097.386898500452
+tokyo,2,everyday commerce,218,61.0,61.46792735934044
+tokyo,2,personal services,237,75.0,71.35719760367499
+tokyo,2,small public services,277,83.0,84.39082183735918
+tokyo,2,original catalysts,361,123.0,124.99470758011677
+tokyo,2,other labels,535,256.0,255.78934561950865
+tokyo,3,everyday commerce,12,2.0,3.40983460983461
+tokyo,3,personal services,17,4.0,4.279004329004329
+tokyo,3,small public services,20,11.0,6.621306471306473
+tokyo,3,original catalysts,26,7.0,8.339521589521588
+tokyo,3,other labels,36,17.0,18.350333000333
+toronto,1,everyday commerce,5300,1128.0,1160.8302390553445
+toronto,1,personal services,4522,1068.0,1003.488836204783
+toronto,1,small public services,5545,1613.0,1649.231139653804
+toronto,1,original catalysts,8258,2562.0,2695.2813220724493
+toronto,1,other labels,10634,5127.0,4989.168463013619
+toronto,2,everyday commerce,185,44.0,42.82711232938552
+toronto,2,personal services,170,48.0,41.94551455976109
+toronto,2,small public services,209,60.0,63.86320233605703
+toronto,2,original catalysts,271,88.0,84.58934602474446
+toronto,2,other labels,388,182.0,188.7748247500519
+toronto,3,everyday commerce,8,2.0,1.655295478515293
+toronto,3,personal services,9,4.0,2.1998168498168496
+toronto,3,small public services,15,5.0,4.23081799521428
+toronto,3,original catalysts,16,6.0,3.8234048545194055
+toronto,3,other labels,27,11.0,16.09066482193417
+tunis,1,everyday commerce,339,124.0,122.7091221438408
+tunis,1,personal services,206,64.0,62.23591996948774
+tunis,1,small public services,314,101.0,108.4622088695618
+tunis,1,original catalysts,501,165.0,171.22802677572497
+tunis,1,other labels,610,295.0,284.36472224138464
+tunis,2,everyday commerce,5,0.0,1.1935897435897431
+tunis,2,personal services,2,0.0,0.3409090909090909
+tunis,2,small public services,8,1.0,1.842074592074592
+tunis,2,original catalysts,8,2.0,1.9663170163170165
+tunis,2,other labels,9,7.0,4.657109557109557
+tunis,3,everyday commerce,0,0.0,0.0
+tunis,3,personal services,1,0.0,0.25
+tunis,3,small public services,1,1.0,0.25
+tunis,3,original catalysts,0,0.0,0.0
+tunis,3,other labels,1,0.0,0.5
+utrecht,1,everyday commerce,186,47.0,48.86514981263433
+utrecht,1,personal services,180,52.0,45.57785475475104
+utrecht,1,small public services,247,79.0,79.2496716641918
+utrecht,1,original catalysts,363,117.0,132.9045262563374
+utrecht,1,other labels,514,259.0,247.40279751208544
+utrecht,2,everyday commerce,4,1.0,0.7000000000000001
+utrecht,2,personal services,2,0.0,0.5333333333333333
+utrecht,2,small public services,7,2.0,2.4063492063492062
+utrecht,2,original catalysts,8,3.0,3.125
+utrecht,2,other labels,11,7.0,6.235317460317462
+utrecht,3,everyday commerce,1,0.0,0.2
+utrecht,3,personal services,1,0.0,0.3333333333333333
+utrecht,3,small public services,1,1.0,0.6666666666666666
+utrecht,3,original catalysts,1,0.0,0.4
+utrecht,3,other labels,1,1.0,0.4
+vienna,1,everyday commerce,2212,561.0,587.8275525675624
+vienna,1,personal services,1806,475.0,454.5161977195878
+vienna,1,small public services,2442,823.0,801.54900885451
+vienna,1,original catalysts,3678,1173.0,1247.6541873810015
+vienna,1,other labels,4971,2457.0,2397.453053477338
+vienna,2,everyday commerce,42,17.0,11.609834054834057
+vienna,2,personal services,39,8.0,9.431269841269842
+vienna,2,small public services,54,18.0,17.110515873015874
+vienna,2,original catalysts,65,16.0,23.69690115440116
+vienna,2,other labels,103,52.0,49.15147907647907
+vienna,3,everyday commerce,0,0.0,0.0
+vienna,3,personal services,1,0.0,0.0666666666666666
+vienna,3,small public services,2,1.0,0.5333333333333333
+vienna,3,original catalysts,2,1.0,0.7333333333333334
+vienna,3,other labels,3,1.0,1.6666666666666663

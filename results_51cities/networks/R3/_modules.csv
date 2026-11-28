@@ -1,0 +1,109 @@
+label,l1,street_module,order_module,group
+agricultural_service,services_and_business,-1,1,other labels
+air_transport_facility_or_service,travel_and_transportation,-1,-1,other labels
+alcoholic_beverage_venue,food_and_drink,0,3,other labels
+amusement_attraction,arts_and_entertainment,-1,-1,other labels
+animal_attraction,arts_and_entertainment,-1,-1,other labels
+animal_or_pet_service,lifestyle_services,4,1,other labels
+arts_and_crafts_space,arts_and_entertainment,0,1,other labels
+arts_and_entertainment,arts_and_entertainment,1,4,other labels
+b2b_service,services_and_business,3,0,other labels
+bed_and_breakfast,lodging,0,-1,other labels
+building_or_construction_service,services_and_business,1,0,other labels
+built_feature,geographic_entities,-1,-1,other labels
+campground,lodging,-1,-1,other labels
+casual_eatery,food_and_drink,0,1,everyday commerce
+civic_organization,community_and_government,2,4,small public services
+community_and_government,community_and_government,2,2,other labels
+convenience_store,shopping,3,7,everyday commerce
+corporate_or_business_office,services_and_business,1,0,other labels
+cultural_center,cultural_and_historic,-1,-1,other labels
+department_store,shopping,0,1,other labels
+design_service,services_and_business,1,0,other labels
+discount_store,shopping,0,1,other labels
+education,education,2,2,other labels
+educational_facility,education,2,2,other labels
+educational_service,education,1,2,small public services
+emergency_or_urgent_care_facility,health_care,-1,-1,other labels
+environmental_or_ecological_service,services_and_business,-1,-1,other labels
+event_or_party_service,services_and_business,1,0,other labels
+event_venue,arts_and_entertainment,0,3,other labels
+family_service,services_and_business,2,0,other labels
+fashion_and_apparel_store,shopping,0,1,original catalysts
+financial_service,services_and_business,1,7,original catalysts
+food_and_beverage_store,shopping,0,6,everyday commerce
+food_and_drink,food_and_drink,0,3,other labels
+food_service,lifestyle_services,0,3,other labels
+fueling_station,travel_and_transportation,3,7,other labels
+gaming_venue,arts_and_entertainment,0,1,other labels
+geographic_entities,geographic_entities,-1,-1,other labels
+government_office,community_and_government,1,0,small public services
+ground_transport_facility_or_service,travel_and_transportation,6,8,other labels
+health_care,health_care,4,5,other labels
+historic_site,cultural_and_historic,1,0,other labels
+home_service,services_and_business,3,0,other labels
+hospital,health_care,4,5,other labels
+hostel,lodging,0,3,other labels
+hotel,lodging,1,3,other labels
+housing_or_property_service,services_and_business,2,0,other labels
+land_feature,geographic_entities,-1,3,other labels
+laundry_service,services_and_business,0,1,personal services
+legal_service,services_and_business,1,0,other labels
+library,education,2,2,small public services
+lodge,lodging,-1,-1,other labels
+lodging,lodging,1,3,other labels
+market,shopping,0,3,other labels
+media_service,services_and_business,1,4,other labels
+medical_service,health_care,4,5,other labels
+memorial_site,cultural_and_historic,-1,-1,other labels
+military_site,community_and_government,-1,-1,other labels
+movie_theater,arts_and_entertainment,0,1,other labels
+museum,arts_and_entertainment,0,-1,other labels
+nightlife_venue,arts_and_entertainment,0,3,other labels
+non_alcoholic_beverage_venue,food_and_drink,0,1,everyday commerce
+outpatient_care_facility,health_care,4,5,small public services
+park,sports_and_recreation,1,0,other labels
+parking,travel_and_transportation,1,7,other labels
+performing_arts_venue,arts_and_entertainment,1,4,other labels
+personal_or_beauty_service,lifestyle_services,0,1,personal services
+place_of_learning,education,2,2,small public services
+place_of_worship,cultural_and_historic,2,4,small public services
+printing_service,services_and_business,1,0,other labels
+private_lodging,lodging,-1,-1,other labels
+professional_service,services_and_business,1,0,original catalysts
+public_facility,community_and_government,0,1,small public services
+public_safety_service,community_and_government,2,5,small public services
+public_utility,community_and_government,3,1,other labels
+real_estate_service,services_and_business,1,0,original catalysts
+recreational_equipment_rental,sports_and_recreation,-1,-1,other labels
+recreational_trail_or_path,sports_and_recreation,-1,-1,other labels
+religious_organization,cultural_and_historic,2,4,small public services
+rental_service,services_and_business,3,6,other labels
+research_institute,education,2,2,other labels
+resort,lodging,-1,-1,other labels
+restaurant,food_and_drink,0,3,original catalysts
+second_hand_store,shopping,0,1,other labels
+service_apartment,lodging,-1,-1,other labels
+shipping_or_delivery_service,services_and_business,0,0,other labels
+shopping,shopping,3,0,other labels
+shopping_mall,shopping,0,1,other labels
+social_or_community_service,community_and_government,2,4,small public services
+specialized_medical_facility,health_care,4,5,other labels
+specialty_store,shopping,0,1,other labels
+spiritual_advising,arts_and_entertainment,0,-1,other labels
+sport_league,sports_and_recreation,5,2,other labels
+sport_or_fitness_facility,sports_and_recreation,5,2,other labels
+sport_or_recreation_club,sports_and_recreation,5,2,other labels
+sport_team,sports_and_recreation,-1,-1,other labels
+sports_and_recreation,sports_and_recreation,5,2,other labels
+stadium_arena,arts_and_entertainment,5,2,other labels
+storage_facility,services_and_business,3,0,other labels
+technical_service,services_and_business,1,0,personal services
+telecommunications_service,services_and_business,-1,-1,other labels
+travel_and_transportation,travel_and_transportation,6,8,other labels
+travel_service,travel_and_transportation,1,0,other labels
+vehicle_dealer,shopping,3,6,other labels
+vehicle_service,travel_and_transportation,3,6,other labels
+warehouse_club_store,shopping,3,0,other labels
+water_feature,geographic_entities,-1,-1,other labels
+wellness_service,lifestyle_services,4,1,other labels

@@ -1,0 +1,1168 @@
+a,b,cities,med_ord,med_str,order_rule,street_rule
+agricultural_service,specialty_store,18,1.0267265827395995,0.9191577091065556,free,indifferent
+air_transport_facility_or_service,restaurant,18,0.9594953269479178,0.9284028335419984,free,indifferent
+alcoholic_beverage_venue,animal_or_pet_service,19,0.9289472536338385,0.9145043941493723,free,indifferent
+alcoholic_beverage_venue,arts_and_crafts_space,22,0.9487970947759126,1.6963444937710457,free,share streets
+alcoholic_beverage_venue,arts_and_entertainment,17,0.9886820376330074,1.0964641649917113,free,indifferent
+alcoholic_beverage_venue,b2b_service,35,0.9225907993447696,0.7542192205325929,apart,separate streets
+alcoholic_beverage_venue,building_or_construction_service,21,0.9004282413138802,0.7615500039814526,free,separate streets
+alcoholic_beverage_venue,casual_eatery,45,1.0151841923861469,1.3997780486107725,free,share streets
+alcoholic_beverage_venue,convenience_store,17,0.9308947316264542,0.9066703929599136,apart,indifferent
+alcoholic_beverage_venue,corporate_or_business_office,30,0.9088146324043176,0.8913270304896574,free,indifferent
+alcoholic_beverage_venue,design_service,25,0.8721000201687102,1.100594765917106,free,indifferent
+alcoholic_beverage_venue,education,19,0.9472573534725736,0.8297863833184489,free,separate streets
+alcoholic_beverage_venue,event_or_party_service,34,0.9111774669964984,0.9536765285311064,free,indifferent
+alcoholic_beverage_venue,fashion_and_apparel_store,45,0.9563458913568612,1.1566096921386633,free,share streets
+alcoholic_beverage_venue,financial_service,38,0.8768206093798325,0.9251291392051664,apart,indifferent
+alcoholic_beverage_venue,food_and_beverage_store,36,0.96085052425261,1.0813398885967138,free,indifferent
+alcoholic_beverage_venue,government_office,20,0.9042846109844082,0.9038294068589234,free,indifferent
+alcoholic_beverage_venue,health_care,16,0.9377969658354014,0.8475785534486125,free,indifferent
+alcoholic_beverage_venue,historic_site,30,0.8777655673720781,0.866220720011839,free,indifferent
+alcoholic_beverage_venue,home_service,32,0.9190931622876732,0.7288114141234732,free,separate streets
+alcoholic_beverage_venue,hospital,20,0.9197807951280912,0.7349677170917797,free,separate streets
+alcoholic_beverage_venue,hotel,38,1.0534986665767372,1.586429249030349,free,share streets
+alcoholic_beverage_venue,legal_service,25,0.8598161346126417,1.0144633267993035,apart,indifferent
+alcoholic_beverage_venue,lodging,15,0.9066176444002388,0.8374339730805733,free,indifferent
+alcoholic_beverage_venue,media_service,28,0.9025657143195652,1.0499686401330042,free,indifferent
+alcoholic_beverage_venue,nightlife_venue,26,1.196419500796441,4.126807628380606,together,share streets
+alcoholic_beverage_venue,non_alcoholic_beverage_venue,32,1.0182247172072216,1.386394138334948,free,share streets
+alcoholic_beverage_venue,outpatient_care_facility,42,0.8941150780130452,0.8172689571653993,apart,separate streets
+alcoholic_beverage_venue,park,19,1.03734749141604,0.7316131339493013,free,separate streets
+alcoholic_beverage_venue,performing_arts_venue,27,1.0430462900930717,1.8593007447515053,free,share streets
+alcoholic_beverage_venue,personal_or_beauty_service,43,0.9521983919144916,1.1988323393084857,free,share streets
+alcoholic_beverage_venue,place_of_learning,40,0.9145546802093888,0.6651348892650715,apart,separate streets
+alcoholic_beverage_venue,place_of_worship,32,0.8632113694274756,0.6311587872224358,apart,separate streets
+alcoholic_beverage_venue,printing_service,17,1.017094278782266,0.9675612364276645,free,indifferent
+alcoholic_beverage_venue,professional_service,43,0.921898861933852,0.9320742445866308,free,indifferent
+alcoholic_beverage_venue,real_estate_service,38,0.9418042913243986,0.8947457894398358,free,separate streets
+alcoholic_beverage_venue,restaurant,51,1.065035190861647,1.877809564447597,together,share streets
+alcoholic_beverage_venue,second_hand_store,17,0.9475243382371122,1.2709013194648493,free,share streets
+alcoholic_beverage_venue,shipping_or_delivery_service,16,0.8989845368592961,0.9602062699326456,free,indifferent
+alcoholic_beverage_venue,shopping,30,0.969182520343968,0.8836075301952124,free,indifferent
+alcoholic_beverage_venue,social_or_community_service,34,0.993698555782345,0.8280677196679944,free,separate streets
+alcoholic_beverage_venue,specialty_store,48,0.9495384764848402,0.9316874663462752,apart,indifferent
+alcoholic_beverage_venue,sport_or_fitness_facility,35,0.9863883622727224,0.98016497559708,free,indifferent
+alcoholic_beverage_venue,technical_service,28,0.8576282298826379,0.8748296932832176,apart,separate streets
+alcoholic_beverage_venue,travel_and_transportation,16,0.8232367004468273,0.8166032082194183,free,separate streets
+alcoholic_beverage_venue,travel_service,34,0.9593268620026124,1.223012847213344,free,share streets
+alcoholic_beverage_venue,vehicle_dealer,22,0.8822136044422297,0.7462002938352779,free,indifferent
+alcoholic_beverage_venue,vehicle_service,28,0.9770689243517524,0.7984253864603108,free,separate streets
+alcoholic_beverage_venue,wellness_service,32,0.9639158315469956,1.0857674657063292,free,indifferent
+animal_or_pet_service,b2b_service,24,0.9846572325953832,0.785472796576021,free,separate streets
+animal_or_pet_service,casual_eatery,27,0.9592847795752466,1.0235817949126338,free,indifferent
+animal_or_pet_service,event_or_party_service,18,0.9534305863573294,0.9255650662671184,free,separate streets
+animal_or_pet_service,fashion_and_apparel_store,23,0.9871061834166414,0.7340807531201323,free,separate streets
+animal_or_pet_service,financial_service,23,0.9925912277467228,0.8465960494128101,free,indifferent
+animal_or_pet_service,food_and_beverage_store,23,0.9545230279627211,1.0170144655346138,free,indifferent
+animal_or_pet_service,historic_site,15,0.9462458743437836,0.8212139052026425,free,indifferent
+animal_or_pet_service,home_service,26,0.989204745719486,0.991836873517602,free,indifferent
+animal_or_pet_service,media_service,16,0.9421342785425044,1.0068094372623206,free,indifferent
+animal_or_pet_service,outpatient_care_facility,32,0.959811507702436,1.1664220462009682,free,indifferent
+animal_or_pet_service,personal_or_beauty_service,31,1.079110578324923,1.2734471278282635,together,share streets
+animal_or_pet_service,place_of_learning,27,0.9787984918881664,0.8123929361222164,free,separate streets
+animal_or_pet_service,place_of_worship,15,0.919385551261455,0.7902924469237195,free,separate streets
+animal_or_pet_service,professional_service,27,0.97759137322932,0.8739758415807217,free,separate streets
+animal_or_pet_service,real_estate_service,23,1.0227104646843668,0.848479291230985,free,indifferent
+animal_or_pet_service,restaurant,31,0.9166388976616378,0.9579482109828288,apart,indifferent
+animal_or_pet_service,shopping,16,0.9674824864558138,0.8738522153864509,free,separate streets
+animal_or_pet_service,social_or_community_service,17,0.9749459941541786,0.8344483991092805,free,separate streets
+animal_or_pet_service,specialty_store,31,1.011737748794439,0.9847002036138004,free,indifferent
+animal_or_pet_service,sport_or_fitness_facility,24,1.038279132082018,1.1115816621841312,free,indifferent
+animal_or_pet_service,vehicle_service,22,0.9195833741720087,0.9898653400360556,free,indifferent
+animal_or_pet_service,wellness_service,19,1.0007030112508386,1.213040219332858,free,indifferent
+arts_and_crafts_space,b2b_service,22,1.0243788611020272,0.9480343307361752,free,indifferent
+arts_and_crafts_space,casual_eatery,29,0.8914881620805694,1.195668515580088,free,share streets
+arts_and_crafts_space,event_or_party_service,20,0.9846431679539176,1.206091539799099,free,indifferent
+arts_and_crafts_space,fashion_and_apparel_store,29,1.0844157868384705,1.4346793338895594,free,share streets
+arts_and_crafts_space,financial_service,21,0.8593295134117601,0.8904609621225492,free,indifferent
+arts_and_crafts_space,food_and_beverage_store,16,0.8892316795380334,0.9339126423098174,free,indifferent
+arts_and_crafts_space,historic_site,17,0.9458508206752124,1.4932790709828183,free,indifferent
+arts_and_crafts_space,home_service,18,0.9443979100302534,0.8593488059059975,free,separate streets
+arts_and_crafts_space,media_service,17,1.0882333075060255,1.788796863619823,free,share streets
+arts_and_crafts_space,non_alcoholic_beverage_venue,16,1.0392008772035788,1.251614481694779,free,share streets
+arts_and_crafts_space,outpatient_care_facility,26,0.9515164897892574,0.9538662947684162,free,indifferent
+arts_and_crafts_space,personal_or_beauty_service,29,0.925123231779794,1.0206531477334777,free,indifferent
+arts_and_crafts_space,place_of_learning,25,0.9823742608547672,0.9414963504164084,free,indifferent
+arts_and_crafts_space,professional_service,26,1.015336373562681,1.2769926464304988,free,share streets
+arts_and_crafts_space,real_estate_service,20,0.9821335827563884,1.0306275468927546,free,indifferent
+arts_and_crafts_space,restaurant,34,0.9304982878269614,1.158730422351093,free,share streets
+arts_and_crafts_space,social_or_community_service,16,0.8771381154170066,1.2924261270821176,free,indifferent
+arts_and_crafts_space,specialty_store,34,1.025687600679679,1.126792093445082,free,share streets
+arts_and_crafts_space,sport_or_fitness_facility,18,1.1021464819514422,1.0436215408922194,free,indifferent
+arts_and_crafts_space,wellness_service,16,1.1263949366886268,1.1417300416575291,free,indifferent
+arts_and_entertainment,b2b_service,23,0.9226792660633828,0.7609064962311087,free,separate streets
+arts_and_entertainment,casual_eatery,27,0.89050699048984,0.8683315488050943,apart,separate streets
+arts_and_entertainment,corporate_or_business_office,16,1.0001164083021523,1.0811752546467828,free,indifferent
+arts_and_entertainment,event_or_party_service,22,0.970272473460908,1.0556078985513817,free,indifferent
+arts_and_entertainment,fashion_and_apparel_store,27,0.968470485660762,0.8559792979382563,free,indifferent
+arts_and_entertainment,financial_service,21,0.968838235186652,0.9549765017070724,free,indifferent
+arts_and_entertainment,food_and_beverage_store,17,0.911388554319623,0.7141289387898307,free,separate streets
+arts_and_entertainment,historic_site,18,1.0197011792201476,1.3763852754005312,free,indifferent
+arts_and_entertainment,home_service,24,0.9632609588514476,0.8258085775116217,free,separate streets
+arts_and_entertainment,hotel,15,1.047412610247999,1.0378567576923257,free,indifferent
+arts_and_entertainment,media_service,20,1.0718013728698184,1.687898320171747,free,share streets
+arts_and_entertainment,outpatient_care_facility,26,0.9343903481873532,0.7673462817772302,free,separate streets
+arts_and_entertainment,personal_or_beauty_service,27,1.0005450093346502,0.7815651732020729,free,separate streets
+arts_and_entertainment,place_of_learning,26,1.0403643175705677,0.9801834048602318,free,indifferent
+arts_and_entertainment,place_of_worship,15,1.0907982079853695,0.917537589267064,free,indifferent
+arts_and_entertainment,professional_service,28,1.0306048232700302,1.012064611368538,free,indifferent
+arts_and_entertainment,real_estate_service,19,0.9985776766139444,0.924099765747688,free,indifferent
+arts_and_entertainment,restaurant,35,0.8857147471998539,0.8549301361876832,apart,indifferent
+arts_and_entertainment,social_or_community_service,19,1.1155811827291005,1.24508063450551,free,indifferent
+arts_and_entertainment,specialty_store,33,0.975936938588766,0.863594644586061,free,separate streets
+arts_and_entertainment,sport_or_fitness_facility,21,1.089670186924386,1.2138524736636591,free,share streets
+b2b_service,building_or_construction_service,35,0.9840477703505286,1.4171300579513255,free,share streets
+b2b_service,casual_eatery,41,0.931191334940466,0.7618743370829463,free,separate streets
+b2b_service,civic_organization,24,0.9877379652154096,0.9421070886403948,free,indifferent
+b2b_service,convenience_store,24,0.8760136245440117,0.8566335061268708,free,indifferent
+b2b_service,corporate_or_business_office,38,1.052724530558655,1.7257403193279184,together,share streets
+b2b_service,design_service,31,1.0169911038883197,1.1293600791365148,free,indifferent
+b2b_service,education,28,0.9756252121463308,0.7959679296938129,free,separate streets
+b2b_service,educational_service,19,0.9673433427892713,0.8520813388237285,free,separate streets
+b2b_service,event_or_party_service,39,1.01561743182505,1.260192508701203,free,share streets
+b2b_service,family_service,21,0.9646562149118508,0.7802727425445011,free,indifferent
+b2b_service,fashion_and_apparel_store,43,0.9939021390617124,0.9463176885296726,free,indifferent
+b2b_service,financial_service,43,1.0079455470091372,1.0757834920820954,free,indifferent
+b2b_service,food_and_beverage_store,37,0.9872274486267816,0.8938535137383196,free,separate streets
+b2b_service,fueling_station,25,0.9258241771302924,1.1085124461225278,free,indifferent
+b2b_service,government_office,26,0.9159290507130188,0.8925248684873037,free,separate streets
+b2b_service,ground_transport_facility_or_service,22,0.9532688956538892,0.9660015416946108,free,indifferent
+b2b_service,health_care,26,1.004695860250933,0.8822601732081046,free,separate streets
+b2b_service,historic_site,31,0.9733361428235934,0.6893267991039116,free,separate streets
+b2b_service,home_service,39,1.0253646560452074,1.22529463933501,free,share streets
+b2b_service,hospital,22,0.9638205405745852,0.7506227475194371,free,separate streets
+b2b_service,hotel,35,0.9827322819542132,0.9171456942416786,free,indifferent
+b2b_service,laundry_service,19,0.9789575721104472,0.7783083642485061,free,separate streets
+b2b_service,legal_service,28,1.0231840694430103,0.9612293136132752,free,indifferent
+b2b_service,lodging,19,0.922633931154148,0.7728507097120548,free,separate streets
+b2b_service,media_service,32,1.0120102203457857,1.0713715256160854,free,indifferent
+b2b_service,medical_service,16,1.112253925827662,0.9974672487027094,together,indifferent
+b2b_service,non_alcoholic_beverage_venue,32,0.9500201407195163,0.7944479373544373,free,separate streets
+b2b_service,outpatient_care_facility,40,0.9907662142953312,0.7772393588691702,free,separate streets
+b2b_service,park,21,0.9732078634322188,0.5914604428967786,free,separate streets
+b2b_service,parking,22,1.0114198450254686,0.8767478070976169,free,indifferent
+b2b_service,performing_arts_venue,25,0.9990940361855128,0.833561451897181,free,separate streets
+b2b_service,personal_or_beauty_service,41,0.9958809962674072,0.7033746308783307,free,separate streets
+b2b_service,place_of_learning,42,0.9678634435939096,0.7218426722468414,free,separate streets
+b2b_service,place_of_worship,32,0.976229890877435,0.6785277173257578,free,separate streets
+b2b_service,printing_service,29,1.084912830442462,1.487645645960399,free,share streets
+b2b_service,professional_service,45,1.0349196147318445,1.2054022192439098,free,share streets
+b2b_service,public_utility,16,0.9659053083607654,1.7307847077042355,free,share streets
+b2b_service,real_estate_service,40,0.9938004284936052,0.8816321564092129,free,separate streets
+b2b_service,religious_organization,22,1.0053651010126807,0.7998758496528179,free,separate streets
+b2b_service,rental_service,24,0.9750481746421932,1.3176164330341575,free,share streets
+b2b_service,restaurant,48,0.9452464068133684,0.7644147446300806,apart,separate streets
+b2b_service,second_hand_store,18,0.8528190060352769,0.8705516642313355,free,indifferent
+b2b_service,shipping_or_delivery_service,23,1.0040387680057017,1.280650433887634,free,indifferent
+b2b_service,shopping,36,1.0289434126967802,1.1908663326375502,free,share streets
+b2b_service,shopping_mall,17,0.9393773153909404,1.0477044999211649,free,indifferent
+b2b_service,social_or_community_service,35,1.0225459533491494,0.7866458043482467,free,separate streets
+b2b_service,specialty_store,47,1.0122906325562164,1.1577658129802804,free,share streets
+b2b_service,sport_or_fitness_facility,35,0.9946909626066356,0.8314863706986708,free,separate streets
+b2b_service,storage_facility,22,1.0116716818997822,2.0533995075378035,free,share streets
+b2b_service,technical_service,34,1.0440185789424308,1.380371950412119,free,share streets
+b2b_service,travel_and_transportation,27,1.0493658375717008,1.5025301460144442,free,indifferent
+b2b_service,travel_service,31,0.9989866261325316,0.990656041094784,free,indifferent
+b2b_service,vehicle_dealer,35,0.949274534472024,1.344709110416493,free,share streets
+b2b_service,vehicle_service,36,1.0104163657694356,1.424084060466889,free,share streets
+b2b_service,warehouse_club_store,23,1.0588227572331237,2.126209184086961,free,share streets
+b2b_service,wellness_service,31,0.9841051028914246,0.8093397295088781,free,indifferent
+bed_and_breakfast,restaurant,15,0.8514253405116193,1.029037258674249,free,indifferent
+building_or_construction_service,casual_eatery,31,0.8814741916299357,0.6946690156749833,free,separate streets
+building_or_construction_service,corporate_or_business_office,27,1.1809748547737096,1.3606139365687522,together,share streets
+building_or_construction_service,design_service,18,1.2489806728681576,1.3809600556819586,free,share streets
+building_or_construction_service,event_or_party_service,28,1.0504468666161737,1.2015442966315557,free,share streets
+building_or_construction_service,fashion_and_apparel_store,28,0.9861963047815804,0.6507466639808497,free,separate streets
+building_or_construction_service,financial_service,29,1.0395771260037887,1.037218660411651,free,indifferent
+building_or_construction_service,food_and_beverage_store,25,0.9961166247536012,0.750315193930044,free,separate streets
+building_or_construction_service,historic_site,21,1.0499347845662514,0.7905627703792633,free,indifferent
+building_or_construction_service,home_service,31,1.039675545589319,1.2042597262834058,free,share streets
+building_or_construction_service,hotel,20,0.9041479154931558,0.9658453203959548,free,indifferent
+building_or_construction_service,legal_service,17,1.0666403752474112,1.2750725746092966,free,indifferent
+building_or_construction_service,media_service,19,0.9980874153963696,1.054961364794756,free,indifferent
+building_or_construction_service,non_alcoholic_beverage_venue,16,0.972765991777907,0.7413365224308934,free,indifferent
+building_or_construction_service,outpatient_care_facility,31,0.9856463667956736,0.9075331174847844,free,indifferent
+building_or_construction_service,personal_or_beauty_service,28,0.990991991388802,0.757588314558016,free,separate streets
+building_or_construction_service,place_of_learning,31,0.984522737808404,0.7887244163284441,free,separate streets
+building_or_construction_service,place_of_worship,23,0.9519215074366144,0.7018665588320488,free,separate streets
+building_or_construction_service,printing_service,17,0.9987122926524484,1.2246703918566992,free,indifferent
+building_or_construction_service,professional_service,37,0.9847596365152648,1.257954496617413,free,share streets
+building_or_construction_service,real_estate_service,28,0.973727807687671,1.0113643198068842,free,indifferent
+building_or_construction_service,restaurant,36,0.9006699081703826,0.7061684733898936,apart,separate streets
+building_or_construction_service,shopping,21,1.1337711668693264,0.944285330365732,free,indifferent
+building_or_construction_service,social_or_community_service,25,0.9048401122748824,0.8915821282176138,free,indifferent
+building_or_construction_service,specialty_store,41,1.0018708787888937,0.9976653654811788,free,indifferent
+building_or_construction_service,sport_or_fitness_facility,26,0.9528686389390936,0.8325412257717716,free,indifferent
+building_or_construction_service,technical_service,24,0.9737402548830244,1.3079062856547456,free,share streets
+building_or_construction_service,travel_service,19,1.0675144453082304,0.9781598497458835,free,indifferent
+building_or_construction_service,vehicle_dealer,20,0.9673969709285618,1.1178847768200493,free,share streets
+building_or_construction_service,vehicle_service,27,1.0109024712813106,1.3319341614904971,free,indifferent
+building_or_construction_service,wellness_service,23,0.8865260345835172,0.8955337810741703,free,indifferent
+built_feature,restaurant,16,0.8571078410483199,0.6367901525423254,free,indifferent
+casual_eatery,civic_organization,26,0.9010605319856652,0.8859507927596486,apart,separate streets
+casual_eatery,community_and_government,15,0.9247856698861164,0.6966931869174157,free,separate streets
+casual_eatery,convenience_store,24,1.0176067911727031,1.1457280690092375,free,share streets
+casual_eatery,corporate_or_business_office,35,0.977298776893574,0.804772769649263,free,separate streets
+casual_eatery,department_store,17,1.091258010824717,1.462850145173527,free,share streets
+casual_eatery,design_service,36,0.930990011222612,0.8580617655098602,free,separate streets
+casual_eatery,education,30,0.9677465555491328,0.8550898600577936,free,separate streets
+casual_eatery,educational_service,16,0.9810629983102372,0.9622264782615024,free,indifferent
+casual_eatery,event_or_party_service,36,0.9502849897551946,0.8599862489330634,free,separate streets
+casual_eatery,family_service,24,0.8765676061101941,0.7586722381010635,free,separate streets
+casual_eatery,fashion_and_apparel_store,48,0.9923337591969968,1.4475025120401737,free,share streets
+casual_eatery,financial_service,43,0.943502087360246,1.0379439120482197,apart,indifferent
+casual_eatery,food_and_beverage_store,41,1.0300680709768195,1.3252825266696775,free,share streets
+casual_eatery,fueling_station,26,0.953436733763996,0.970493917633247,free,indifferent
+casual_eatery,gaming_venue,17,1.060032330590276,1.3297852812230515,free,indifferent
+casual_eatery,government_office,29,0.9426711112488247,0.8040232158113205,free,separate streets
+casual_eatery,ground_transport_facility_or_service,27,0.9929633237833806,1.0656246555650248,free,indifferent
+casual_eatery,health_care,29,0.939168399117192,0.9467317301109658,free,separate streets
+casual_eatery,historic_site,35,0.9351277056417672,0.7158386867611237,free,separate streets
+casual_eatery,home_service,39,0.9513581493564202,0.7274116897088885,apart,separate streets
+casual_eatery,hospital,27,0.932777568235562,0.9143215249278072,free,indifferent
+casual_eatery,hotel,39,0.9836226042792456,0.9834668782296392,free,indifferent
+casual_eatery,housing_or_property_service,18,0.9134379266168616,0.6734128491981057,free,separate streets
+casual_eatery,laundry_service,26,0.9820338711740112,1.3141953623144758,free,share streets
+casual_eatery,legal_service,32,0.8971942706383154,0.9110013964160176,free,indifferent
+casual_eatery,library,16,0.9546197075263444,0.9596593800460188,free,indifferent
+casual_eatery,lodging,23,0.9977395486685696,0.8255648615430985,free,separate streets
+casual_eatery,media_service,36,0.8633583421239206,0.8693478226393632,apart,separate streets
+casual_eatery,medical_service,17,0.925685205849296,0.945613004424098,free,indifferent
+casual_eatery,museum,17,0.9569167078688782,1.0254940107033217,free,indifferent
+casual_eatery,nightlife_venue,17,0.9321296975353912,1.0685487534023408,free,indifferent
+casual_eatery,non_alcoholic_beverage_venue,37,1.1022285457251406,1.7278185333568512,together,share streets
+casual_eatery,outpatient_care_facility,43,0.9230508326737864,1.0020282316674354,apart,indifferent
+casual_eatery,park,27,0.9372344788484968,0.6230787892843589,free,separate streets
+casual_eatery,parking,24,0.9328595066981896,0.883275667218324,free,indifferent
+casual_eatery,performing_arts_venue,27,1.0035863480343308,0.962805814848003,free,indifferent
+casual_eatery,personal_or_beauty_service,45,0.9899314586453654,1.3036550306230228,free,share streets
+casual_eatery,place_of_learning,43,0.9289021557229314,0.7640811126708197,apart,separate streets
+casual_eatery,place_of_worship,37,0.9228997317885363,0.7429676892544267,apart,separate streets
+casual_eatery,printing_service,30,0.9091952387925188,0.8818595330682668,free,separate streets
+casual_eatery,professional_service,43,0.9267467022915936,0.843190597540887,apart,separate streets
+casual_eatery,public_safety_service,15,0.8848577343027967,0.7834679193784363,free,separate streets
+casual_eatery,real_estate_service,39,0.9600498547848736,0.8903011390932065,weakly apart,separate streets
+casual_eatery,religious_organization,24,0.9513936450061486,0.7534084167159545,free,separate streets
+casual_eatery,rental_service,24,0.9884209344429724,0.8175284171848612,free,indifferent
+casual_eatery,restaurant,50,1.0642025831063555,1.7077067053740582,together,share streets
+casual_eatery,second_hand_store,22,0.996080829253704,1.308931921033535,free,share streets
+casual_eatery,shipping_or_delivery_service,27,0.8691899116111862,0.9339033863334916,apart,indifferent
+casual_eatery,shopping,38,1.0198306601550358,1.0384603693592822,free,indifferent
+casual_eatery,shopping_mall,25,1.0075472300575714,1.296869909611742,free,share streets
+casual_eatery,social_or_community_service,38,0.9501005341092056,0.7777773763374746,apart,separate streets
+casual_eatery,specialized_medical_facility,15,1.0362349028558326,0.989902019947192,free,indifferent
+casual_eatery,specialty_store,49,0.9783270207510568,1.129334236105357,weakly apart,share streets
+casual_eatery,sport_or_fitness_facility,38,0.9569146038655708,0.96843802919508,free,indifferent
+casual_eatery,sport_or_recreation_club,20,0.9232046938501252,0.8870527205827947,free,indifferent
+casual_eatery,sports_and_recreation,15,0.9336078840832416,0.8503464675138348,free,indifferent
+casual_eatery,storage_facility,18,1.018497724483266,0.7512407779597567,free,separate streets
+casual_eatery,technical_service,33,0.9530906862804503,0.887156613537954,free,separate streets
+casual_eatery,travel_and_transportation,25,0.9019424719011938,0.8912327172381685,free,indifferent
+casual_eatery,travel_service,37,0.9496424527656824,1.0161203723611412,free,indifferent
+casual_eatery,vehicle_dealer,33,0.8638074529257317,0.8196551169931121,apart,separate streets
+casual_eatery,vehicle_service,35,0.9505958660311488,0.7307612028435012,free,separate streets
+casual_eatery,warehouse_club_store,17,0.9280836809976512,0.8475662011608137,free,indifferent
+casual_eatery,wellness_service,39,0.9606535696486216,1.0424703034634202,free,indifferent
+civic_organization,corporate_or_business_office,16,1.0770189113789617,1.4435285617216689,free,share streets
+civic_organization,event_or_party_service,17,1.0254880052817024,1.1601663449499782,free,indifferent
+civic_organization,fashion_and_apparel_store,25,0.875630509872015,0.8310127068722251,free,indifferent
+civic_organization,financial_service,25,1.018589383361304,1.1069955463260197,free,indifferent
+civic_organization,historic_site,15,0.9986505351294542,1.0172025450170654,free,indifferent
+civic_organization,home_service,22,1.0229512916706711,0.8658498981337898,free,indifferent
+civic_organization,outpatient_care_facility,25,0.9557086173913252,1.0488413553060807,free,indifferent
+civic_organization,personal_or_beauty_service,27,0.8703582287547342,0.8277004360343687,free,separate streets
+civic_organization,place_of_learning,31,1.0624479745701256,1.2127606143715806,free,share streets
+civic_organization,place_of_worship,18,1.0427013979454702,1.2954155528274565,free,indifferent
+civic_organization,professional_service,29,1.095481555982981,1.1810185916469422,free,share streets
+civic_organization,real_estate_service,21,0.9382569237290884,1.0224052376720243,free,indifferent
+civic_organization,restaurant,32,0.946374666022465,0.8404483891211291,apart,separate streets
+civic_organization,social_or_community_service,30,1.2222405786300552,2.3771427715850804,together,share streets
+civic_organization,specialty_store,35,0.9729912121224392,0.827667696788789,free,separate streets
+civic_organization,vehicle_service,15,0.9021792782934018,0.853987222883362,free,indifferent
+community_and_government,fashion_and_apparel_store,16,0.8847581633875938,0.7405388373295674,free,separate streets
+community_and_government,financial_service,15,0.8670223805377713,0.8647444053404642,free,indifferent
+community_and_government,outpatient_care_facility,16,0.8919658874246243,0.7534648733301947,free,separate streets
+community_and_government,personal_or_beauty_service,15,0.8862215320081055,0.6473870907940499,free,indifferent
+community_and_government,place_of_learning,16,1.0451848439136118,1.1499266781021154,free,indifferent
+community_and_government,professional_service,17,0.956776456373289,0.8675243056032877,free,indifferent
+community_and_government,restaurant,24,0.9024494566216884,0.6657368096698291,apart,separate streets
+community_and_government,specialty_store,23,0.9242241105263128,0.7599436869992612,free,separate streets
+convenience_store,event_or_party_service,20,0.7967342316307797,0.9394083423661248,apart,indifferent
+convenience_store,fashion_and_apparel_store,25,0.952608446860808,0.8594830635145452,free,separate streets
+convenience_store,financial_service,25,1.1280507656956982,1.468974528616717,free,share streets
+convenience_store,food_and_beverage_store,24,1.022028944144874,1.2130820785420309,free,indifferent
+convenience_store,fueling_station,19,1.2781585681134089,4.289240036092812,together,share streets
+convenience_store,historic_site,18,0.9534097167154472,0.8299231779313236,free,indifferent
+convenience_store,home_service,23,0.8417462023822337,0.8878934011122506,apart,indifferent
+convenience_store,hotel,16,1.0711113994299415,1.0193376964098066,free,indifferent
+convenience_store,non_alcoholic_beverage_venue,17,1.052704047333613,1.2157256350253658,free,indifferent
+convenience_store,outpatient_care_facility,25,0.9137699817686254,0.9897689894192916,free,indifferent
+convenience_store,personal_or_beauty_service,26,0.927471024544466,1.1580530356340777,free,indifferent
+convenience_store,place_of_learning,22,0.937756800911902,0.7392382660502872,free,separate streets
+convenience_store,place_of_worship,15,0.910166618011606,0.673066310026969,apart,separate streets
+convenience_store,professional_service,24,0.900874597217228,0.7676902068229752,free,separate streets
+convenience_store,real_estate_service,23,0.9320121180940126,0.9294292153769652,free,indifferent
+convenience_store,restaurant,33,0.9368808895923286,1.1404410018494922,apart,indifferent
+convenience_store,shopping,19,0.9078863533427624,0.916839187590341,free,indifferent
+convenience_store,social_or_community_service,17,0.7902777483638065,0.7843130473604315,free,indifferent
+convenience_store,specialty_store,37,0.9479271695491648,1.0561730587517828,free,indifferent
+convenience_store,sport_or_fitness_facility,18,0.9276628347439854,0.8873059358029486,free,separate streets
+convenience_store,vehicle_dealer,16,0.7207513847200355,1.0805140618405091,apart,indifferent
+convenience_store,vehicle_service,19,0.9108286090319268,0.8472701213455118,free,indifferent
+convenience_store,wellness_service,17,0.9671209392229068,0.9729569134919132,free,indifferent
+corporate_or_business_office,design_service,25,1.0336672238182647,1.1992427446185492,free,share streets
+corporate_or_business_office,education,22,1.1560188810097758,0.9382645286545233,free,indifferent
+corporate_or_business_office,event_or_party_service,34,1.0706062077973248,1.4715077302164108,free,share streets
+corporate_or_business_office,fashion_and_apparel_store,37,0.9796986574946728,1.0307214817054131,free,indifferent
+corporate_or_business_office,financial_service,38,1.0334133969836483,1.4318626058052497,free,share streets
+corporate_or_business_office,food_and_beverage_store,30,1.0325301071156932,0.8064816620958688,free,separate streets
+corporate_or_business_office,fueling_station,17,0.9345794559118584,1.0171757659611758,free,indifferent
+corporate_or_business_office,government_office,23,0.989019239439436,1.224954782963883,free,share streets
+corporate_or_business_office,ground_transport_facility_or_service,15,0.967296621335927,0.9581832712661352,free,indifferent
+corporate_or_business_office,health_care,18,0.8953445759501282,1.0626481432582278,free,indifferent
+corporate_or_business_office,historic_site,25,0.9693362199162,0.9637934658698872,free,indifferent
+corporate_or_business_office,home_service,33,1.0147446224405745,1.027881645836295,free,indifferent
+corporate_or_business_office,hospital,17,0.8688629310871228,0.8439041157958488,free,indifferent
+corporate_or_business_office,hotel,29,1.0281019214029934,1.088217577967689,free,indifferent
+corporate_or_business_office,legal_service,26,1.053581655325889,1.5619209365768798,free,share streets
+corporate_or_business_office,media_service,30,1.0309255372396142,1.4686287557331958,free,share streets
+corporate_or_business_office,non_alcoholic_beverage_venue,27,1.0113527572290808,0.985207166819487,free,indifferent
+corporate_or_business_office,outpatient_care_facility,37,0.9741360349563276,0.926862207122081,free,separate streets
+corporate_or_business_office,park,17,0.9941039329776424,0.7635032136240291,free,indifferent
+corporate_or_business_office,performing_arts_venue,21,1.038712987387676,1.0152696885295738,free,indifferent
+corporate_or_business_office,personal_or_beauty_service,38,0.9694651115238312,0.8159048837271976,free,separate streets
+corporate_or_business_office,place_of_learning,38,0.9528758868626244,0.8014322830116241,free,separate streets
+corporate_or_business_office,place_of_worship,29,0.9525866345539952,0.7360177893037176,free,separate streets
+corporate_or_business_office,printing_service,24,1.0620396981592188,1.2620646928003283,free,indifferent
+corporate_or_business_office,professional_service,41,1.0668152142096703,1.562451246924017,free,share streets
+corporate_or_business_office,real_estate_service,36,1.016513517578295,1.172944488625932,free,share streets
+corporate_or_business_office,rental_service,18,1.0094487536877808,1.2035090150139662,free,indifferent
+corporate_or_business_office,restaurant,42,0.9149494637319752,0.8799261835535174,apart,separate streets
+corporate_or_business_office,shopping,31,0.9437740449176883,1.0637664606938757,free,indifferent
+corporate_or_business_office,social_or_community_service,33,1.0283952290889056,1.0120252598379231,free,indifferent
+corporate_or_business_office,specialty_store,46,0.9949392433851968,1.0507407078467226,free,indifferent
+corporate_or_business_office,sport_or_fitness_facility,28,1.0273505670997538,0.9325546228388604,free,indifferent
+corporate_or_business_office,technical_service,33,1.1076106508401968,1.8751516741536924,together,share streets
+corporate_or_business_office,travel_and_transportation,17,0.9647941067373093,1.166013227664667,free,indifferent
+corporate_or_business_office,travel_service,30,0.9942798192623632,1.2300832658087175,free,share streets
+corporate_or_business_office,vehicle_dealer,29,1.01643932498531,1.3161131216973965,free,share streets
+corporate_or_business_office,vehicle_service,33,0.962205686185405,1.0708815263486162,free,indifferent
+corporate_or_business_office,wellness_service,29,0.9756368977088384,0.9399446775082216,free,indifferent
+cultural_center,restaurant,16,0.9205546538966688,0.8754819462094168,free,indifferent
+department_store,fashion_and_apparel_store,18,1.1070872869554462,2.638142101316551,free,share streets
+department_store,restaurant,20,0.992030617937781,1.1980478223827216,free,indifferent
+department_store,specialty_store,22,1.0427713609414508,1.5392157792946852,free,share streets
+design_service,event_or_party_service,27,1.012432438078534,1.1870116274639897,free,share streets
+design_service,fashion_and_apparel_store,36,1.0445196413717457,0.8993857209523752,free,indifferent
+design_service,financial_service,31,1.0024064688825007,0.9745828743004448,free,indifferent
+design_service,food_and_beverage_store,30,0.9625012945447008,0.8124516372046001,free,separate streets
+design_service,historic_site,22,1.0655053662475984,1.0054692650086567,free,indifferent
+design_service,home_service,32,1.0789500952597546,1.1184530412825215,free,share streets
+design_service,hotel,18,0.875343933038436,1.1171745432735054,free,indifferent
+design_service,legal_service,16,0.9763026655886252,1.34619720132137,free,indifferent
+design_service,media_service,22,1.10108556676205,1.6641919932667713,free,share streets
+design_service,non_alcoholic_beverage_venue,19,0.9495375697810856,0.8476462033109856,free,indifferent
+design_service,outpatient_care_facility,31,0.9303580293031928,1.0107560106468882,apart,indifferent
+design_service,personal_or_beauty_service,36,1.008410962420761,0.9289175624355748,free,indifferent
+design_service,place_of_learning,32,1.013662117642408,0.8505229772729888,free,separate streets
+design_service,place_of_worship,21,0.9835368013428972,0.6817883502386346,free,separate streets
+design_service,printing_service,17,1.0670392080684676,1.4631548578195528,free,indifferent
+design_service,professional_service,39,1.1466078873469272,1.5495086591868676,together,share streets
+design_service,real_estate_service,32,0.9937017566454992,1.118730539612597,free,share streets
+design_service,restaurant,39,0.8750801879272349,0.881550710440119,apart,separate streets
+design_service,shopping,20,0.9779885378960108,0.985458782731059,free,indifferent
+design_service,social_or_community_service,28,1.027529814447973,1.1353304500660724,free,indifferent
+design_service,specialty_store,40,1.0299379903589472,0.9139822147252156,free,separate streets
+design_service,sport_or_fitness_facility,25,0.964526220609838,1.0623752665484445,free,indifferent
+design_service,technical_service,21,1.00214964467638,1.2930670604733685,free,share streets
+design_service,travel_service,16,1.0029862168058548,1.1802357278259787,free,share streets
+design_service,vehicle_service,24,1.0696717431045513,0.8460115868799889,free,indifferent
+design_service,wellness_service,22,1.027106690510457,0.993028657162346,free,indifferent
+discount_store,restaurant,20,0.9415374485431728,1.270680822704616,free,indifferent
+discount_store,specialty_store,17,1.138844139782458,1.6322774081005205,free,share streets
+education,event_or_party_service,22,1.1091021608206286,0.961600457451902,free,indifferent
+education,fashion_and_apparel_store,33,1.0778442313601158,0.7928245059203676,free,separate streets
+education,financial_service,26,0.996403326257744,0.9482737408469012,free,indifferent
+education,food_and_beverage_store,22,0.8816099153259973,0.7727262337102625,free,separate streets
+education,historic_site,21,1.0437084867548123,0.9616351147450424,free,indifferent
+education,home_service,26,0.9899102800178756,0.8415140163916409,free,indifferent
+education,hospital,15,1.0640824351762324,0.9820924872861384,free,indifferent
+education,hotel,18,1.001155016324669,0.8489173731510002,free,indifferent
+education,media_service,19,1.0826153202453237,1.1061094915212766,free,indifferent
+education,non_alcoholic_beverage_venue,18,0.9377277884412896,0.9034728873244244,free,separate streets
+education,outpatient_care_facility,30,0.985001147615748,1.0552031228223524,free,indifferent
+education,personal_or_beauty_service,33,0.9805489246210088,0.8998116387372718,free,separate streets
+education,place_of_learning,36,1.137193894474544,1.7592652290718624,together,share streets
+education,place_of_worship,22,1.027709030935741,0.9523586570196394,free,indifferent
+education,professional_service,32,1.0414166671869391,1.1652028381603956,free,indifferent
+education,real_estate_service,26,1.0214591731178415,0.9784614098627732,free,indifferent
+education,restaurant,34,0.906191033789942,0.7794122703584865,apart,separate streets
+education,shopping,20,0.9372042035609488,0.8057090399320143,free,separate streets
+education,social_or_community_service,27,1.1007084122458346,1.3113618068281787,free,share streets
+education,specialty_store,37,0.998054271011557,0.8126011797044452,free,separate streets
+education,sport_or_fitness_facility,23,1.127997276963066,1.0995271110152758,free,indifferent
+education,travel_service,16,0.9617873797505084,1.0525783850289336,free,indifferent
+education,vehicle_service,18,0.9230245031025248,0.7550521523095017,free,separate streets
+education,wellness_service,22,0.9105563093130276,1.023962380997024,free,indifferent
+educational_facility,place_of_learning,29,1.2074699544697367,4.242247302551322,together,share streets
+educational_facility,restaurant,20,0.9957419834200512,0.764508351897459,free,separate streets
+educational_facility,specialty_store,16,0.9344806193526084,0.7832755116883705,free,separate streets
+educational_service,event_or_party_service,15,0.945755687792913,1.016087877453638,free,indifferent
+educational_service,fashion_and_apparel_store,19,0.93054716121365,0.8635022778130588,free,indifferent
+educational_service,financial_service,22,1.077958851422905,1.2863607473434686,free,share streets
+educational_service,food_and_beverage_store,15,0.9574819638599964,0.8976975802684118,free,indifferent
+educational_service,home_service,19,1.0991933842624049,0.8933272233807922,free,indifferent
+educational_service,outpatient_care_facility,24,1.0384527488266229,1.2829381207484285,free,share streets
+educational_service,personal_or_beauty_service,23,1.0556940448790189,1.136430825928061,free,indifferent
+educational_service,place_of_learning,23,1.0842365397938187,1.2923344694256635,together,share streets
+educational_service,place_of_worship,15,0.9935230968613388,0.7624958275743327,free,indifferent
+educational_service,professional_service,22,0.9797180148069224,1.1384695589963032,free,indifferent
+educational_service,real_estate_service,20,0.9594914531826746,1.1555991450334453,free,indifferent
+educational_service,restaurant,28,0.919947202051308,0.9739253936488124,free,indifferent
+educational_service,specialty_store,28,0.9279815795216206,0.8906673452066014,free,indifferent
+educational_service,sport_or_fitness_facility,15,1.132561254033011,1.146230855078846,free,share streets
+event_or_party_service,family_service,17,0.9686550561965124,0.909722700685708,free,indifferent
+event_or_party_service,fashion_and_apparel_store,41,0.9955680512608264,0.8594786501148617,free,separate streets
+event_or_party_service,financial_service,41,1.0473187230605367,1.234511113427916,free,share streets
+event_or_party_service,food_and_beverage_store,34,0.9392618403174482,0.8335893244511878,apart,separate streets
+event_or_party_service,fueling_station,18,0.8052118436377045,0.9377564518798904,apart,indifferent
+event_or_party_service,government_office,24,1.0352808584892248,1.2333568629185414,free,share streets
+event_or_party_service,health_care,16,1.001827179821705,1.0112203541374027,free,indifferent
+event_or_party_service,historic_site,29,0.9837611173940732,0.8682125476954823,free,indifferent
+event_or_party_service,home_service,34,1.036649200462291,0.9910072530064143,free,indifferent
+event_or_party_service,hospital,18,0.9944790567801084,0.8288285475690969,free,indifferent
+event_or_party_service,hotel,32,0.9706778923531256,1.0791733248064974,free,indifferent
+event_or_party_service,legal_service,29,1.15007696237607,1.2763664798953074,free,share streets
+event_or_party_service,lodging,17,1.027814070132158,0.8424869452529726,free,indifferent
+event_or_party_service,media_service,34,1.1076924185125638,1.3371405222298407,together,share streets
+event_or_party_service,non_alcoholic_beverage_venue,30,1.0184031086339345,0.9229063418874588,free,indifferent
+event_or_party_service,outpatient_care_facility,40,0.9783230412670652,0.893004120609836,free,separate streets
+event_or_party_service,park,19,1.0194868879456214,0.7330637767259403,free,indifferent
+event_or_party_service,parking,17,0.9646818280590528,1.1689455673499642,free,indifferent
+event_or_party_service,performing_arts_venue,22,1.0647404547338837,1.2975913258331082,free,share streets
+event_or_party_service,personal_or_beauty_service,37,0.9568749249886334,0.8429235306780417,free,separate streets
+event_or_party_service,place_of_learning,41,1.0103663688108584,0.8588192241907296,free,separate streets
+event_or_party_service,place_of_worship,31,0.983469588574562,0.8124716030004562,free,separate streets
+event_or_party_service,printing_service,27,0.9510439827095172,1.189254304240338,free,share streets
+event_or_party_service,professional_service,44,1.0452539028841756,1.3036973504738167,free,share streets
+event_or_party_service,real_estate_service,39,1.008021185555248,1.0551058630588646,free,indifferent
+event_or_party_service,religious_organization,19,0.9484118921499454,0.7996507292516202,free,separate streets
+event_or_party_service,rental_service,18,0.9592335984808488,1.3092437977384763,free,indifferent
+event_or_party_service,restaurant,44,0.9537535883540208,0.9231993154861966,weakly apart,separate streets
+event_or_party_service,shipping_or_delivery_service,17,0.8830709470033347,1.1033679530552556,free,indifferent
+event_or_party_service,shopping,31,1.00087724780446,0.9690335471870511,free,indifferent
+event_or_party_service,social_or_community_service,39,1.0430413247192327,1.1007603102663506,free,share streets
+event_or_party_service,specialty_store,44,0.9881451574173716,0.9759338810736676,free,indifferent
+event_or_party_service,sport_or_fitness_facility,33,1.0041616334242716,1.0341176357161117,free,indifferent
+event_or_party_service,storage_facility,16,1.022752316597706,1.0558062806582345,free,indifferent
+event_or_party_service,technical_service,33,1.071146995254606,1.4768819129658537,together,share streets
+event_or_party_service,travel_and_transportation,19,0.9499352034421672,1.1220510228663472,free,indifferent
+event_or_party_service,travel_service,32,1.007973546495071,1.214325466730702,free,share streets
+event_or_party_service,vehicle_dealer,26,0.993139016226288,1.0920745960891236,free,indifferent
+event_or_party_service,vehicle_service,32,1.0213325759630312,0.980278682091296,free,indifferent
+event_or_party_service,wellness_service,32,1.0144453457170353,0.9532145470486096,free,indifferent
+event_venue,restaurant,18,1.0055891670553088,1.0013551511835763,free,indifferent
+family_service,fashion_and_apparel_store,21,0.8245507762482631,0.611930649630734,free,separate streets
+family_service,financial_service,17,0.8858651148166942,0.8005541362440489,free,separate streets
+family_service,food_and_beverage_store,19,0.9634344108132048,0.7956452415099402,free,separate streets
+family_service,historic_site,15,1.1142225575726266,0.9367305739711006,free,indifferent
+family_service,home_service,24,1.059076274210316,0.9732991239858102,free,indifferent
+family_service,outpatient_care_facility,23,0.9603921320919188,0.8941092205905038,free,indifferent
+family_service,personal_or_beauty_service,22,0.9037672223547142,0.9224670648855684,free,indifferent
+family_service,place_of_learning,27,1.090574345206194,1.2801157671350925,free,indifferent
+family_service,place_of_worship,20,1.0602846123315597,1.4679829324355222,free,indifferent
+family_service,professional_service,22,0.9744725860063872,0.8140083453563722,free,separate streets
+family_service,real_estate_service,17,1.0749988445155323,0.7264263744862847,free,indifferent
+family_service,restaurant,30,0.9210869757225774,0.6403386608313988,free,separate streets
+family_service,social_or_community_service,15,0.9541184822805544,1.167185540290078,free,indifferent
+family_service,specialty_store,28,0.9703332263744644,0.8475936876421581,free,separate streets
+family_service,sport_or_fitness_facility,15,0.9817620300311712,0.90941313589733,free,indifferent
+fashion_and_apparel_store,financial_service,44,0.9595469003265586,1.1178905663879897,free,indifferent
+fashion_and_apparel_store,food_and_beverage_store,44,0.9866563536248796,1.144547910948712,free,share streets
+fashion_and_apparel_store,fueling_station,21,0.826412113580017,0.631030620165876,free,separate streets
+fashion_and_apparel_store,government_office,28,0.8743949835400678,0.8421529237861913,free,separate streets
+fashion_and_apparel_store,ground_transport_facility_or_service,26,0.921197609837007,0.7909924896993861,free,indifferent
+fashion_and_apparel_store,health_care,30,0.9795035241410632,0.9545800364962002,free,indifferent
+fashion_and_apparel_store,historic_site,34,1.0082373508039293,0.6978362203456758,free,separate streets
+fashion_and_apparel_store,home_service,40,0.9822611311809588,0.743116146758581,free,separate streets
+fashion_and_apparel_store,hospital,25,0.9250780767534186,0.8210671286613557,free,separate streets
+fashion_and_apparel_store,hotel,41,0.9384159021350226,0.9792948692943876,free,indifferent
+fashion_and_apparel_store,laundry_service,21,1.023331281433452,0.910847283381154,free,indifferent
+fashion_and_apparel_store,legal_service,34,0.8986795428585788,1.1002993431717063,apart,indifferent
+fashion_and_apparel_store,lodging,20,1.016957971068177,0.7062050610722964,free,separate streets
+fashion_and_apparel_store,media_service,38,0.985230654746792,0.8936459940828114,free,indifferent
+fashion_and_apparel_store,medical_service,15,0.999078289641912,0.913202960722236,free,indifferent
+fashion_and_apparel_store,movie_theater,15,1.0155782818347503,1.5511363815922463,free,share streets
+fashion_and_apparel_store,museum,15,0.8951121540761784,1.2462969446392258,free,indifferent
+fashion_and_apparel_store,nightlife_venue,18,0.9370039879493296,1.1793379263236337,free,indifferent
+fashion_and_apparel_store,non_alcoholic_beverage_venue,38,0.963650613690177,1.4308779482138627,free,share streets
+fashion_and_apparel_store,outpatient_care_facility,45,0.9644300639635656,0.9657810060667747,weakly apart,indifferent
+fashion_and_apparel_store,park,24,0.9793840008150936,0.5119666160945632,free,separate streets
+fashion_and_apparel_store,parking,23,0.9783355755514036,0.8758436700586864,free,indifferent
+fashion_and_apparel_store,performing_arts_venue,30,0.9427224057016774,0.9345905026200448,free,indifferent
+fashion_and_apparel_store,personal_or_beauty_service,47,1.0409411209648465,1.296871522213529,weakly together,share streets
+fashion_and_apparel_store,place_of_learning,43,0.9624848993518356,0.668280612180321,free,separate streets
+fashion_and_apparel_store,place_of_worship,36,0.9443614643929596,0.6074884350402857,free,separate streets
+fashion_and_apparel_store,printing_service,30,0.9642854957591382,1.0282096408802597,free,indifferent
+fashion_and_apparel_store,professional_service,47,0.984176298639709,0.9456569633092716,free,separate streets
+fashion_and_apparel_store,real_estate_service,41,0.9914928181689656,0.8682131038030017,free,indifferent
+fashion_and_apparel_store,religious_organization,25,0.9408820170713368,0.7469347857318306,free,separate streets
+fashion_and_apparel_store,rental_service,22,1.013522434434499,0.8078791661833944,free,indifferent
+fashion_and_apparel_store,restaurant,51,0.9559647078067448,1.239015271836011,weakly apart,share streets
+fashion_and_apparel_store,second_hand_store,31,1.025966679024636,1.7908153907270563,free,share streets
+fashion_and_apparel_store,shipping_or_delivery_service,27,1.0380186826992244,1.0341051482335513,free,indifferent
+fashion_and_apparel_store,shopping,44,1.0069938801585605,1.572350981819779,free,share streets
+fashion_and_apparel_store,shopping_mall,33,1.1055326471479754,2.289135400459658,free,share streets
+fashion_and_apparel_store,social_or_community_service,39,0.9447464215242796,0.6939673315182925,free,separate streets
+fashion_and_apparel_store,specialized_medical_facility,17,0.9466712569847868,1.0638098398769869,free,indifferent
+fashion_and_apparel_store,specialty_store,50,1.022146788042512,1.5213620946273791,free,share streets
+fashion_and_apparel_store,sport_or_fitness_facility,37,0.979452083371345,0.8481840272240128,free,separate streets
+fashion_and_apparel_store,storage_facility,15,0.9769840883280092,0.708715064397844,free,separate streets
+fashion_and_apparel_store,technical_service,36,0.9352749246091188,0.9391821862902764,free,indifferent
+fashion_and_apparel_store,travel_and_transportation,25,0.9861122017485412,0.7564149929692829,free,separate streets
+fashion_and_apparel_store,travel_service,39,0.9565710180184483,1.136446477812324,free,share streets
+fashion_and_apparel_store,vehicle_dealer,31,0.8546847293702673,0.7068327512978771,apart,separate streets
+fashion_and_apparel_store,vehicle_service,36,0.924860255515192,0.5977809588496665,free,separate streets
+fashion_and_apparel_store,warehouse_club_store,21,1.0696914806075908,1.4415836439339798,free,share streets
+fashion_and_apparel_store,wellness_service,41,0.9851752647639525,1.197157277773727,free,share streets
+financial_service,food_and_beverage_store,39,0.9852163282371502,1.0497859393540574,free,indifferent
+financial_service,fueling_station,26,1.013258596555412,1.1122804792141054,free,indifferent
+financial_service,government_office,37,0.9931449394006076,1.513337322572574,free,share streets
+financial_service,ground_transport_facility_or_service,25,0.9442375890383328,1.033186159196088,free,indifferent
+financial_service,health_care,24,0.950287124125488,1.2029003329403625,free,indifferent
+financial_service,historic_site,32,0.9894263282515812,0.861183093004449,free,separate streets
+financial_service,home_service,34,0.9656243995218914,0.8278680036331407,free,separate streets
+financial_service,hospital,27,0.951834320031524,1.174288709310728,free,indifferent
+financial_service,hotel,37,0.9010347016401672,1.0431747992594145,apart,indifferent
+financial_service,housing_or_property_service,15,0.9524658725498396,0.7567631232817649,free,indifferent
+financial_service,laundry_service,21,0.951949248305113,1.0137623660810726,free,indifferent
+financial_service,legal_service,33,1.090721856093401,2.146523224709893,free,share streets
+financial_service,lodging,16,1.0159794001764395,0.7543004158578619,free,separate streets
+financial_service,media_service,34,0.9771649354263244,1.0170668263079716,free,indifferent
+financial_service,medical_service,17,1.042961996314339,1.304247271369351,free,share streets
+financial_service,non_alcoholic_beverage_venue,34,0.9198262736933442,1.2009627121769766,apart,share streets
+financial_service,outpatient_care_facility,42,0.9818267493525772,1.18830052526595,free,share streets
+financial_service,park,24,0.8992720841777837,0.6515870897277095,free,separate streets
+financial_service,parking,22,1.083550622774525,1.079649556957023,free,indifferent
+financial_service,performing_arts_venue,27,0.8752349649835994,0.8984536547522192,free,indifferent
+financial_service,personal_or_beauty_service,45,0.9498131312963372,1.0794258236606762,free,indifferent
+financial_service,place_of_learning,42,0.960858714692352,0.8141675920970912,free,separate streets
+financial_service,place_of_worship,33,0.8958389301696716,0.6359263359421881,free,separate streets
+financial_service,printing_service,26,0.9572350046836832,0.8971245637024474,free,indifferent
+financial_service,professional_service,46,1.0257564988706078,1.296919641173739,free,share streets
+financial_service,real_estate_service,43,1.047680887641621,1.4948212743436995,weakly together,share streets
+financial_service,religious_organization,20,0.9684765552693532,0.676593403060834,free,separate streets
+financial_service,rental_service,20,0.9771668199136656,0.929756063848949,free,indifferent
+financial_service,restaurant,48,0.912130975508573,1.097898654555391,apart,indifferent
+financial_service,second_hand_store,18,0.8857976816724169,1.1214957037557385,free,indifferent
+financial_service,shipping_or_delivery_service,27,1.0615428423228686,1.4076940817315162,free,share streets
+financial_service,shopping,39,0.9794206733292956,0.9965489030847512,free,indifferent
+financial_service,shopping_mall,21,0.9979415543559296,1.3185627480314803,free,share streets
+financial_service,social_or_community_service,42,0.9836127302796748,0.9343687148017736,free,indifferent
+financial_service,specialized_medical_facility,18,0.9971980661484496,1.2209817426818657,free,share streets
+financial_service,specialty_store,48,0.966896454053072,1.0475932323327029,free,indifferent
+financial_service,sport_or_fitness_facility,35,0.9135778968028964,0.9155103418297256,free,indifferent
+financial_service,sport_or_recreation_club,16,0.9237753513053422,0.971073889550662,free,indifferent
+financial_service,technical_service,36,1.0759184716414567,1.2628689866968148,free,share streets
+financial_service,travel_and_transportation,25,0.9511193641304958,0.9221767790573984,free,indifferent
+financial_service,travel_service,36,1.0202441012423558,1.3712998821078994,free,share streets
+financial_service,vehicle_dealer,33,0.8926385851845504,1.1621249221944772,free,indifferent
+financial_service,vehicle_service,32,0.961432464129082,0.7080749637302555,free,separate streets
+financial_service,wellness_service,35,0.9503632310989027,1.082748037262036,free,indifferent
+food_and_beverage_store,fueling_station,19,0.905576355394527,0.8954415949088277,free,indifferent
+food_and_beverage_store,government_office,17,0.9546777851960137,0.6317967712100021,free,separate streets
+food_and_beverage_store,ground_transport_facility_or_service,20,0.8893626881022247,0.8742042494055872,free,separate streets
+food_and_beverage_store,health_care,20,1.004361802500464,0.8509509536152957,free,indifferent
+food_and_beverage_store,historic_site,31,0.9555259294629668,0.7252969465384606,free,separate streets
+food_and_beverage_store,home_service,34,0.962417973387574,0.8463605202482118,free,separate streets
+food_and_beverage_store,hospital,21,0.9181684172723522,0.8029156420611425,free,separate streets
+food_and_beverage_store,hotel,34,0.9394780882734024,0.8100071720273008,free,separate streets
+food_and_beverage_store,laundry_service,21,0.967124872212266,1.4336520083682407,free,share streets
+food_and_beverage_store,legal_service,27,0.9626395139538934,0.7626683708038432,free,separate streets
+food_and_beverage_store,lodging,17,0.92637639306398,0.7841491807056828,free,separate streets
+food_and_beverage_store,media_service,30,0.9870031203669136,0.8043383864756793,free,separate streets
+food_and_beverage_store,non_alcoholic_beverage_venue,31,1.009930800573264,1.1818112036012658,free,indifferent
+food_and_beverage_store,outpatient_care_facility,39,0.9591036502019108,0.959583460211222,free,indifferent
+food_and_beverage_store,park,22,1.0247826973970318,0.5594550878994327,free,separate streets
+food_and_beverage_store,parking,17,0.8677109361035708,0.8621840230880632,apart,indifferent
+food_and_beverage_store,performing_arts_venue,20,0.9022206033355742,0.833786080889432,free,indifferent
+food_and_beverage_store,personal_or_beauty_service,42,0.9764506008780224,1.2443813548555802,free,share streets
+food_and_beverage_store,place_of_learning,38,0.9300832290335216,0.7327417274345542,apart,separate streets
+food_and_beverage_store,place_of_worship,30,0.9348223430155652,0.7058894114875187,apart,separate streets
+food_and_beverage_store,printing_service,24,0.9815610317376888,0.9300896297746746,free,indifferent
+food_and_beverage_store,professional_service,37,0.931334894400584,0.807513155579134,free,separate streets
+food_and_beverage_store,real_estate_service,36,0.9554660428699908,0.8245261888681583,free,separate streets
+food_and_beverage_store,religious_organization,19,0.9346647697082212,0.8090594172520209,free,separate streets
+food_and_beverage_store,rental_service,16,1.1306755251750746,0.8059352356814025,free,indifferent
+food_and_beverage_store,restaurant,46,1.0068149263141253,1.2026020186488424,free,share streets
+food_and_beverage_store,second_hand_store,17,1.008722152973512,1.3194517254153495,free,indifferent
+food_and_beverage_store,shipping_or_delivery_service,25,1.0113552523359517,1.4996904471183916,free,indifferent
+food_and_beverage_store,shopping,33,1.0185750997515923,1.136494947379544,free,share streets
+food_and_beverage_store,shopping_mall,16,1.04853085167422,1.339031667748931,free,share streets
+food_and_beverage_store,social_or_community_service,33,0.8719256868817082,0.7671296780519808,free,separate streets
+food_and_beverage_store,specialty_store,48,0.9991362712989996,1.1521550678866928,free,share streets
+food_and_beverage_store,sport_or_fitness_facility,34,0.9809231946939252,0.8651969021322329,free,separate streets
+food_and_beverage_store,technical_service,30,1.08226318927239,0.8110934353705463,free,separate streets
+food_and_beverage_store,travel_and_transportation,22,0.997967943280606,0.878650537043693,free,indifferent
+food_and_beverage_store,travel_service,33,0.9949925150132212,0.9306487003361996,free,indifferent
+food_and_beverage_store,vehicle_dealer,28,0.9145814031031456,0.8610408449261937,apart,separate streets
+food_and_beverage_store,vehicle_service,33,0.9238564101540256,0.8044281166913374,apart,separate streets
+food_and_beverage_store,warehouse_club_store,16,1.0065078502579068,1.2526053877722014,free,indifferent
+food_and_beverage_store,wellness_service,34,0.971688917476892,1.0363928913809404,free,indifferent
+food_and_drink,restaurant,20,1.0141024878321312,1.241470502008104,free,indifferent
+food_and_drink,specialty_store,19,0.90549134931933,0.991128245992418,free,indifferent
+food_service,restaurant,21,1.0789296575267593,1.2141625717194668,together,share streets
+food_service,specialty_store,18,1.0156066464468667,0.917642716839076,free,indifferent
+fueling_station,home_service,25,0.9365888979907148,0.8366082283282712,free,indifferent
+fueling_station,non_alcoholic_beverage_venue,17,0.9435774295320276,1.1225766172852725,free,indifferent
+fueling_station,outpatient_care_facility,24,0.8636672270393696,0.7209154498296728,free,separate streets
+fueling_station,personal_or_beauty_service,23,0.8204967545727976,0.6591044171348907,apart,separate streets
+fueling_station,place_of_learning,23,0.8861976616167149,0.7345860642651519,free,separate streets
+fueling_station,place_of_worship,17,0.8826915181808226,0.7293973871366788,free,separate streets
+fueling_station,professional_service,24,0.9032993367574954,0.6767229162388442,free,indifferent
+fueling_station,real_estate_service,22,0.8653347689519335,0.8032637353571368,free,separate streets
+fueling_station,restaurant,33,0.8462304076981535,0.8314735676221428,apart,indifferent
+fueling_station,social_or_community_service,15,0.8664974770822967,0.8610361114994126,free,indifferent
+fueling_station,specialty_store,38,0.9128609918433592,0.93965428788068,apart,indifferent
+fueling_station,sport_or_fitness_facility,20,0.8167918750093377,0.8556033667300956,free,indifferent
+fueling_station,vehicle_dealer,18,0.9364859606185284,2.4965047943815044,free,share streets
+fueling_station,vehicle_service,30,1.034366801460171,2.216869116668988,free,share streets
+gaming_venue,personal_or_beauty_service,15,1.142031448384312,1.099789196500076,free,indifferent
+gaming_venue,restaurant,27,1.0309127585504927,1.3837090800895715,free,share streets
+gaming_venue,specialty_store,22,1.0729647441407344,1.1793506664435705,free,indifferent
+government_office,historic_site,21,1.1399533584059856,1.1331720888075094,free,indifferent
+government_office,home_service,24,1.0588465044790396,0.6776864463221388,free,separate streets
+government_office,hotel,15,0.903604512951304,1.1956984785086702,free,indifferent
+government_office,legal_service,23,0.9766103289441648,2.332368810924167,free,share streets
+government_office,media_service,16,0.9926009333085868,1.1732321301468345,free,share streets
+government_office,outpatient_care_facility,30,0.9974202246566454,0.9201021633768888,free,indifferent
+government_office,personal_or_beauty_service,28,0.8823402131234546,0.613532215580831,free,separate streets
+government_office,place_of_learning,34,0.946484574725607,1.1407988763016048,free,share streets
+government_office,place_of_worship,19,0.9490728569130058,0.953160061999764,free,indifferent
+government_office,professional_service,35,1.0683727088793773,1.1002324895926043,free,indifferent
+government_office,real_estate_service,30,1.0245908652386235,1.0997215039225323,free,indifferent
+government_office,restaurant,42,0.9048554378359656,0.7962849436854216,apart,separate streets
+government_office,shopping,18,0.939433620175635,0.7803955045280941,free,separate streets
+government_office,social_or_community_service,31,1.0209980762129316,1.9388217092351645,free,share streets
+government_office,specialty_store,38,0.8784266253561892,0.686074023521043,apart,separate streets
+government_office,sport_or_fitness_facility,20,0.931244485868194,0.9252780968638824,free,indifferent
+government_office,technical_service,15,0.9099575288472944,0.9631124187827256,free,indifferent
+government_office,travel_service,20,1.1600554071356242,1.5395079724502194,together,share streets
+government_office,vehicle_service,18,1.0065819783034855,0.6958410896351782,free,separate streets
+government_office,wellness_service,15,1.015291446680608,0.8504428668482874,free,separate streets
+ground_transport_facility_or_service,historic_site,18,1.0632914081805347,0.9944161338755356,free,indifferent
+ground_transport_facility_or_service,home_service,20,0.9743036556469548,0.7888108886456258,free,indifferent
+ground_transport_facility_or_service,outpatient_care_facility,27,0.8916229121968826,0.7937779596528617,free,separate streets
+ground_transport_facility_or_service,personal_or_beauty_service,26,1.0097916672638638,0.6698759148575152,free,separate streets
+ground_transport_facility_or_service,place_of_learning,25,0.8807939516199031,0.9334756135316408,free,indifferent
+ground_transport_facility_or_service,professional_service,24,0.9245718914831748,0.8757488895771195,free,separate streets
+ground_transport_facility_or_service,real_estate_service,16,0.987439078142059,0.9205396868119412,free,indifferent
+ground_transport_facility_or_service,restaurant,32,0.9333713692061592,0.8947634582592772,apart,separate streets
+ground_transport_facility_or_service,specialty_store,33,0.9319090195117576,0.8594007017450441,free,separate streets
+ground_transport_facility_or_service,sport_or_fitness_facility,16,0.8872559439688437,0.802070426358582,free,indifferent
+ground_transport_facility_or_service,travel_and_transportation,18,1.2802311467103258,4.355959442942615,together,share streets
+ground_transport_facility_or_service,vehicle_service,18,0.9102777337900044,0.9725442248761702,free,indifferent
+health_care,historic_site,17,0.9946842831265168,0.878526712242055,free,indifferent
+health_care,home_service,27,0.9349291659705544,0.853316226578139,free,indifferent
+health_care,hospital,19,1.2084821245308508,2.4696719362782726,free,share streets
+health_care,outpatient_care_facility,33,1.1278117522946556,2.146368483270156,together,share streets
+health_care,personal_or_beauty_service,32,0.9580286211814212,1.088134060987637,free,indifferent
+health_care,place_of_learning,27,1.0235202248945807,0.9088397133257594,free,indifferent
+health_care,place_of_worship,15,1.006550926099523,0.7550266787508124,free,indifferent
+health_care,professional_service,31,1.0259023051750364,1.0423390173971492,free,indifferent
+health_care,real_estate_service,23,0.9364136594409452,1.0521050681137023,free,indifferent
+health_care,restaurant,35,0.950706214266668,0.9139048040942788,free,separate streets
+health_care,social_or_community_service,21,1.1082317454468205,1.110702090013123,free,indifferent
+health_care,specialty_store,37,0.9762989001690576,0.952823198921725,free,weakly separate
+health_care,sport_or_fitness_facility,21,0.9961553684740216,0.9615421732987512,free,indifferent
+health_care,vehicle_service,18,0.9480700243785056,0.6936402482223365,free,separate streets
+health_care,wellness_service,22,0.978563678865476,1.429287960334602,free,share streets
+historic_site,home_service,31,1.0421833630492077,0.7408213854442608,free,separate streets
+historic_site,hospital,17,0.9597436941583816,0.7377414495797502,free,indifferent
+historic_site,hotel,30,0.990415465467002,1.2729732057736654,free,share streets
+historic_site,laundry_service,15,0.80369542802494,0.9373601700073528,free,indifferent
+historic_site,legal_service,24,1.011096912666737,0.9462944893946854,free,indifferent
+historic_site,lodging,21,1.0110473661228985,1.7742048099297532,free,share streets
+historic_site,media_service,25,0.986995035614784,0.8808746582453035,free,indifferent
+historic_site,non_alcoholic_beverage_venue,21,0.9569513367292416,0.7888935254795548,free,separate streets
+historic_site,outpatient_care_facility,32,0.9379193734285668,0.7786005838863298,free,separate streets
+historic_site,park,22,1.0638001725162929,1.379223997105118,free,indifferent
+historic_site,performing_arts_venue,19,0.9391015075077896,0.9605534572228857,free,indifferent
+historic_site,personal_or_beauty_service,32,0.9883358436775944,0.7037359323645176,free,separate streets
+historic_site,place_of_learning,33,0.9891369016736729,0.819159350349672,free,separate streets
+historic_site,place_of_worship,29,1.015856076158392,0.7606267343224604,free,indifferent
+historic_site,printing_service,15,0.968417804012263,0.7684422280528296,free,separate streets
+historic_site,professional_service,32,1.0156866166881473,0.9384340645301122,free,indifferent
+historic_site,real_estate_service,30,1.0145376875648446,1.088837106777058,free,indifferent
+historic_site,religious_organization,17,0.997974759098577,0.8264433737824188,free,indifferent
+historic_site,restaurant,39,0.95571935904436,0.7754741047272775,free,separate streets
+historic_site,shopping,22,1.0365614317475944,0.806034541104078,free,separate streets
+historic_site,social_or_community_service,29,1.0063190374076867,1.0311292557718017,free,indifferent
+historic_site,specialty_store,39,0.9620047644216438,0.6706992073272643,free,separate streets
+historic_site,sport_or_fitness_facility,27,0.990840390977974,0.8393383186416757,free,separate streets
+historic_site,technical_service,20,0.971226244303957,0.8699579191538935,free,indifferent
+historic_site,travel_service,25,1.130787703649972,1.0301621723275511,free,indifferent
+historic_site,vehicle_dealer,22,0.9244372830760352,0.6326082464992887,free,separate streets
+historic_site,vehicle_service,23,1.0070956331618164,0.541056551126417,free,separate streets
+historic_site,wellness_service,27,0.954948650700735,0.8416953696443514,free,separate streets
+home_service,hospital,19,0.9706410913639844,0.7406090000550111,free,separate streets
+home_service,hotel,33,0.9757041828843804,0.7217520832953817,free,separate streets
+home_service,laundry_service,21,1.0048991357425936,0.998241718607648,free,indifferent
+home_service,legal_service,30,1.0046246228033988,0.8431941937073952,free,indifferent
+home_service,lodging,20,0.989737457491997,0.7858024063454473,free,indifferent
+home_service,media_service,34,1.0085828579261626,0.9586283753743894,free,indifferent
+home_service,non_alcoholic_beverage_venue,29,1.023603447745198,0.7010564499776673,free,separate streets
+home_service,outpatient_care_facility,41,0.989862676084464,0.8222246887930352,free,separate streets
+home_service,park,24,0.9772506896057652,0.6716819844744326,free,separate streets
+home_service,performing_arts_venue,24,1.022176394944736,0.7597964118013709,free,separate streets
+home_service,personal_or_beauty_service,42,1.012161408490424,0.867190335231748,free,separate streets
+home_service,place_of_learning,42,1.0055332291090897,0.7533900114448953,free,separate streets
+home_service,place_of_worship,33,0.977594319976964,0.8046582256457137,free,separate streets
+home_service,printing_service,30,1.0033901624388153,1.1709209444926845,free,indifferent
+home_service,professional_service,43,1.023406673654946,1.0650666322850797,free,indifferent
+home_service,real_estate_service,36,1.0014005168851845,0.905161726721426,free,indifferent
+home_service,religious_organization,21,0.9481361455566064,0.8649048793309406,free,indifferent
+home_service,rental_service,27,1.047018037160705,1.09411302136139,free,indifferent
+home_service,restaurant,44,0.9469148681946908,0.7812868967136022,apart,separate streets
+home_service,second_hand_store,19,1.005937472076449,0.9604822721337148,free,indifferent
+home_service,shipping_or_delivery_service,25,1.046937602667357,0.968547085356704,free,indifferent
+home_service,shopping,35,1.0375266377442065,1.006134022146075,free,indifferent
+home_service,social_or_community_service,35,1.0529440401949484,0.864825347996277,free,separate streets
+home_service,specialty_store,46,1.0282467121773742,1.0504632287926143,weakly together,indifferent
+home_service,sport_or_fitness_facility,35,0.9439446798146598,0.8476584841120155,free,separate streets
+home_service,sport_or_recreation_club,15,1.0382193907842872,0.9770415981261654,free,indifferent
+home_service,storage_facility,18,0.9743653142098064,1.2092213835078591,free,indifferent
+home_service,technical_service,33,1.0221161778807946,1.0635675004218668,free,indifferent
+home_service,travel_and_transportation,24,0.9294880567215504,0.8682135956217295,free,separate streets
+home_service,travel_service,32,0.9531698575957676,0.830152849483321,free,separate streets
+home_service,vehicle_dealer,30,0.991716418096722,1.059676465565135,free,indifferent
+home_service,vehicle_service,35,1.0085132081436703,1.314269248978805,free,share streets
+home_service,warehouse_club_store,16,1.094435770933177,1.362281128235976,free,indifferent
+home_service,wellness_service,34,1.0243528270993871,0.8875840101090686,free,indifferent
+hospital,hotel,16,0.9157705260315964,0.8471061882690919,free,indifferent
+hospital,media_service,16,0.9815793950305562,0.8753051959409635,free,indifferent
+hospital,non_alcoholic_beverage_venue,17,0.9424103344557754,1.1065552076012024,free,indifferent
+hospital,outpatient_care_facility,39,1.1753910103232,2.467346362506449,together,share streets
+hospital,personal_or_beauty_service,31,0.9680991294894536,0.9326606514384927,free,indifferent
+hospital,place_of_learning,29,1.011146412332907,1.0144377604067574,free,indifferent
+hospital,place_of_worship,16,0.9391723011430408,0.7597265038059531,free,indifferent
+hospital,professional_service,28,0.9212068789036691,0.9380634298783632,free,indifferent
+hospital,real_estate_service,20,0.9728414354343468,0.98853292607661,free,indifferent
+hospital,restaurant,35,0.9314372416248456,0.8213249518078404,apart,separate streets
+hospital,shopping,17,0.9310451202286048,0.8785759446091271,free,indifferent
+hospital,social_or_community_service,22,0.9860457456762736,1.0836034947850015,free,indifferent
+hospital,specialty_store,34,0.948055718287382,0.8932783445924735,free,indifferent
+hospital,sport_or_fitness_facility,18,0.9521290160835758,0.9805669606556549,free,indifferent
+hospital,technical_service,15,0.8991692312784625,0.8655572245480336,apart,indifferent
+hospital,travel_service,17,1.006080541296385,0.9229817255550434,free,indifferent
+hospital,vehicle_service,18,0.9053839870804206,0.7385112990456291,free,separate streets
+hospital,wellness_service,18,0.9509249310595356,1.142375565748713,free,indifferent
+hostel,restaurant,21,1.080418717834132,1.119924468468261,free,share streets
+hostel,specialty_store,15,0.8116699225288765,0.8978689773605874,apart,indifferent
+hotel,legal_service,26,0.9331156992325652,1.1696555867577585,free,share streets
+hotel,lodging,23,1.0862069144118558,1.6120924945968595,free,share streets
+hotel,media_service,30,0.903098839050086,1.2335593026963507,free,share streets
+hotel,non_alcoholic_beverage_venue,28,0.9989202913836486,1.099743558898976,free,share streets
+hotel,outpatient_care_facility,37,0.9245508946673794,0.8354493907366275,free,separate streets
+hotel,park,20,0.9529665459280684,0.9796676557853418,free,indifferent
+hotel,parking,20,0.9829961306802132,1.6222142624929594,free,share streets
+hotel,performing_arts_venue,19,1.0004477915733767,1.4068408413528943,free,share streets
+hotel,personal_or_beauty_service,36,0.9694152972132268,0.821992158640004,free,separate streets
+hotel,place_of_learning,39,0.9158639928767554,0.7649007354364931,apart,separate streets
+hotel,place_of_worship,27,0.9664943627010584,0.7418092459702187,free,separate streets
+hotel,printing_service,16,0.9408652536891906,0.951958786639576,free,indifferent
+hotel,professional_service,39,0.9828540172148332,1.0548963597002052,free,indifferent
+hotel,real_estate_service,35,0.9802982082503476,0.963354978231172,free,indifferent
+hotel,religious_organization,16,1.069601120128008,0.8650463700196512,free,indifferent
+hotel,restaurant,51,1.082786247267956,1.3243707613496989,together,share streets
+hotel,shopping,29,0.9463747793682088,0.9808915561945872,free,indifferent
+hotel,social_or_community_service,35,0.9196222060606912,1.0139839234365091,apart,indifferent
+hotel,specialty_store,45,0.9553699553128028,0.8389519679266082,weakly apart,separate streets
+hotel,sport_or_fitness_facility,31,1.028814408143601,0.8821480923117674,free,separate streets
+hotel,technical_service,27,0.9258971710527332,1.047313315179277,free,indifferent
+hotel,travel_and_transportation,16,0.9794166833535632,1.2290660764415404,free,indifferent
+hotel,travel_service,33,1.00708032522207,1.739475238484243,free,share streets
+hotel,vehicle_dealer,23,0.8989642556223846,1.0316392567543464,free,indifferent
+hotel,vehicle_service,29,0.8923530298535769,0.7295937588662396,free,separate streets
+hotel,wellness_service,29,1.0202766279807625,1.1207448360715977,free,indifferent
+housing_or_property_service,outpatient_care_facility,22,1.0697981966658867,0.9850587286055066,free,indifferent
+housing_or_property_service,personal_or_beauty_service,18,0.9003574475892688,0.6969285277887627,free,separate streets
+housing_or_property_service,place_of_learning,19,1.028844355297578,1.038161941320024,free,indifferent
+housing_or_property_service,professional_service,16,1.075465911273279,1.001517712867058,free,indifferent
+housing_or_property_service,real_estate_service,16,1.0862576272746898,0.7925984125123097,free,indifferent
+housing_or_property_service,restaurant,26,0.9956088648869093,0.6922632184594149,free,separate streets
+housing_or_property_service,social_or_community_service,15,1.037149451558118,1.2317376500260548,free,indifferent
+housing_or_property_service,specialty_store,23,1.0278669286891255,0.7145078654577912,free,separate streets
+land_feature,restaurant,19,1.0014961378518832,0.8389525910260687,free,separate streets
+laundry_service,outpatient_care_facility,25,0.9388193055709216,1.153411617337161,free,indifferent
+laundry_service,personal_or_beauty_service,32,1.055034476314796,1.5119262736791688,together,share streets
+laundry_service,place_of_learning,21,0.9130109475879146,0.7768753772821634,free,separate streets
+laundry_service,professional_service,21,1.0082196060517934,0.9017303826236154,free,indifferent
+laundry_service,real_estate_service,18,0.9916892781858904,0.9847769706629168,free,indifferent
+laundry_service,restaurant,34,1.0049187522533307,1.2762862758998803,free,share streets
+laundry_service,specialty_store,34,1.0380743499224456,1.1092662460826015,free,indifferent
+laundry_service,sport_or_fitness_facility,16,0.9231078701286854,1.0038907782930848,free,indifferent
+laundry_service,vehicle_service,15,0.93956250832194,0.9624397234903462,free,indifferent
+laundry_service,wellness_service,17,1.0758185569637888,1.2273569372095736,free,indifferent
+legal_service,media_service,23,1.025893818604152,1.3392047170782648,free,share streets
+legal_service,non_alcoholic_beverage_venue,23,0.964446061191208,1.3229025419430651,free,indifferent
+legal_service,outpatient_care_facility,33,1.0533746286137124,1.3719552286047594,together,share streets
+legal_service,personal_or_beauty_service,35,0.9707741772602376,0.939611365835828,free,indifferent
+legal_service,place_of_learning,31,0.9997498847752124,0.8474645980400828,free,indifferent
+legal_service,place_of_worship,19,0.8781646598370196,0.6377610847957309,free,separate streets
+legal_service,professional_service,35,1.0831702067421456,1.6501915680076775,free,share streets
+legal_service,real_estate_service,35,1.121692581821545,1.6290021872412597,free,share streets
+legal_service,restaurant,38,0.904098626964594,0.9765411454377562,apart,indifferent
+legal_service,shopping,21,1.0332569327155592,0.9427518483922076,free,indifferent
+legal_service,social_or_community_service,26,0.9608234495305644,1.2771145716122885,free,share streets
+legal_service,specialty_store,37,0.9749088251709204,0.93790240711844,free,indifferent
+legal_service,sport_or_fitness_facility,28,0.9641802914563136,0.9257869512158624,free,indifferent
+legal_service,technical_service,22,1.0359380344920843,1.6738994856232845,free,share streets
+legal_service,travel_service,26,1.119695236205406,1.6466428341442418,free,share streets
+legal_service,vehicle_dealer,15,0.8785954142812681,0.8874614033723066,free,indifferent
+legal_service,vehicle_service,18,0.9169798426833816,0.6675084494131653,free,separate streets
+legal_service,wellness_service,24,1.0522687665782604,1.1877366431268404,free,indifferent
+library,outpatient_care_facility,16,0.9166331033208612,0.9342613072319994,free,indifferent
+library,place_of_learning,26,1.0877449165312276,2.139417035540728,free,share streets
+library,restaurant,27,0.9121269545947294,0.9014802855910892,free,indifferent
+library,specialty_store,24,0.984960585629128,0.678998751894297,free,separate streets
+lodging,outpatient_care_facility,23,1.0148679230856523,0.78591029258779,free,separate streets
+lodging,personal_or_beauty_service,25,0.9252687183973664,0.7735586431535884,free,separate streets
+lodging,place_of_learning,24,0.9644509374496784,1.035537678233557,free,indifferent
+lodging,place_of_worship,18,0.9948583177874012,0.7904664450873483,free,separate streets
+lodging,professional_service,24,1.012280483547551,0.9025472290436756,free,indifferent
+lodging,real_estate_service,21,1.0347236072745645,1.036265366431578,free,indifferent
+lodging,restaurant,30,0.9553816438709876,0.7838220734280726,free,separate streets
+lodging,social_or_community_service,18,1.0439550963577768,0.8748070659921869,free,indifferent
+lodging,specialty_store,29,0.9925757124034356,0.6824522535742158,free,separate streets
+lodging,sport_or_fitness_facility,17,1.024141519555681,0.8708294017462462,free,indifferent
+market,restaurant,19,1.0234727715947107,1.295372380530161,free,indifferent
+media_service,non_alcoholic_beverage_venue,22,0.939297551200936,0.9614388533127124,free,indifferent
+media_service,outpatient_care_facility,33,0.9819662271509504,1.002894846912428,free,indifferent
+media_service,park,15,1.0087476178061594,0.8603351696885229,free,indifferent
+media_service,performing_arts_venue,21,1.1685168751780362,1.7111177155397692,free,share streets
+media_service,personal_or_beauty_service,37,0.9438923027178528,0.8753717879100246,free,separate streets
+media_service,place_of_learning,38,1.0679963260851937,0.946089084660041,free,indifferent
+media_service,place_of_worship,29,0.9684105914693109,0.8092403549757057,free,separate streets
+media_service,printing_service,21,1.0306253407832433,1.303686413519115,free,indifferent
+media_service,professional_service,38,1.0894069125815813,1.561712656730292,together,share streets
+media_service,real_estate_service,32,1.0585621887278915,1.0442292454526,free,indifferent
+media_service,restaurant,40,0.939960734066825,0.8919853888768183,free,separate streets
+media_service,shopping,24,1.0150926328412708,0.9168097977739936,free,indifferent
+media_service,social_or_community_service,33,1.0393165454874502,1.1723897849849676,free,share streets
+media_service,specialty_store,44,1.0034918005793667,0.9109101342590478,free,separate streets
+media_service,sport_or_fitness_facility,31,0.9862188186000204,0.9959747725450347,free,indifferent
+media_service,technical_service,26,1.0369696856376716,1.3533379173012112,free,share streets
+media_service,travel_service,26,0.9521398331332742,1.0711860645671774,free,indifferent
+media_service,vehicle_dealer,18,0.8967374986163916,0.7362415258952117,apart,separate streets
+media_service,vehicle_service,29,0.9827825416860329,0.7283933726600264,free,separate streets
+media_service,wellness_service,28,0.949694786090842,0.999742934011996,free,indifferent
+medical_service,outpatient_care_facility,25,1.1825021628227863,1.6762323119779667,together,share streets
+medical_service,personal_or_beauty_service,20,0.9927692403470632,1.1540264154319662,free,indifferent
+medical_service,place_of_learning,15,0.9887203689888702,0.9449735660218356,free,indifferent
+medical_service,professional_service,18,1.003120192211381,1.1774187681952757,free,indifferent
+medical_service,restaurant,27,0.9094764581747388,0.885346054516871,free,indifferent
+medical_service,specialty_store,24,0.9684318075682908,1.0254561165497114,free,indifferent
+movie_theater,restaurant,25,0.9232523943017366,1.4609628747306622,free,share streets
+movie_theater,specialty_store,18,0.9572048822155568,1.0055774350881403,free,indifferent
+museum,professional_service,16,0.8918840639154342,1.1612312710761414,free,indifferent
+museum,restaurant,28,0.9763526217068876,1.054209521552384,free,indifferent
+museum,specialty_store,22,0.8704821208307565,0.860849804684982,free,indifferent
+nightlife_venue,personal_or_beauty_service,17,0.9058234630578356,0.9260552444110882,free,indifferent
+nightlife_venue,professional_service,19,0.9509540093568544,1.0816825771835503,free,indifferent
+nightlife_venue,restaurant,35,1.024099384644872,1.6127006894078673,free,share streets
+nightlife_venue,specialty_store,26,0.8826747238968963,0.9757961735659704,apart,indifferent
+non_alcoholic_beverage_venue,outpatient_care_facility,34,0.924653162472404,1.091307243889842,apart,indifferent
+non_alcoholic_beverage_venue,park,15,0.8876361529968473,0.6996806133409074,free,separate streets
+non_alcoholic_beverage_venue,performing_arts_venue,16,0.8555023167737101,1.0752551085732636,free,indifferent
+non_alcoholic_beverage_venue,personal_or_beauty_service,35,1.022597958976687,1.2489798511818235,free,share streets
+non_alcoholic_beverage_venue,place_of_learning,33,0.964969701661066,0.7955829093254253,free,separate streets
+non_alcoholic_beverage_venue,place_of_worship,25,0.8775680710085771,0.6035296574274372,free,separate streets
+non_alcoholic_beverage_venue,printing_service,15,1.0207240762876324,0.8630231005992539,free,indifferent
+non_alcoholic_beverage_venue,professional_service,33,0.9274586841910196,0.9663785501506544,apart,indifferent
+non_alcoholic_beverage_venue,real_estate_service,33,0.956426358631534,1.0560922777086952,free,indifferent
+non_alcoholic_beverage_venue,restaurant,42,1.017851689539698,1.6298543621508628,free,share streets
+non_alcoholic_beverage_venue,shopping,28,0.9858090478963938,1.0497970579308982,free,indifferent
+non_alcoholic_beverage_venue,social_or_community_service,27,0.9297537968211804,0.8738462809504906,free,indifferent
+non_alcoholic_beverage_venue,specialty_store,39,0.9853209115807146,1.085073867472659,free,share streets
+non_alcoholic_beverage_venue,sport_or_fitness_facility,31,1.0135742407443744,1.0373736117960624,free,indifferent
+non_alcoholic_beverage_venue,technical_service,22,0.9641897949224092,1.0317411147579771,free,indifferent
+non_alcoholic_beverage_venue,travel_service,27,0.9850257117933016,1.2259176313664435,free,share streets
+non_alcoholic_beverage_venue,vehicle_dealer,16,0.9536535221826362,0.7808015891603942,free,indifferent
+non_alcoholic_beverage_venue,vehicle_service,23,0.9405031495186144,0.7115760779914944,free,separate streets
+non_alcoholic_beverage_venue,wellness_service,29,0.984608983883212,1.1536277032887496,free,indifferent
+outpatient_care_facility,park,27,0.8850368716885185,0.6434347340151173,apart,separate streets
+outpatient_care_facility,parking,25,0.9326264588449048,0.8886514221031275,free,indifferent
+outpatient_care_facility,performing_arts_venue,27,0.8817818065660262,0.8507140896029889,apart,separate streets
+outpatient_care_facility,personal_or_beauty_service,43,1.002309842509126,1.246026851464714,free,share streets
+outpatient_care_facility,place_of_learning,42,0.9912606659150908,0.8740819847327902,free,separate streets
+outpatient_care_facility,place_of_worship,36,0.9209843343569932,0.637211143050429,free,separate streets
+outpatient_care_facility,printing_service,30,1.056248421415686,0.8145836908286872,free,separate streets
+outpatient_care_facility,professional_service,44,1.0037105509403723,1.0399017300445368,free,indifferent
+outpatient_care_facility,public_safety_service,15,1.036546851731468,0.7505514364676128,free,indifferent
+outpatient_care_facility,real_estate_service,41,0.9524494084826192,1.0859597266343135,free,share streets
+outpatient_care_facility,religious_organization,23,0.9074035867030804,0.680068614742821,free,separate streets
+outpatient_care_facility,rental_service,23,0.8799960388361899,0.7855331640652122,free,separate streets
+outpatient_care_facility,restaurant,46,0.9203034001599292,0.9733326513104202,apart,indifferent
+outpatient_care_facility,second_hand_store,21,0.9472792917507306,0.959212367214904,free,indifferent
+outpatient_care_facility,shipping_or_delivery_service,26,0.9916720576159108,0.9963212397460076,free,indifferent
+outpatient_care_facility,shopping,37,0.9545496172337746,0.869111864608355,free,separate streets
+outpatient_care_facility,shopping_mall,19,0.9296475663179752,1.0416980619216545,free,indifferent
+outpatient_care_facility,social_or_community_service,40,1.0508519900800977,0.9081034813516125,free,separate streets
+outpatient_care_facility,specialized_medical_facility,29,1.224331191152294,3.2438599921268905,together,share streets
+outpatient_care_facility,specialty_store,45,0.9773921559000333,0.9582628379451612,free,indifferent
+outpatient_care_facility,sport_league,17,0.8830007104475652,0.7466691514362083,free,indifferent
+outpatient_care_facility,sport_or_fitness_facility,38,1.0048831083740055,1.0234100448963597,free,indifferent
+outpatient_care_facility,sport_or_recreation_club,21,0.9938390089018256,1.0726153902642497,free,indifferent
+outpatient_care_facility,sports_and_recreation,17,0.9155695863386945,0.7501930479723573,free,indifferent
+outpatient_care_facility,technical_service,33,1.0089548614807236,0.918352236730635,free,indifferent
+outpatient_care_facility,travel_and_transportation,27,0.9064875138990544,0.78167355513347,apart,separate streets
+outpatient_care_facility,travel_service,37,0.9166614353639948,1.0208135618107723,apart,indifferent
+outpatient_care_facility,vehicle_dealer,29,0.8771061745665878,0.7339738804887938,apart,separate streets
+outpatient_care_facility,vehicle_service,33,0.9471385060023686,0.6152662450953333,free,separate streets
+outpatient_care_facility,wellness_service,40,1.0868776835290812,1.4913194960179346,together,share streets
+park,personal_or_beauty_service,29,0.9668278893640464,0.5078385286367337,free,separate streets
+park,place_of_learning,27,0.975769878036965,0.8697735498915539,free,separate streets
+park,place_of_worship,20,1.0235741318847058,0.8255757576782108,free,indifferent
+park,professional_service,28,0.92009966764585,0.6905938189664709,free,separate streets
+park,real_estate_service,23,0.9437974466661484,0.7272206295108212,free,indifferent
+park,restaurant,31,0.9342597441418652,0.6055243823386326,free,separate streets
+park,social_or_community_service,23,0.998771985261918,0.9750948366660188,free,indifferent
+park,specialty_store,31,0.9142361580858552,0.5362940535040479,apart,separate streets
+park,sport_or_fitness_facility,25,1.0098931447904156,1.1165611599174647,free,share streets
+park,vehicle_service,17,0.9355929502732994,0.5702913452648303,free,separate streets
+parking,personal_or_beauty_service,22,0.9365205545259714,0.7505391342147407,free,separate streets
+parking,place_of_learning,22,0.9881493382844384,0.94930732217495,free,indifferent
+parking,professional_service,23,0.9724088150461988,1.2329964330643497,free,indifferent
+parking,real_estate_service,18,0.9674553099480184,1.126259367486445,free,indifferent
+parking,restaurant,30,0.8858240764369851,1.028879680504842,free,indifferent
+parking,social_or_community_service,16,1.076755863859023,1.1326720087393896,free,indifferent
+parking,specialty_store,28,0.9798181712474968,0.7999183038157154,free,indifferent
+performing_arts_venue,personal_or_beauty_service,30,0.8450707842569618,0.8611003778592994,apart,separate streets
+performing_arts_venue,place_of_learning,28,1.0483385759509811,1.1422702997309624,free,share streets
+performing_arts_venue,place_of_worship,22,1.0634186509496713,0.9716430184738458,free,indifferent
+performing_arts_venue,professional_service,30,1.0243926134743715,1.0296594985457834,free,indifferent
+performing_arts_venue,real_estate_service,25,0.9376322292002612,0.9026351376616508,free,indifferent
+performing_arts_venue,restaurant,37,1.000510535877803,1.1427660235905177,free,share streets
+performing_arts_venue,shopping,16,0.8749768094444828,0.9379088751792576,free,indifferent
+performing_arts_venue,social_or_community_service,25,1.0779270431350645,1.4943723054781033,free,share streets
+performing_arts_venue,specialty_store,38,0.9471355017004132,0.8797761681079277,free,separate streets
+performing_arts_venue,sport_or_fitness_facility,25,1.0783851209142072,1.235500989886299,together,share streets
+performing_arts_venue,vehicle_service,16,0.8897608150272968,0.850864873623403,free,indifferent
+performing_arts_venue,wellness_service,20,1.112514821956592,0.9657464690650928,free,indifferent
+personal_or_beauty_service,place_of_learning,43,0.9559234793551652,0.7825300925906145,weakly apart,separate streets
+personal_or_beauty_service,place_of_worship,35,0.9238777556463916,0.7065615556297732,apart,separate streets
+personal_or_beauty_service,printing_service,33,1.0022305221193175,0.8866674041869957,free,indifferent
+personal_or_beauty_service,professional_service,44,0.9923236818743482,0.9059945267103888,free,separate streets
+personal_or_beauty_service,real_estate_service,42,0.9712342723491302,1.016090431838352,free,indifferent
+personal_or_beauty_service,religious_organization,21,0.9640051821205944,0.7451499657433821,free,separate streets
+personal_or_beauty_service,rental_service,24,1.0028518198466083,0.7099397884363247,free,separate streets
+personal_or_beauty_service,restaurant,49,0.9923970910394504,1.2935245471901171,free,share streets
+personal_or_beauty_service,second_hand_store,26,1.0127910832438674,1.3393837906760426,free,share streets
+personal_or_beauty_service,shipping_or_delivery_service,24,0.9177749622883732,1.0872859897830254,free,indifferent
+personal_or_beauty_service,shopping,38,0.9584846581116472,1.006537813126994,free,indifferent
+personal_or_beauty_service,shopping_mall,20,1.0180726714120976,1.1471539111104674,free,indifferent
+personal_or_beauty_service,social_or_community_service,40,0.9479012222174528,0.742414911066881,apart,separate streets
+personal_or_beauty_service,specialized_medical_facility,16,0.9418754473938936,1.2200724066371904,free,indifferent
+personal_or_beauty_service,specialty_store,48,1.0052622870692784,1.1033717159987266,free,share streets
+personal_or_beauty_service,sport_league,15,1.009522860521443,0.7270294453023886,free,separate streets
+personal_or_beauty_service,sport_or_fitness_facility,42,1.007910733900267,0.981403458965073,free,indifferent
+personal_or_beauty_service,sport_or_recreation_club,19,0.9393229696686513,0.9363193287859504,free,indifferent
+personal_or_beauty_service,sports_and_recreation,17,0.9571899918256492,0.8157733806923806,free,indifferent
+personal_or_beauty_service,storage_facility,16,0.7838960970784266,0.7563422801604348,apart,separate streets
+personal_or_beauty_service,technical_service,34,0.9642081483474094,0.8996288315271435,free,indifferent
+personal_or_beauty_service,travel_and_transportation,25,0.8980590941304701,0.7316440395311742,free,separate streets
+personal_or_beauty_service,travel_service,37,1.0348096804378777,1.037854183171146,free,indifferent
+personal_or_beauty_service,vehicle_dealer,33,0.9205117136821648,0.6631467725729568,free,separate streets
+personal_or_beauty_service,vehicle_service,36,0.9805926415087892,0.6956225698651824,free,separate streets
+personal_or_beauty_service,warehouse_club_store,15,0.964187335423036,0.7177315426453711,free,separate streets
+personal_or_beauty_service,wellness_service,42,1.1208418897316574,1.5373332745983812,together,share streets
+place_of_learning,place_of_worship,39,1.085972831933676,1.1079354043092815,together,indifferent
+place_of_learning,printing_service,31,1.0273600727509593,0.8945524919557313,free,indifferent
+place_of_learning,professional_service,45,1.017465960783096,0.8957574397694116,free,separate streets
+place_of_learning,public_safety_service,16,0.9846799428779592,1.0744514207974003,free,indifferent
+place_of_learning,real_estate_service,41,0.9796451133331276,0.7943211233159752,free,separate streets
+place_of_learning,religious_organization,27,1.0196022540612706,1.041556080412095,free,indifferent
+place_of_learning,rental_service,21,1.067848685628027,0.7124543458503327,free,separate streets
+place_of_learning,research_institute,17,1.1837316151309107,2.228423269107929,free,share streets
+place_of_learning,restaurant,48,0.9278703827797448,0.7228851348568985,apart,separate streets
+place_of_learning,shipping_or_delivery_service,22,0.9104769997108442,0.7860546952838633,free,separate streets
+place_of_learning,shopping,34,0.9696278799419488,0.7525021896893339,free,separate streets
+place_of_learning,shopping_mall,16,0.759000978116555,0.7419589034103591,free,indifferent
+place_of_learning,social_or_community_service,42,1.044110063568024,1.283729702577158,weakly together,share streets
+place_of_learning,specialized_medical_facility,15,0.9329160379804016,1.0149536577303762,free,indifferent
+place_of_learning,specialty_store,49,0.9681067877802866,0.7008423153372743,free,separate streets
+place_of_learning,sport_league,27,1.0815375084869547,1.3798755047742672,free,share streets
+place_of_learning,sport_or_fitness_facility,41,1.0404995203116327,1.0225870396960035,free,indifferent
+place_of_learning,sport_or_recreation_club,20,1.1861454555758617,1.2357705130731187,free,share streets
+place_of_learning,sports_and_recreation,15,1.0638171698334424,0.997490948404602,free,indifferent
+place_of_learning,technical_service,35,0.9620632984283446,0.826487427889102,free,separate streets
+place_of_learning,travel_and_transportation,24,1.05141334221107,0.8287006556586547,free,separate streets
+place_of_learning,travel_service,35,1.0180997935402487,0.8419651146628592,free,separate streets
+place_of_learning,vehicle_dealer,29,0.9000993857449355,0.6683683490007628,free,separate streets
+place_of_learning,vehicle_service,36,0.940027776511018,0.6428249676698716,free,separate streets
+place_of_learning,wellness_service,38,0.948434770011491,0.8205529957245282,free,separate streets
+place_of_worship,printing_service,20,0.9367058508525428,0.844088688703454,free,indifferent
+place_of_worship,professional_service,36,0.9849870974836186,0.6751883301514545,free,separate streets
+place_of_worship,real_estate_service,33,0.9455148079525676,0.6506959080356759,free,separate streets
+place_of_worship,religious_organization,30,1.1961381287504147,2.883090624932543,together,share streets
+place_of_worship,restaurant,40,0.8934523896553239,0.6503882559448273,apart,separate streets
+place_of_worship,shopping,29,0.9817960643864224,0.7272148835834119,free,separate streets
+place_of_worship,social_or_community_service,34,1.0765669518441547,1.279290015175004,together,share streets
+place_of_worship,specialty_store,39,0.937635080807354,0.6668990770430939,apart,separate streets
+place_of_worship,sport_or_fitness_facility,33,1.0106109236079337,0.7642957246639387,free,separate streets
+place_of_worship,technical_service,20,0.9379821944936612,0.6609266281846601,free,separate streets
+place_of_worship,travel_and_transportation,16,0.995206415166898,0.8213143849712639,free,separate streets
+place_of_worship,travel_service,23,0.926400455171122,0.7112016103431348,free,separate streets
+place_of_worship,vehicle_dealer,23,0.9288751149936684,0.6093289171947264,free,separate streets
+place_of_worship,vehicle_service,31,0.9996342232739328,0.8227548336013688,free,separate streets
+place_of_worship,wellness_service,29,0.982050073066972,0.7118827011742377,free,separate streets
+printing_service,professional_service,34,1.0386084776875002,1.2568961559125975,free,share streets
+printing_service,real_estate_service,25,0.991042747612183,0.8026673567459205,free,separate streets
+printing_service,restaurant,35,0.9563815965833944,0.8624201638631529,free,separate streets
+printing_service,shopping,21,1.037828197275858,1.1238573322826186,free,share streets
+printing_service,social_or_community_service,23,1.1464803590404704,1.2598351320628869,free,indifferent
+printing_service,specialty_store,38,1.0143622624195083,1.1139865296311884,free,indifferent
+printing_service,sport_or_fitness_facility,22,0.9343284003867,0.89065157370061,free,indifferent
+printing_service,technical_service,21,0.9838008645615028,1.1511606767419118,free,share streets
+printing_service,travel_service,17,1.0255003769719904,0.9215286302890228,free,indifferent
+printing_service,vehicle_service,24,0.9583815133962462,1.2420872851425593,free,share streets
+printing_service,wellness_service,19,0.9199054673345632,0.9080602906091668,free,indifferent
+professional_service,real_estate_service,45,1.0562896431431898,1.213858739714697,free,share streets
+professional_service,religious_organization,28,0.9454932392432182,0.8040734220758541,free,separate streets
+professional_service,rental_service,26,1.02151325050427,0.9548878701021588,free,indifferent
+professional_service,restaurant,48,0.9418719807660134,0.881342123023795,apart,separate streets
+professional_service,second_hand_store,21,0.9467129952108012,0.9084298518908458,free,indifferent
+professional_service,shipping_or_delivery_service,26,1.0488289581795538,1.0514343661893335,free,indifferent
+professional_service,shopping,40,1.0235133796535063,0.9913705049740068,free,indifferent
+professional_service,shopping_mall,21,0.9987426670081564,0.9473424060975074,free,indifferent
+professional_service,social_or_community_service,41,1.0234030754433894,1.0834298554210129,free,share streets
+professional_service,specialized_medical_facility,18,0.9873187987456058,1.1516712212575964,free,indifferent
+professional_service,specialty_store,49,0.975974808172932,0.9267749122084306,free,separate streets
+professional_service,sport_league,17,0.9466964704218296,0.8526022804142706,free,separate streets
+professional_service,sport_or_fitness_facility,41,0.9769743593752472,0.9395570196623426,free,separate streets
+professional_service,sport_or_recreation_club,17,0.928793578830037,0.8449566336392371,free,indifferent
+professional_service,sports_and_recreation,16,0.9328597302159288,0.907765298461841,free,indifferent
+professional_service,storage_facility,18,1.0092838945980775,1.009561162884928,free,indifferent
+professional_service,technical_service,40,1.0919028660898755,1.526176999229018,together,share streets
+professional_service,travel_and_transportation,29,0.968509964859184,0.9915943568460396,free,indifferent
+professional_service,travel_service,39,1.024614262991547,1.2552531335740302,free,share streets
+professional_service,vehicle_dealer,33,0.962479488279659,0.9757778798529428,free,indifferent
+professional_service,vehicle_service,37,0.9661083065516874,0.8791365395752007,weakly apart,separate streets
+professional_service,warehouse_club_store,19,1.0482213517759824,1.1285553491101925,free,indifferent
+professional_service,wellness_service,38,0.9970441710500664,1.035230134837534,free,indifferent
+public_facility,restaurant,22,0.9390793585130855,1.0354098196770152,free,indifferent
+public_facility,specialty_store,16,1.0179775806886693,0.7679119962917542,free,indifferent
+public_safety_service,restaurant,24,0.8499938027949963,0.7312824749215794,free,separate streets
+public_safety_service,specialty_store,19,0.8452191299488662,0.7628578244042887,free,separate streets
+public_utility,specialty_store,18,1.009947945511338,0.9845365028705482,free,indifferent
+real_estate_service,religious_organization,18,1.0229728136138805,0.6980026545922113,free,separate streets
+real_estate_service,rental_service,17,0.9607656810661728,0.924950783114084,free,indifferent
+real_estate_service,restaurant,45,0.929532893181247,0.9482424743352216,apart,separate streets
+real_estate_service,shipping_or_delivery_service,19,0.9828146283205432,0.983558941201279,free,indifferent
+real_estate_service,shopping,38,1.0208219730434354,0.9033867381511066,free,separate streets
+real_estate_service,shopping_mall,16,0.9099887410659676,0.8821717136510351,free,indifferent
+real_estate_service,social_or_community_service,37,0.9825658175155664,0.9442891591964614,free,indifferent
+real_estate_service,specialized_medical_facility,16,0.8915890395564648,1.1326994825221228,free,indifferent
+real_estate_service,specialty_store,46,0.9819371675166312,0.8927693188442856,free,indifferent
+real_estate_service,sport_or_fitness_facility,34,0.965450255781255,0.9164047685010348,free,indifferent
+real_estate_service,technical_service,35,0.993249675492492,1.1145093886022306,free,share streets
+real_estate_service,travel_and_transportation,18,0.9034707898022052,0.8130581327936043,free,separate streets
+real_estate_service,travel_service,35,1.0088450356344705,1.1394240865613208,free,indifferent
+real_estate_service,vehicle_dealer,28,0.945181206759012,0.8424875802263255,free,indifferent
+real_estate_service,vehicle_service,34,0.959679196527502,0.7118248503731246,free,separate streets
+real_estate_service,wellness_service,36,0.956763386383642,1.0826269374246702,free,share streets
+religious_organization,restaurant,30,0.9320605552579896,0.7397545814879513,free,separate streets
+religious_organization,social_or_community_service,24,1.1314699311631249,1.3975359978760775,together,share streets
+religious_organization,specialty_store,32,0.9437698122357,0.7408544651306965,free,separate streets
+religious_organization,sport_or_fitness_facility,18,0.9778841487305991,0.8299533110899002,free,separate streets
+religious_organization,vehicle_service,19,0.9567196900431308,0.8077252151333237,free,indifferent
+rental_service,restaurant,32,0.9055790699464212,0.8429451673281887,apart,separate streets
+rental_service,specialty_store,34,0.9870678593902108,1.0078458653266744,free,indifferent
+rental_service,vehicle_dealer,20,1.127482224253397,2.6690533930672005,free,share streets
+rental_service,vehicle_service,24,1.0459452468167183,1.865337039820823,free,share streets
+research_institute,restaurant,16,0.8915281955182194,0.6833283831469907,free,indifferent
+research_institute,specialty_store,16,0.9782099169920676,0.8697348468644487,free,indifferent
+restaurant,second_hand_store,29,0.9646111595545802,1.293360888209054,free,share streets
+restaurant,shipping_or_delivery_service,32,0.9604804645508328,0.905388301983032,free,indifferent
+restaurant,shopping,45,0.9507677560044066,0.9672352593790672,apart,indifferent
+restaurant,shopping_mall,29,1.0101279899728788,1.3138135853912538,free,share streets
+restaurant,social_or_community_service,45,0.9031321865753702,0.8061913007513726,apart,separate streets
+restaurant,specialized_medical_facility,23,0.8306839054676436,0.9115734472860164,apart,indifferent
+restaurant,specialty_store,51,0.9669053983720424,1.0385126200093522,weakly apart,indifferent
+restaurant,spiritual_advising,16,0.9539210804752464,1.1309221671957288,free,indifferent
+restaurant,sport_league,26,0.9795455079260342,0.6800590698649287,free,separate streets
+restaurant,sport_or_fitness_facility,44,0.9592175911405694,0.9375500657961132,weakly apart,indifferent
+restaurant,sport_or_recreation_club,28,0.929975543769451,0.9599254988131812,free,indifferent
+restaurant,sports_and_recreation,26,0.9250596047037688,0.8397220243297733,apart,separate streets
+restaurant,stadium_arena,15,0.9654991138186164,0.6279859203752813,free,separate streets
+restaurant,storage_facility,27,0.9223926812104152,0.7424933583212333,free,separate streets
+restaurant,technical_service,42,0.9481310587234978,0.8965054646366366,free,separate streets
+restaurant,travel_and_transportation,30,0.9349853572050156,0.784855220635728,free,separate streets
+restaurant,travel_service,44,0.9330660289436844,1.0581665258769275,apart,share streets
+restaurant,vehicle_dealer,37,0.913126373827186,0.7794340057741,apart,separate streets
+restaurant,vehicle_service,37,0.943370627692926,0.744413437018208,apart,separate streets
+restaurant,warehouse_club_store,22,1.001955129326109,0.8093207109681693,free,separate streets
+restaurant,wellness_service,45,0.9905928293061036,1.1502058577970726,free,share streets
+second_hand_store,shopping,15,1.014728534603579,1.3357800699415778,free,share streets
+second_hand_store,specialty_store,35,1.0696480669182904,1.3391615337011429,free,share streets
+shipping_or_delivery_service,shopping,15,1.0641341136906524,1.0189299779733592,free,indifferent
+shipping_or_delivery_service,social_or_community_service,15,0.9002925156800371,0.93848499982793,free,indifferent
+shipping_or_delivery_service,specialty_store,34,1.04932937436482,1.1218435214335805,free,share streets
+shipping_or_delivery_service,sport_or_fitness_facility,16,0.8861628286168242,0.9189183593907072,free,indifferent
+shipping_or_delivery_service,vehicle_service,19,0.9524527224815116,1.1068615991596074,free,indifferent
+shopping,social_or_community_service,31,1.046629269558621,0.8147378002743173,free,separate streets
+shopping,specialty_store,47,1.0421692869642414,1.3034829495822104,weakly together,share streets
+shopping,sport_or_fitness_facility,32,0.958640680209956,0.9091188496504904,free,separate streets
+shopping,technical_service,27,1.037283876943665,1.0798714226927142,free,indifferent
+shopping,travel_service,27,1.0297036599670348,0.9093531462134252,free,indifferent
+shopping,vehicle_dealer,23,1.1063567846759168,1.079081796721799,together,indifferent
+shopping,vehicle_service,31,0.9589535892997016,0.9705126385775068,free,indifferent
+shopping,warehouse_club_store,15,1.035512861868821,1.812886306938531,free,share streets
+shopping,wellness_service,30,0.9922700267517706,1.0310138405171836,free,indifferent
+shopping_mall,specialty_store,32,1.0264317698464458,1.4545166179883235,free,share streets
+shopping_mall,sport_or_fitness_facility,16,1.1324399772988445,1.1735598267653646,free,indifferent
+social_or_community_service,specialty_store,45,0.9560385436590292,0.7266609151746793,free,separate streets
+social_or_community_service,sport_or_fitness_facility,33,1.049423374394044,1.0279510518715604,free,indifferent
+social_or_community_service,technical_service,28,0.9794433231544408,0.9498739996244108,free,indifferent
+social_or_community_service,travel_and_transportation,16,0.9687973413211232,0.9416557589472868,free,indifferent
+social_or_community_service,travel_service,30,1.0310820271308188,0.9874504647841388,free,indifferent
+social_or_community_service,vehicle_dealer,24,1.0674087602986593,0.69995079876924,free,separate streets
+social_or_community_service,vehicle_service,31,0.9437623226984982,0.7027849859929957,free,separate streets
+social_or_community_service,wellness_service,30,0.9477186262611405,0.8568390814780231,free,separate streets
+specialized_medical_facility,specialty_store,23,1.0091157615098652,0.839769882603865,free,indifferent
+specialty_store,sport_league,25,0.9975578102246092,0.6918966939196761,free,separate streets
+specialty_store,sport_or_fitness_facility,45,0.9890628883662276,0.8904099129713839,free,separate streets
+specialty_store,sport_or_recreation_club,25,0.974569821874454,0.9344362989054572,free,indifferent
+specialty_store,sports_and_recreation,25,0.998937197012661,0.8874899948242593,free,separate streets
+specialty_store,storage_facility,32,0.9342056454469584,1.0900302093478165,free,indifferent
+specialty_store,technical_service,45,1.0139615805292508,1.099545551402065,free,share streets
+specialty_store,travel_and_transportation,34,0.9811356449905856,0.9433972246607965,free,indifferent
+specialty_store,travel_service,46,1.0096700693964744,0.9854691874122978,free,indifferent
+specialty_store,vehicle_dealer,42,0.948634303951682,1.2086613870034664,apart,share streets
+specialty_store,vehicle_service,46,0.9920048728969946,1.1159153272593971,free,share streets
+specialty_store,warehouse_club_store,30,1.030539571287409,1.5539049891946697,free,share streets
+specialty_store,wellness_service,45,1.0018790365502428,0.9977204083213328,free,indifferent
+sport_league,sport_or_fitness_facility,27,1.2080674855814315,3.49334141148602,together,share streets
+sport_or_fitness_facility,sport_or_recreation_club,22,1.418506354728029,2.4847795944439928,together,share streets
+sport_or_fitness_facility,sports_and_recreation,21,1.184572861672403,2.5555909036560625,together,share streets
+sport_or_fitness_facility,stadium_arena,15,1.1271588700466535,2.701533274935451,together,share streets
+sport_or_fitness_facility,technical_service,29,0.9372263967642336,0.9363933105663992,free,indifferent
+sport_or_fitness_facility,travel_and_transportation,18,0.8361621275431419,0.8644083006359224,free,indifferent
+sport_or_fitness_facility,travel_service,29,0.9767535985777784,0.9019954990444152,free,indifferent
+sport_or_fitness_facility,vehicle_dealer,26,0.9607417494938456,0.8423909049622739,free,indifferent
+sport_or_fitness_facility,vehicle_service,32,0.9656414638386092,0.8348099273634415,free,indifferent
+sport_or_fitness_facility,wellness_service,35,1.074242029284107,1.1167638389469303,free,share streets
+storage_facility,vehicle_service,20,0.8872427024656477,1.4720030307109448,free,share streets
+technical_service,travel_service,29,0.9765071237480576,1.1795180448809937,free,share streets
+technical_service,vehicle_dealer,21,0.9733916698700004,0.967472167770721,free,indifferent
+technical_service,vehicle_service,29,0.9305603579624424,0.9448335295717272,free,indifferent
+technical_service,wellness_service,26,0.9522141673475184,1.031839851280452,free,indifferent
+travel_and_transportation,travel_service,17,1.0211804516306215,1.889982015160121,free,share streets
+travel_and_transportation,vehicle_service,22,0.980016787416054,1.1364453747924874,free,indifferent
+travel_service,vehicle_dealer,22,0.8665274228467961,0.9954024674237856,free,indifferent
+travel_service,vehicle_service,26,0.9605676561100148,0.8207237798167215,free,separate streets
+travel_service,wellness_service,29,0.957134045419268,1.112892313682531,free,share streets
+vehicle_dealer,vehicle_service,40,1.1658503156953364,4.015306509432609,together,share streets
+vehicle_dealer,wellness_service,21,0.8428854984025619,0.7420012027104648,apart,separate streets
+vehicle_service,wellness_service,28,0.9407218378666294,0.6618509120311518,free,separate streets

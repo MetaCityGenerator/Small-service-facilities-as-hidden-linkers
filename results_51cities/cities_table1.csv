@@ -1,0 +1,52 @@
+city,name,country,region,pois,sites,streets,l2_pairs,excl,pop_m,uc_name,uc_km2,bbox_km2,bbox_in_uc,uc_in_bbox
+montreal,Montreal,Canada,North America,91875,62464,21206,41258,False,3.22,Montreal,1020,1286,0.68,0.86
+new_york,New York,United States,North America,404072,232309,66062,166247,False,14.20,New York City,3031,2191,0.74,0.54
+portland,Portland,United States,North America,52772,33448,13110,20338,False,1.84,Portland,877,696,0.74,0.59
+san_francisco,San Francisco,United States,North America,48123,26654,7332,19322,False,4.72,San Francisco,1614,195,0.71,0.09
+toronto,Toronto,Canada,North America,123921,72031,19141,52890,False,5.57,Toronto,1620,1287,0.72,0.57
+amsterdam,Amsterdam,Netherlands,Europe,45403,32936,10804,22132,False,1.22,Amsterdam,308,395,0.55,0.71
+bordeaux,Bordeaux,France,Europe,16426,12381,4612,7769,False,0.64,Bordeaux,208,83,0.98,0.39
+cambridge_uk,Cambridge,United Kingdom,Europe,6301,4524,1650,2874,False,0.14,Cambridge,34,70,0.46,0.94
+freiburg,Freiburg,Germany,Europe,12895,7132,2208,4924,False,0.24,Freiburg im Breisgau,50,66,0.62,0.83
+ljubljana,Ljubljana,Slovenia,Europe,8593,6185,2264,3921,False,0.25,Ljubljana,65,159,0.39,0.96
+london,London,United Kingdom,Europe,399433,254939,88321,166618,False,10.41,London,1649,2639,0.61,0.97
+lucerne,Lucerne,Switzerland,Europe,7141,4869,1679,3190,False,0.15,Lucerne,37,76,0.45,0.91
+lyon,Lyon,France,Europe,30133,21054,6125,14929,False,1.19,Lyon,256,111,0.97,0.42
+milan,Milan,Italy,Europe,119421,57566,13985,43581,False,3.14,Milan,785,254,0.93,0.30
+munich,Munich,Germany,Europe,101996,53978,16396,37582,False,1.83,Munich,345,562,0.58,0.94
+paris,Paris,France,Europe,146814,91858,18094,73764,False,9.33,Paris,1421,173,1.00,0.12
+porto,Porto,Portugal,Europe,18422,12846,3445,9401,False,1.06,Porto,324,53,0.98,0.16
+utrecht,Utrecht,Netherlands,Europe,9073,6562,2598,3964,False,0.52,Utrecht,115,55,0.77,0.37
+vienna,Vienna,Austria,Europe,55292,40759,13352,27407,False,2.06,Vienna,325,668,0.45,0.92
+fukuoka,Fukuoka,Japan,East Asia,33508,21027,7738,13289,False,2.21,Fukuoka,450,147,0.69,0.22
+kochi_japan,Kochi,Japan,East Asia,5945,4749,2652,2097,False,0.22,Kochi,69,55,0.74,0.59
+kyoto,Kyoto,Japan,East Asia,46784,34248,13774,20474,False,12.65,Osaka,2212,373,0.54,0.09
+seoul,Seoul,South Korea,East Asia,141471,105630,40983,64647,False,22.26,Seoul,2282,1122,0.86,0.42
+taipei,Taipei,Taiwan,East Asia,173466,104444,17197,87247,False,9.69,Taipei,972,584,0.55,0.33
+tokyo,Tokyo,Japan,East Asia,360768,228081,86614,141467,False,33.16,Tokyo,5165,952,0.88,0.16
+bangkok,Bangkok,Thailand,South & South-East Asia,386163,287608,112239,175369,False,19.05,Bangkok,2697,3387,0.63,0.79
+bangalore,Bengaluru,India,South & South-East Asia,170244,131650,64804,66846,False,15.18,Bengaluru,1008,925,0.77,0.71
+jakarta,Jakarta,Indonesia,South & South-East Asia,245386,198957,99375,99582,False,40.55,Jakarta,4614,1364,0.92,0.27
+manila,Manila,Philippines,South & South-East Asia,281809,193813,58569,135244,False,25.92,Manila,2555,984,0.77,0.30
+mumbai,Mumbai,India,South & South-East Asia,158248,112076,37341,74735,False,20.45,Mumbai,738,974,0.54,0.71
+singapore,Singapore,Singapore,South & South-East Asia,96776,48578,11653,36925,False,5.12,Singapore,438,1577,0.28,1.00
+guadalajara,Guadalajara,Mexico,Latin America,111055,87205,34629,52576,False,4.14,Guadalajara,598,380,0.85,0.54
+lima,Lima,Peru,Latin America,197479,148743,60943,87800,False,10.83,Lima,984,3378,0.29,1.00
+medellin,Medellín,Colombia,Latin America,56534,41980,14958,27022,False,3.22,Medellín,233,360,0.54,0.83
+mexico_city,Mexico City,Mexico,Latin America,374469,287349,118801,168548,False,17.64,Mexico City,2134,2990,0.51,0.71
+sao_paulo,São Paulo,Brazil,Latin America,584346,421344,142078,279266,False,19.49,São Paulo,2111,3402,0.49,0.79
+abidjan,Abidjan,Côte d’Ivoire,Africa,10660,9012,5738,3274,False,6.45,Abidjan,503,469,0.77,0.71
+accra,Accra,Ghana,Africa,11536,9573,5937,3636,False,5.89,Accra,1121,395,0.89,0.31
+addis_ababa,Addis Ababa,Ethiopia,Africa,4188,3641,2481,1160,True,7.28,Addis Ababa,465,859,0.52,0.96
+cairo,Cairo,Egypt,Africa,78282,62561,31080,31481,False,25.23,Cairo,1680,808,0.62,0.30
+cape_town,Cape Town,South Africa,Africa,48446,37868,18330,19538,False,4.34,Cape Town,695,827,0.71,0.84
+casablanca,Casablanca,Morocco,Africa,21535,17960,9842,8118,False,4.58,Casablanca,415,318,0.77,0.59
+dakar,Dakar,Senegal,Africa,6109,5139,3706,1433,True,3.97,Dakar,277,268,0.48,0.47
+dar_es_salaam,Dar es Salaam,Tanzania,Africa,7643,5896,3265,2631,False,8.92,Dar es-Salaam,907,646,0.86,0.62
+johannesburg,Johannesburg,South Africa,Africa,72547,56335,25908,30427,False,8.59,Johannesburg,1756,1168,0.80,0.53
+kampala,Kampala,Uganda,Africa,14439,9638,4557,5081,False,5.18,Kampala,810,297,0.94,0.35
+kigali,Kigali,Rwanda,Africa,2177,1775,1104,671,True,1.62,Kigali,286,421,0.58,0.86
+kinshasa,Kinshasa,DR Congo,Africa,3530,2886,2137,749,True,12.95,Kinshasa,487,489,0.75,0.76
+lagos,Lagos,Nigeria,Africa,42088,32796,16577,16219,False,12.85,Lagos,1199,1302,0.65,0.71
+nairobi,Nairobi,Kenya,Africa,34414,22872,9244,13628,False,6.65,Nairobi,598,1526,0.36,0.91
+tunis,Tunis,Tunisia,Africa,15880,13084,7233,5851,False,2.79,Tunis,488,284,0.87,0.50

@@ -1,0 +1,205 @@
+Exact test at clear seams: a single site between runs of at least k sites of two other letters
+
+Groups: pooled over cities; across the cities with an expectation of at least 5
+                              n         O            E     O/E  cities  above_1  median_city  sign_test_p
+k group                                                                                                  
+1 everyday commerce      188593   45424.0   46381.1668  0.9794      50       20       0.9885       0.2026
+  original catalysts     319808  108640.0  111727.4892  0.9724      51       13       0.9732       0.0006
+  other labels           410029  196895.0  193330.8747  1.0184      51       42       1.0141       0.0000
+  personal services      169876   43277.0   42064.9663  1.0288      50       39       1.0314       0.0001
+  small public services  196213   58642.0   59373.5029  0.9877      51       18       0.9814       0.0489
+2 everyday commerce        5264    1248.0    1272.1843  0.9810      31       12       0.9466       0.2810
+  original catalysts       8728    2751.0    2901.5989  0.9481      38       15       0.9483       0.2559
+  other labels            11784    5835.0    5696.7256  1.0243      41       24       1.0277       0.3489
+  personal services        5215    1331.0    1321.9594  1.0068      32       15       0.9886       0.8601
+  small public services    5753    1751.0    1723.5318  1.0159      36       18       1.0034       1.0000
+3 everyday commerce         277      64.0      65.6058  0.9755       4        1       0.7874       0.6250
+  original catalysts        466     134.0     147.6981  0.9073      10        3       0.8265       0.3438
+  other labels              675     360.0     334.9141  1.0749      17       12       1.0950       0.1435
+  personal services         309      69.0      81.0274  0.8516       4        2       0.8635       1.0000
+  small public services     325      99.0      96.7546  1.0232       8        6       1.1414       0.2891
+
+Categories, k = 1 (pooled over cities; expectation of at least 60)
+                                           n        O          E    O/E
+label                                                                  
+social_club                              536    111.0     99.077  1.120
+sport_team                               523    114.0    102.640  1.111
+telecommunications_service              1465    234.0    217.642  1.075
+movie_theater                           4103    664.0    618.108  1.074
+educational_service                    10744   1853.0   1728.933  1.072
+laundry_service                        14973   2813.0   2634.455  1.068
+food_service                            5154    981.0    926.930  1.058
+public_utility                          2794    537.0    508.838  1.055
+air_transport_facility_or_service       2291    436.0    414.449  1.052
+lodging                                14815   3079.0   2928.632  1.051
+performing_arts_venue                  18254   3310.0   3158.633  1.048
+travel_service                         33144   6193.0   5909.978  1.048
+design_service                         15406   2571.0   2457.363  1.046
+event_or_party_service                 45601   8681.0   8308.404  1.045
+sport_or_fitness_facility              57425  11765.0  11260.941  1.045
+wellness_service                       58284  11131.0  10660.657  1.044
+recreational_trail_or_path               328     68.0     65.140  1.044
+hostel                                  3029    555.0    532.208  1.043
+shopping_mall                           9261   1391.0   1334.006  1.043
+arts_and_crafts_space                  14798   2761.0   2648.587  1.042
+historic_site                          38223   8287.0   7978.681  1.039
+sport_or_recreation_club                7594   1358.0   1308.861  1.038
+home_service                           51852  10543.0  10166.849  1.037
+gaming_venue                            6950   1113.0   1074.618  1.036
+second_hand_store                      10931   1768.0   1707.093  1.036
+animal_or_pet_service                  21546   4345.0   4197.194  1.035
+technical_service                      23713   4022.0   3885.785  1.035
+lodge                                    556    106.0    102.586  1.033
+parking                                13683   2692.0   2607.995  1.032
+emergency_or_urgent_care_facility        896    163.0    158.002  1.032
+museum                                  5112    894.0    866.700  1.031
+printing_service                       15971   2937.0   2848.700  1.031
+family_service                          6624   1226.0   1189.519  1.031
+private_lodging                         2360    416.0    404.248  1.029
+media_service                          25631   4391.0   4271.641  1.028
+rental_service                          9477   1833.0   1784.131  1.027
+personal_or_beauty_service            144441  36722.0  35824.726  1.025
+food_and_drink                          5824    957.0    933.833  1.025
+shipping_or_delivery_service           12359   2061.0   2013.042  1.024
+b2b_service                            58713  12051.0  11771.228  1.024
+building_or_construction_service       14601   2534.0   2475.638  1.024
+education                              18282   3164.0   3094.468  1.022
+amusement_attraction                    1310    214.0    209.378  1.022
+shopping                               43721   8402.0   8225.983  1.021
+spiritual_advising                      2212    380.0    372.061  1.021
+fashion_and_apparel_store              87452  20185.0  19770.633  1.021
+department_store                        4140    574.0    562.486  1.020
+arts_and_entertainment                 12331   2139.0   2099.559  1.019
+professional_service                   75785  15204.0  14931.368  1.018
+land_feature                            2296    415.0    407.676  1.018
+discount_store                          3170    500.0    491.425  1.017
+health_care                            15885   2729.0   2683.345  1.017
+specialty_store                       155884  41337.0  40767.169  1.014
+hotel                                  33640   6608.0   6520.506  1.013
+social_or_community_service            36603   6775.0   6698.167  1.011
+resort                                  1985    332.0    328.484  1.011
+sport_league                            4080    778.0    770.212  1.010
+community_and_government                5250    902.0    894.662  1.008
+medical_service                         6859   1069.0   1060.946  1.008
+housing_or_property_service             4285    787.0    783.047  1.005
+festival_venue                           414     63.0     62.689  1.005
+nightlife_venue                         7139   1164.0   1158.686  1.005
+corporate_or_business_office           33929   5732.0   5709.166  1.004
+legal_service                          22011   3760.0   3745.311  1.004
+sports_and_recreation                   5478    917.0    913.515  1.004
+real_estate_service                    55383  10471.0  10441.989  1.003
+non_alcoholic_beverage_venue           46615   7900.0   7883.388  1.002
+stadium_arena                           2118    402.0    402.281  0.999
+vehicle_service                        53901  13142.0  13174.009  0.998
+event_venue                             2619    441.0    442.146  0.997
+food_and_beverage_store                60155  11954.0  11994.921  0.997
+civic_organization                     11218   1863.0   1871.736  0.995
+water_feature                           1256    236.0    237.111  0.995
+outpatient_care_facility              102197  23543.0  23714.728  0.993
+warehouse_club_store                    5861    977.0    984.406  0.992
+place_of_learning                      66049  13627.0  13750.258  0.991
+environmental_or_ecological_service     1086    182.0    183.968  0.989
+public_facility                         3296    543.0    549.324  0.988
+park                                   11438   2132.0   2156.995  0.988
+cultural_center                         2599    432.0    439.938  0.982
+research_institute                      2189    346.0    353.027  0.980
+memorial_site                           1546    264.0    269.465  0.980
+bed_and_breakfast                       1442    257.0    262.713  0.978
+religious_organization                 13599   2432.0   2491.588  0.976
+service_apartment                        931    156.0    159.865  0.976
+travel_and_transportation              11318   2057.0   2108.336  0.976
+casual_eatery                         105716  21791.0  22423.443  0.972
+vehicle_dealer                         22893   4609.0   4745.361  0.971
+superstore                               472     68.0     70.176  0.969
+library                                 3702    577.0    595.491  0.969
+educational_facility                    3554    541.0    559.063  0.968
+hospital                               19476   3320.0   3436.220  0.966
+financial_service                      76235  14961.0  15513.988  0.964
+government_office                      16778   3019.0   3139.091  0.962
+animal_attraction                        726    118.0    123.005  0.959
+storage_facility                        5870   1042.0   1091.955  0.954
+place_of_worship                       35001   7108.0   7476.022  0.951
+restaurant                            176674  51498.0  54748.512  0.941
+convenience_store                      26886   4584.0   4884.414  0.938
+alcoholic_beverage_venue               48383   8673.0   9248.064  0.938
+built_feature                           1719    282.0    301.755  0.935
+specialized_medical_facility            5872    843.0    903.402  0.933
+market                                  2123    319.0    342.688  0.931
+agricultural_service                    1734    286.0    307.784  0.929
+ground_transport_facility_or_service   12570   2083.0   2242.172  0.929
+public_safety_service                   3629    613.0    669.164  0.916
+recreational_equipment_rental           2390    363.0    400.213  0.907
+fueling_station                        12662   2210.0   2608.478  0.847
+military_site                            627     83.0    106.158  0.782
+
+Categories, k = 2 (pooled over cities; expectation of at least 25)
+                                         n       O         E    O/E
+label                                                              
+performing_arts_venue                  654   142.0   116.054  1.224
+arts_and_crafts_space                  530   110.0    93.426  1.177
+rental_service                         295    64.0    54.852  1.167
+nightlife_venue                        263    49.0    42.937  1.141
+gaming_venue                           237    45.0    40.041  1.124
+family_service                         172    35.0    31.365  1.116
+printing_service                       437    84.0    75.814  1.108
+civic_organization                     379    69.0    62.683  1.101
+health_care                            482    87.0    79.128  1.099
+design_service                         392    64.0    58.670  1.091
+vehicle_service                       1632   432.0   400.598  1.078
+historic_site                         1120   245.0   228.165  1.074
+government_office                      521    97.0    90.483  1.072
+shopping                              1302   257.0   240.092  1.070
+travel_service                        1193   229.0   213.946  1.070
+wellness_service                      2018   390.0   364.833  1.069
+home_service                          1309   263.0   246.166  1.068
+social_or_community_service           1134   221.0   206.913  1.068
+educational_service                    321    55.0    51.609  1.066
+sport_or_fitness_facility             1974   408.0   387.560  1.053
+technical_service                      595    97.0    92.766  1.046
+park                                   360    66.0    63.402  1.041
+legal_service                          537    91.0    87.460  1.040
+shopping_mall                          239    33.0    31.731  1.040
+outpatient_care_facility              3042   727.0   703.160  1.034
+professional_service                  1964   395.0   382.465  1.033
+b2b_service                           1467   290.0   281.271  1.031
+hospital                               570    97.0    94.930  1.022
+casual_eatery                         2736   594.0   582.929  1.019
+parking                                475    90.0    88.534  1.017
+hotel                                 1178   224.0   221.057  1.013
+fashion_and_apparel_store             2599   570.0   565.444  1.008
+personal_or_beauty_service            4635  1174.0  1166.685  1.006
+specialty_store                       4480  1171.0  1165.098  1.005
+second_hand_store                      317    51.0    50.764  1.005
+place_of_learning                     1836   371.0   369.808  1.003
+storage_facility                       153    29.0    28.910  1.003
+media_service                          674   113.0   113.150  0.999
+event_or_party_service                1191   210.0   211.001  0.995
+food_and_beverage_store               1685   336.0   338.610  0.992
+religious_organization                 352    61.0    62.159  0.981
+real_estate_service                   1460   263.0   268.483  0.980
+shipping_or_delivery_service           342    52.0    53.434  0.973
+laundry_service                        378    67.0    69.509  0.964
+convenience_store                      873   152.0   157.767  0.963
+food_service                           184    31.0    32.238  0.962
+museum                                 204    36.0    37.628  0.957
+vehicle_dealer                         712   147.0   154.031  0.954
+financial_service                     2080   411.0   431.544  0.952
+animal_or_pet_service                  700   127.0   134.037  0.948
+arts_and_entertainment                 464    76.0    80.581  0.943
+community_and_government               171    28.0    30.017  0.933
+lodging                                454    78.0    83.894  0.930
+education                              550    82.0    89.750  0.914
+fueling_station                        415    80.0    88.146  0.908
+medical_service                        230    31.0    34.613  0.896
+corporate_or_business_office           903   137.0   152.977  0.896
+restaurant                            4459  1209.0  1350.663  0.895
+place_of_worship                       938   161.0   182.307  0.883
+alcoholic_beverage_venue              1187   198.0   226.198  0.875
+non_alcoholic_beverage_venue          1209   181.0   207.877  0.871
+ground_transport_facility_or_service   444    66.0    77.586  0.851
+movie_theater                          170    25.0    29.709  0.842
+sport_or_recreation_club               243    36.0    43.579  0.826
+building_or_construction_service       362    48.0    58.173  0.825
+travel_and_transportation              354    54.0    66.248  0.815
+sports_and_recreation                  161    21.0    25.983  0.808
+warehouse_club_store                   175    22.0    28.790  0.764

@@ -2,8 +2,6 @@ __pycache__/
 .pytest_cache/
 # everything the pipeline writes
 data/output/
-results_51cities/figures/
-results_51cities/si_tables/
 # input data of cities other than the three sample cities
 data/input/city_v2/*/
 !data/input/city_v2/kigali/
@@ -11,4 +9,3 @@ data/input/city_v2/*/
 !data/input/city_v2/cambridge_uk/
 data/input/city_osm/
 data/input/ghsl/
-/results_51cities

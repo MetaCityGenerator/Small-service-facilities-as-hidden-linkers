@@ -18,7 +18,7 @@ Per city and order k, for the four groups of categories defined in s11 and for e
 n (wedges that carry information), O (those held by the group or category) and E (their expectation).
 
 Writes <out>/_groups.csv, <out>/_categories.csv and <out>/_report.txt (pooled over cities and across cities).
-In the paper: Fig. 3e, Supplementary Fig. 6, Supplementary Table 22 and a column of Supplementary Table 18.
+In the paper: Fig. 3e, Supplementary Fig. 6, Supplementary Table 23 and a column of Supplementary Table 19.
 
 Usage  python code/s26_clear_seams.py                    every city with chains
        python code/s26_clear_seams.py london tokyo       some cities

@@ -1,0 +1,16 @@
+feature,family,half_r,reliability_full,agree_with_s14,between_share,between_p,n
+like_street,sorting,0.96,0.98,1.0,0.38,0.0022,47
+like_order,sorting,0.86,0.93,1.0,0.73,0.0002,47
+like_order_share,sorting,0.81,0.89,1.0,0.53,0.0002,47
+info_order,sorting,0.52,0.68,0.955,0.27,0.0256,47
+local_div,sorting,0.16,0.28,1.0,0.38,0.0014,47
+food_apart,sorting,0.62,0.76,1.0,0.55,0.0002,47
+themed_share,sorting,0.92,0.96,1.0,0.34,0.0038,47
+theme_block,sorting,0.36,0.53,0.998,0.43,0.0002,47
+link_public,mixing,-0.22,-0.57,0.944,0.16,0.1754,47
+link_personal,mixing,0.46,0.63,0.973,0.06,0.7894,47
+link_commerce,mixing,0.16,0.27,0.979,0.16,0.177,47
+j2,mixing,0.66,0.8,0.975,0.24,0.0352,47
+interleave,mixing,0.19,0.32,0.959,0.12,0.391,47
+inserts,mixing,0.18,0.3,0.922,0.18,0.1424,47
+long_blocks,mixing,-0.11,-0.25,0.882,0.08,0.6176,47
